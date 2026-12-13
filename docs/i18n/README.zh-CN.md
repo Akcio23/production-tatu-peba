@@ -1311,11 +1311,14 @@ ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
 
 <a id="community"></a>
 
-## 姊妹项目与社区
+## 创作者社群与画风许愿
 
-如果需要**角色表演驱动的 2D 火柴人叙事动画**，欢迎查看我们的 **10,000+ ★** 姊妹开源项目 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)。
+想提名下一个要复刻的 YouTube 频道画风，或展示你做出的成片？欢迎加入 **[Telegram 创作者社群（`t.me/explainerskill`）](https://t.me/explainerskill)**：
 
-更新与联系：[X `@CrazyKaomei`](https://x.com/CrazyKaomei) · [Telegram (`t.me/CrazyKaomei`)](https://t.me/CrazyKaomei)
+- **提名新频道画风**：发一个你想复刻的 YouTube 频道或参考视频链接，高票画风优先加入模板库。
+- **作品展示与互推**：晒出你渲染的短片，优秀作品将收录进本仓库主页并在 [X `@CrazyKaomei`](https://x.com/CrazyKaomei) 转发推荐。
+
+如果需要**角色表演驱动的 2D 火柴人叙事动画**，欢迎查看我们的 **11,000+ ★** 姊妹开源项目 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)（[火柴人 TG 群](https://t.me/stickmanskill)）。
 
 ## 许可证
 

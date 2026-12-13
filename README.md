@@ -1311,11 +1311,14 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 
 <a id="community"></a>
 
-## Related & Community
+## Community & Style Requests
 
-Looking for **character-led 2D stick-figure storytelling** instead of 3D & motion graphics? Explore our 10,000+ ★ sister project [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director).
+Want a specific YouTube channel's visual style added next, or built a video with this skill? Join our **[Telegram Community (`t.me/explainerskill`)](https://t.me/explainerskill)**:
 
-Updates & contact: [@CrazyKaomei on X](https://x.com/CrazyKaomei) · [Telegram (`t.me/CrazyKaomei`)](https://t.me/CrazyKaomei)
+- **Request a YouTube Style**: Drop a channel or reference video link + your niche — top community picks get built into the catalog next.
+- **Get Featured**: Share a clip you rendered to get showcased in this README and on [@CrazyKaomei on X](https://x.com/CrazyKaomei).
+
+Need **character-led 2D stick-figure storytelling** instead of 3D & motion graphics? Explore our **11,000+ ★** sister project [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Stickman Telegram](https://t.me/stickmanskill)).
 
 ## License
 

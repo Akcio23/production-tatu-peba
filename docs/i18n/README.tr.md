@@ -1311,11 +1311,14 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 
 <a id="community"></a>
 
-## Kardeş Proje & Topluluk
+## Topluluk & Stil İstekleri
 
-Karakter odaklı **2D çöp adam hikâye animasyonları** için **10.000+ ★** alan [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) projemize göz atın.
+Eklenmesini istediğiniz bir YouTube kanal tarzı mı var veya bu araçla bir video mu ürettiniz? **[Telegram Topluluğumuza (`t.me/explainerskill`)](https://t.me/explainerskill)** katılın:
 
-Updates & contact: [@CrazyKaomei on X](https://x.com/CrazyKaomei) · [Telegram (`t.me/CrazyKaomei`)](https://t.me/CrazyKaomei)
+- **Yeni stil iste**: Bir kanal veya referans video bağlantısı paylaşın — en çok istenenler kataloğa eklensin.
+- **Öne çık**: Ürettiğiniz videoyu paylaşın; seçilen çalışmalar bu README'de ve [X'te @CrazyKaomei](https://x.com/CrazyKaomei) hesabında yayınlansın.
+
+Karakter odaklı **2D çöp adam hikâye animasyonları** için **11.000+ ★** alan [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Stickman Telegram](https://t.me/stickmanskill)) projemize göz atın.
 
 ## License
 

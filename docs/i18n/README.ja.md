@@ -1311,11 +1311,14 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 
 <a id="community"></a>
 
-## 姉妹プロジェクト & コミュニティ
+## コミュニティ & スタイルリクエスト
 
-キャラクター主体の **2D 棒人間ストーリー動画**なら、**10,000+ ★** の姉妹スキル [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) もご覧ください。
+次に再現してほしい YouTube チャンネルの提案や、本スキルで作成した動画の共有は **[Telegram コミュニティ（`t.me/explainerskill`）](https://t.me/explainerskill)** へ：
 
-Updates & contact: [@CrazyKaomei on X](https://x.com/CrazyKaomei) · [Telegram (`t.me/CrazyKaomei`)](https://t.me/CrazyKaomei)
+- **新スタイルをリクエスト**：チャンネルや参考動画の URL を投稿してください。人気のスタイルから順に追加します。
+- **作例として掲載**：制作した動画をシェアすると、本 README や [X `@CrazyKaomei`](https://x.com/CrazyKaomei) で紹介します。
+
+キャラクター主体の **2D 棒人間ストーリー動画**なら、**11,000+ ★** の姉妹スキル [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)（[Stickman Telegram](https://t.me/stickmanskill)）もご覧ください。
 
 ## License
 

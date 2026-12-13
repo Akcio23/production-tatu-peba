@@ -259,9 +259,9 @@ ${faqBlocks}
 
 ${pack.communityHeading}
 
-${pack.sisterText}
+${pack.communityBody}
 
-${pack.communityLinks}
+${pack.sisterText}
 
 ${pack.licenseHeading}
 

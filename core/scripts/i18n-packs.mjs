@@ -481,9 +481,12 @@ export const README_PACKS = {
       [" ", "6,000 Stars", "Visual web timeline — scrub beats, adjust camera curves & export MP4 in the browser"],
       [" ", "10,000 Stars", "Multi-chapter long-form documentary assembly (10–20 min automated pacing)"],
     ],
-    communityHeading: "## Related & Community",
-    sisterText: "Looking for **character-led 2D stick-figure storytelling** instead of 3D & motion graphics? Explore our 10,000+ ★ sister project [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director).",
-    communityLinks: "Updates & contact: [@CrazyKaomei on X](https://x.com/CrazyKaomei) · [Telegram (`t.me/CrazyKaomei`)](https://t.me/CrazyKaomei)",
+    communityHeading: "## Community & Style Requests",
+    communityBody: `Want a specific YouTube channel's visual style added next, or built a video with this skill? Join our **[Telegram Community (\`t.me/explainerskill\`)](https://t.me/explainerskill)**:
+
+- **Request a YouTube Style**: Drop a channel or reference video link + your niche — top community picks get built into the catalog next.
+- **Get Featured**: Share a clip you rendered to get showcased in this README and on [@CrazyKaomei on X](https://x.com/CrazyKaomei).`,
+    sisterText: "Need **character-led 2D stick-figure storytelling** instead of 3D & motion graphics? Explore our **11,000+ ★** sister project [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Stickman Telegram](https://t.me/stickmanskill)).",
     licenseHeading: "## License",
     licenseText: "Released under the [MIT License](LICENSE). Free for personal and commercial use.",
   },
@@ -545,9 +548,12 @@ export const README_PACKS = {
       [" ", "6,000 Stars", "可视化网页时间线工作台——浏览器内微调镜头曲线与节拍并直接导出 MP4"],
       [" ", "10,000 Stars", "10～20 分钟多章节中长纪录片全自动编排引擎"],
     ],
-    communityHeading: "## 姊妹项目与社区",
-    sisterText: "如果需要**角色表演驱动的 2D 火柴人叙事动画**，欢迎查看我们的 **10,000+ ★** 姊妹开源项目 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)。",
-    communityLinks: "更新与联系：[X `@CrazyKaomei`](https://x.com/CrazyKaomei) · [Telegram (`t.me/CrazyKaomei`)](https://t.me/CrazyKaomei)",
+    communityHeading: "## 创作者社群与画风许愿",
+    communityBody: `想提名下一个要复刻的 YouTube 频道画风，或展示你做出的成片？欢迎加入 **[Telegram 创作者社群（\`t.me/explainerskill\`）](https://t.me/explainerskill)**：
+
+- **提名新频道画风**：发一个你想复刻的 YouTube 频道或参考视频链接，高票画风优先加入模板库。
+- **作品展示与互推**：晒出你渲染的短片，优秀作品将收录进本仓库主页并在 [X \`@CrazyKaomei\`](https://x.com/CrazyKaomei) 转发推荐。`,
+    sisterText: "如果需要**角色表演驱动的 2D 火柴人叙事动画**，欢迎查看我们的 **11,000+ ★** 姊妹开源项目 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)（[火柴人 TG 群](https://t.me/stickmanskill)）。",
     licenseHeading: "## 许可证",
     licenseText: "基于 [MIT License](LICENSE) 开源，个人与商业项目均可免费自由使用。",
   },
@@ -579,8 +585,12 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "すべて **`16:9`**・**`9:16`** 両対応——下のカテゴリーをクリックしてプレビューを展開：",
     faqHeading: "## よくある質問 (FAQ)",
     roadmapHeading: "## ロードマップ",
-    communityHeading: "## 姉妹プロジェクト & コミュニティ",
-    sisterText: "キャラクター主体の **2D 棒人間ストーリー動画**なら、**10,000+ ★** の姉妹スキル [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) もご覧ください。",
+    communityHeading: "## コミュニティ & スタイルリクエスト",
+    communityBody: `次に再現してほしい YouTube チャンネルの提案や、本スキルで作成した動画の共有は **[Telegram コミュニティ（\`t.me/explainerskill\`）](https://t.me/explainerskill)** へ：
+
+- **新スタイルをリクエスト**：チャンネルや参考動画の URL を投稿してください。人気のスタイルから順に追加します。
+- **作例として掲載**：制作した動画をシェアすると、本 README や [X \`@CrazyKaomei\`](https://x.com/CrazyKaomei) で紹介します。`,
+    sisterText: "キャラクター主体の **2D 棒人間ストーリー動画**なら、**11,000+ ★** の姉妹スキル [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)（[Stickman Telegram](https://t.me/stickmanskill)）もご覧ください。",
   },
   ko: {
     studioLead: "인기 YouTube 3D 및 애니메이션 채널 100+곳의 스타일을 코드만으로 재현하세요. AI 생성 비용은 $0입니다.",
@@ -607,8 +617,12 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "모든 템플릿이 **`16:9`** · **`9:16`** 화면을 네이티브 지원합니다 — 아래 컬렉션을 클릭해 미리보기를 펼쳐 보세요:",
     faqHeading: "## 자주 묻는 질문 (FAQ)",
     roadmapHeading: "## 로드맵",
-    communityHeading: "## 자매 프로젝트 & 커뮤니티",
-    sisterText: "캐릭터 중심의 **2D 스틱맨 스토리 애니메이션**은 **10,000+ ★** 자매 프로젝트 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)를 확인해 보세요.",
+    communityHeading: "## 커뮤니티 & 스타일 요청",
+    communityBody: `다음에 추가되길 원하는 YouTube 채널 화풍이 있거나 만든 영상을 공유하고 싶다면 **[Telegram 커뮤니티(\`t.me/explainerskill\`)](https://t.me/explainerskill)** 에 참여하세요:
+
+- **새 스타일 요청**: 원하는 YouTube 채널이나 참고 영상 링크를 올려 주시면 요청이 많은 스타일을 우선 제작합니다.
+- **작품 소개**: 이 스킬로 만든 영상을 공유해 주시면 README와 [X \`@CrazyKaomei\`](https://x.com/CrazyKaomei) 에 소개해 드립니다.`,
+    sisterText: "캐릭터 중심의 **2D 스틱맨 스토리 애니메이션**은 **11,000+ ★** 자매 프로젝트 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)([Stickman Telegram](https://t.me/stickmanskill))를 확인해 보세요.",
   },
   fr: {
     studioLead: "Recréez le style de 100+ chaînes YouTube de référence en 3D et en animation, tout en code, avec 0 $ de frais de génération par IA.",
@@ -629,8 +643,12 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "Chaque modèle s'adapte nativement au **`16:9`** et au **`9:16`** — cliquez sur une collection pour déplier les aperçus :",
     faqHeading: "## FAQ",
     roadmapHeading: "## Roadmap",
-    communityHeading: "## Projet Frère & Communauté",
-    sisterText: "Pour des **animations narratives 2D avec personnages**, découvrez notre projet à **10 000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director).",
+    communityHeading: "## Communauté & Demandes de Styles",
+    communityBody: `Envie de proposer le style visuel d'une chaîne YouTube ou de montrer votre dernière vidéo ? Rejoignez notre **[Communauté Telegram (\`t.me/explainerskill\`)](https://t.me/explainerskill)** :
+
+- **Proposer un style YouTube** : partagez le lien d'une chaîne ou d'une vidéo de référence — les plus demandées rejoindront le catalogue.
+- **Être mis en avant** : publiez vos créations pour figurer dans ce README et sur [@CrazyKaomei sur X](https://x.com/CrazyKaomei).`,
+    sisterText: "Pour des **animations narratives 2D avec personnages**, découvrez notre projet à **11 000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
   "pt-BR": {
     studioLead: "Recrie o estilo de 100+ canais icônicos de 3D e animação do YouTube só com código, a US$ 0 de custo de geração por IA.",
@@ -651,8 +669,12 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "Todos os modelos se adaptam nativamente a **`16:9`** e **`9:16`** — clique em uma coleção para expandir as prévias:",
     faqHeading: "## Perguntas Frequentes (FAQ)",
     roadmapHeading: "## Roadmap",
-    communityHeading: "## Projeto Irmão & Comunidade",
-    sisterText: "Para **animações 2D narrativas com personagens stickman**, conheça nosso projeto com **10.000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director).",
+    communityHeading: "## Comunidade & Pedidos de Estilos",
+    communityBody: `Quer sugerir o estilo visual de um canal do YouTube ou mostrar um vídeo criado com esta skill? Entre na nossa **[Comunidade no Telegram (\`t.me/explainerskill\`)](https://t.me/explainerskill)**:
+
+- **Pedir um estilo**: envie o link de um canal ou vídeo de referência — os mais votados entram primeiro no catálogo.
+- **Aparecer no destaque**: compartilhe seu vídeo para aparecer neste README e no [@CrazyKaomei no X](https://x.com/CrazyKaomei).`,
+    sisterText: "Para **animações 2D narrativas com personagens stickman**, conheça nosso projeto com **11.000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
   tr: {
     studioLead: "3D ve animasyon alanında 100+ ikonik YouTube kanalının tarzını yalnızca kodla yeniden yaratın. Yapay zekâyla üretim maliyeti $0.",
@@ -673,8 +695,12 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "Tüm şablonlar **`16:9`** ve **`9:16`** formatlarını doğal destekler — önizlemeleri açmak için bir koleksiyona tıklayın:",
     faqHeading: "## Sıkça Sorulan Sorular (SSS)",
     roadmapHeading: "## Yol Haritası",
-    communityHeading: "## Kardeş Proje & Topluluk",
-    sisterText: "Karakter odaklı **2D çöp adam hikâye animasyonları** için **10.000+ ★** alan [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) projemize göz atın.",
+    communityHeading: "## Topluluk & Stil İstekleri",
+    communityBody: `Eklenmesini istediğiniz bir YouTube kanal tarzı mı var veya bu araçla bir video mu ürettiniz? **[Telegram Topluluğumuza (\`t.me/explainerskill\`)](https://t.me/explainerskill)** katılın:
+
+- **Yeni stil iste**: Bir kanal veya referans video bağlantısı paylaşın — en çok istenenler kataloğa eklensin.
+- **Öne çık**: Ürettiğiniz videoyu paylaşın; seçilen çalışmalar bu README'de ve [X'te @CrazyKaomei](https://x.com/CrazyKaomei) hesabında yayınlansın.`,
+    sisterText: "Karakter odaklı **2D çöp adam hikâye animasyonları** için **11.000+ ★** alan [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Stickman Telegram](https://t.me/stickmanskill)) projemize göz atın.",
   },
   id: {
     studioLead: "Tiru gaya 100+ channel YouTube ikonik di bidang 3D dan animasi hanya dengan kode. Biaya pembuatan gambar dan video dengan AI sebesar $0.",
@@ -695,8 +721,12 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "Setiap templat mendukung **`16:9`** dan **`9:16`** secara bawaan — klik koleksi di bawah untuk membuka pratinjau:",
     faqHeading: "## Pertanyaan Umum (FAQ)",
     roadmapHeading: "## Roadmap",
-    communityHeading: "## Proyek Saudara & Komunitas",
-    sisterText: "Untuk **animasi cerita stickman 2D berkarakter**, lihat proyek **10.000+ ★** kami [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director).",
+    communityHeading: "## Komunitas & Permintaan Gaya",
+    communityBody: `Ingin mengusulkan gaya visual channel YouTube berikutnya atau memamerkan video hasil render Anda? Gabung ke **[Komunitas Telegram (\`t.me/explainerskill\`)](https://t.me/explainerskill)**:
+
+- **Ajukan Gaya YouTube**: kirim tautan channel atau video referensi — pilihan terbanyak akan segera ditambahkan ke katalog.
+- **Tampil di Showcase**: bagikan klip Anda untuk ditampilkan di README ini dan [@CrazyKaomei di X](https://x.com/CrazyKaomei).`,
+    sisterText: "Untuk **animasi cerita stickman 2D berkarakter**, lihat proyek **11.000+ ★** kami [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
   es: {
     studioLead: "Recrea el estilo de 100+ canales icónicos de 3D y animación de YouTube solo con código, con $0 de coste de generación por IA.",
@@ -717,8 +747,12 @@ const EXTRA_README_LOCALES = {
     catalogIntro: "Cada plantilla se adapta de forma nativa a **`16:9`** y **`9:16`** — haz clic en cualquier colección para desplegar las vistas previas:",
     faqHeading: "## Preguntas Frecuentes (FAQ)",
     roadmapHeading: "## Hoja de Ruta",
-    communityHeading: "## Proyecto Hermano y Comunidad",
-    sisterText: "Si buscas **animaciones narrativas 2D con personajes stickman**, explora nuestro proyecto con **10,000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director).",
+    communityHeading: "## Comunidad y Petición de Estilos",
+    communityBody: `¿Quieres proponer el estilo visual de un canal de YouTube o mostrar tu último vídeo? Únete a nuestra **[Comunidad en Telegram (\`t.me/explainerskill\`)](https://t.me/explainerskill)**:
+
+- **Pedir un estilo**: envía el enlace de un canal o vídeo de referencia y los más votados se sumarán al catálogo.
+- **Salir destacado**: comparte tu vídeo para aparecer en este README y en [@CrazyKaomei en X](https://x.com/CrazyKaomei).`,
+    sisterText: "Si buscas **animaciones narrativas 2D con personajes stickman**, explora nuestro proyecto con **11,000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
 };
 

@@ -1311,11 +1311,14 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 
 <a id="community"></a>
 
-## Projeto Irmão & Comunidade
+## Comunidade & Pedidos de Estilos
 
-Para **animações 2D narrativas com personagens stickman**, conheça nosso projeto com **10.000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director).
+Quer sugerir o estilo visual de um canal do YouTube ou mostrar um vídeo criado com esta skill? Entre na nossa **[Comunidade no Telegram (`t.me/explainerskill`)](https://t.me/explainerskill)**:
 
-Updates & contact: [@CrazyKaomei on X](https://x.com/CrazyKaomei) · [Telegram (`t.me/CrazyKaomei`)](https://t.me/CrazyKaomei)
+- **Pedir um estilo**: envie o link de um canal ou vídeo de referência — os mais votados entram primeiro no catálogo.
+- **Aparecer no destaque**: compartilhe seu vídeo para aparecer neste README e no [@CrazyKaomei no X](https://x.com/CrazyKaomei).
+
+Para **animações 2D narrativas com personagens stickman**, conheça nosso projeto com **11.000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).
 
 ## License
 

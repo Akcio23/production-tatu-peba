@@ -1311,11 +1311,14 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 
 <a id="community"></a>
 
-## 자매 프로젝트 & 커뮤니티
+## 커뮤니티 & 스타일 요청
 
-캐릭터 중심의 **2D 스틱맨 스토리 애니메이션**은 **10,000+ ★** 자매 프로젝트 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)를 확인해 보세요.
+다음에 추가되길 원하는 YouTube 채널 화풍이 있거나 만든 영상을 공유하고 싶다면 **[Telegram 커뮤니티(`t.me/explainerskill`)](https://t.me/explainerskill)** 에 참여하세요:
 
-Updates & contact: [@CrazyKaomei on X](https://x.com/CrazyKaomei) · [Telegram (`t.me/CrazyKaomei`)](https://t.me/CrazyKaomei)
+- **새 스타일 요청**: 원하는 YouTube 채널이나 참고 영상 링크를 올려 주시면 요청이 많은 스타일을 우선 제작합니다.
+- **작품 소개**: 이 스킬로 만든 영상을 공유해 주시면 README와 [X `@CrazyKaomei`](https://x.com/CrazyKaomei) 에 소개해 드립니다.
+
+캐릭터 중심의 **2D 스틱맨 스토리 애니메이션**은 **11,000+ ★** 자매 프로젝트 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)([Stickman Telegram](https://t.me/stickmanskill))를 확인해 보세요.
 
 ## License
 
