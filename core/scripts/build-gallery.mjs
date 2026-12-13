@@ -1235,6 +1235,7 @@ ${hreflangs}
   <footer class="footer">
     <span>Explainer Video · MIT Open Source · $0 API Cost</span>
     <div style="display:flex;gap:18px;">
+      <a href="https://x.com/AveryRunsAI/status/2129862667384897708" target="_blank" rel="noopener">X Guide ↗</a>
       <a href="https://t.me/explainerskill" target="_blank" rel="noopener">Telegram Community ↗</a>
       <a href="https://github.com/kaomei/stickman-video-director" target="_blank" rel="noopener">Stickman Video Director (11K+ ★) ↗</a>
       <a href="https://github.com/kaomei/explainer-video" target="_blank" rel="noopener">github.com/kaomei/explainer-video ↗</a>

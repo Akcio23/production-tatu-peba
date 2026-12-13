@@ -18,7 +18,7 @@
 
 Pilih gaya Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education, dan lainnya. Tersedia **132 templat deterministik** berbasis `Three.js`, `WebGL`, dan `Canvas`, termasuk **32 templat untuk pengembang** yang membuat video peluncuran produk 3D, demo CLI, dan Shorts. Render video 1080p secara lokal dengan **Claude Code**, **Codex**, **Antigravity**, atau **Cursor**.
 
-[**Lihat Semua Gaya ↗**](https://kaomei.github.io/explainer-video/?lang=id) · [Panduan Cepat](#quick-start) · [132 Gaya](#styles) · [FAQ](#faq) · [Komunitas](#community)
+[**Lihat Semua Gaya ↗**](https://kaomei.github.io/explainer-video/?lang=id) · [Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Gaya](#styles) · [FAQ](#faq) · [Komunitas](#community)
 
 <br/>
 

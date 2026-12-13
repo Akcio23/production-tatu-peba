@@ -18,7 +18,7 @@
 
 Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO ve Branch Education gibi kanallardan ilham alan stilleri keşfedin. `Three.js`, `WebGL` ve `Canvas` tabanlı **132 deterministik şablonun 32’si** geliştiricilere yönelik 3D ürün lansmanları, CLI demoları ve Shorts videoları içindir. **Claude Code**, **Codex**, **Antigravity** veya **Cursor** ile yerel olarak 1080p video oluşturun.
 
-[**Tüm Stilleri Önizle ↗**](https://kaomei.github.io/explainer-video/?lang=tr) · [Hızlı Başlangıç](#quick-start) · [132 Stil](#styles) · [SSS](#faq) · [Topluluk](#community)
+[**Tüm Stilleri Önizle ↗**](https://kaomei.github.io/explainer-video/?lang=tr) · [Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Stil](#styles) · [SSS](#faq) · [Topluluk](#community)
 
 <br/>
 

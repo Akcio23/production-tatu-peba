@@ -18,7 +18,7 @@
 
 Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education などのスタイルに対応。`Three.js`・`WebGL`・`Canvas` で実装した **全 132 種の決定論的テンプレート**には、開発者向けの 3D 製品発表、CLI デモ、ショート動画用の **32 種**も含まれます。**Claude Code**・**Codex**・**Antigravity**・**Cursor** でローカルから 1080p 動画を書き出せます。
 
-[**全スタイルをプレビュー ↗**](https://kaomei.github.io/explainer-video/?lang=ja) · [クイックスタート](#quick-start) · [全132スタイル](#styles) · [FAQ](#faq) · [コミュニティ](#community)
+[**全スタイルをプレビュー ↗**](https://kaomei.github.io/explainer-video/?lang=ja) · [クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2129862667384897708) · [全132スタイル](#styles) · [FAQ](#faq) · [コミュニティ](#community)
 
 <br/>
 

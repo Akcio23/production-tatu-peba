@@ -429,6 +429,7 @@ export const README_PACKS = {
     studioSub: "132 deterministic `Three.js`, `WebGL` & `Canvas` templates — **100+ inspired by top YouTube explainer channels** (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) plus **32 for SaaS 3D launches, CLI demos & Shorts**. Render crisp 1080p MP4s locally with **Claude Code**, **Codex**, **Google Antigravity** or **Cursor**.",
     watchWithSound: "Watch full 40s 1080p launch trailer with sound & browse all styles live ↗",
     nav: ["Browse 100+ Styles Live ↗", "Quick Start", "132 Styles", "FAQ", "Roadmap", "Community"],
+    guideNav: "X Guide",
     whyHeading: "## Why Explainer Video?",
     whyTable: `| Approach | Text & Data Accuracy | Cost per Video | Effort & Style Library |
 | :--- | :--- | :--- | :--- |
@@ -496,6 +497,7 @@ export const README_PACKS = {
     studioSub: "涵盖 Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education 等频道画风。共 **132 款确定性模板**，含 **32 款开发者 3D 产品发布、命令行演示与 Shorts 模板**。基于 `Three.js`、`WebGL` 和 `Canvas`，可用 **Claude Code**、**Codex**、**Google Antigravity** 或 **Cursor** 在本地导出 1080p 视频。",
     watchWithSound: "点此观看 40s 有声完整版宣传片 & 在线预览全部画风 ↗",
     nav: ["在线预览全部画风 ↗", "快速上手", "132 款风格", "常见问题", "路线图", "社区"],
+    guideNav: "X 教程",
     whyHeading: "## 为什么用它？",
     whyTable: `| 方案 | 画面与文字精准度 | 单条成本 | 上手门槛与画风库 |
 | :--- | :--- | :--- | :--- |
@@ -566,6 +568,7 @@ const EXTRA_README_LOCALES = {
     studioSub: "Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education などのスタイルに対応。`Three.js`・`WebGL`・`Canvas` で実装した **全 132 種の決定論的テンプレート**には、開発者向けの 3D 製品発表、CLI デモ、ショート動画用の **32 種**も含まれます。**Claude Code**・**Codex**・**Antigravity**・**Cursor** でローカルから 1080p 動画を書き出せます。",
     watchWithSound: "音声付き 40秒フル版トレーラー & 全スタイル一覧を開く ↗",
     nav: ["全スタイルをプレビュー ↗", "クイックスタート", "全132スタイル", "FAQ", "ロードマップ", "コミュニティ"],
+    guideNav: "Xのガイド",
     whyHeading: "## なぜ Explainer Video なのか？",
     whyTable: `| アプローチ | 文字・数値の正確性 | 1本あたりのコスト | 制作工数・スタイル数 |
 | :--- | :--- | :--- | :--- |
@@ -598,6 +601,7 @@ const EXTRA_README_LOCALES = {
     studioSub: "Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education 등의 스타일을 제공합니다. `Three.js`, `WebGL`, `Canvas` 기반의 **결정론적 템플릿 132개** 중 **32개**는 개발자용 3D 제품 출시 영상, CLI 데모, 쇼츠용입니다. **Claude Code**, **Codex**, **Antigravity**, **Cursor**로 1080p 영상을 로컬에서 렌더링하세요.",
     watchWithSound: "사운드가 포함된 40초 풀 트레일러 & 전체 스타일 미리보기 ↗",
     nav: ["전체 스타일 미리보기 ↗", "빠른 시작", "132가지 스타일", "FAQ", "로드맵", "커뮤니티"],
+    guideNav: "X 가이드",
     whyHeading: "## 왜 Explainer Video 인가요?",
     whyTable: `| 방식 | 텍스트·데이터 정확도 | 영상당 비용 | 작업량 & 스타일 라이브러리 |
 | :--- | :--- | :--- | :--- |
@@ -630,6 +634,7 @@ const EXTRA_README_LOCALES = {
     studioSub: "De Vox, Kurzgesagt et Fern à 3Blue1Brown, LEMMiNO et Branch Education, explorez **132 modèles déterministes** en `Three.js`, `WebGL` et `Canvas`. Les développeurs disposent de **32 modèles** pour les lancements en 3D, les démos en ligne de commande et les Shorts. Rendu local en 1080p avec **Claude Code**, **Codex**, **Antigravity** ou **Cursor**.",
     watchWithSound: "Voir la bande-annonce complète 40s avec audio & parcourir tous les styles ↗",
     nav: ["Galerie des Styles ↗", "Démarrage rapide", "132 Styles", "FAQ", "Roadmap", "Communauté"],
+    guideNav: "Guide sur X",
     featuredHeading: "## Styles YouTube Viraux, Recréés en Code",
     featuredQuote: "Les signatures visuelles 3D et motion design des plus grandes chaînes d'explication YouTube — rendues 100 % en code Three.js et Canvas. Cliquez sur un aperçu pour tester en direct et copier le prompt :",
     expandDrawerHint: "Cliquer pour déplier les aperçus",
@@ -656,6 +661,7 @@ const EXTRA_README_LOCALES = {
     studioSub: "De Vox, Kurzgesagt e Fern a 3Blue1Brown, LEMMiNO e Branch Education, explore **132 modelos determinísticos** em `Three.js`, `WebGL` e `Canvas`. Há **32 opções para desenvolvedores** criarem lançamentos em 3D, demonstrações de CLI e Shorts. Renderize em 1080p localmente com **Claude Code**, **Codex**, **Antigravity** ou **Cursor**.",
     watchWithSound: "Assistir ao trailer completo de 40s com som & explorar todos os estilos ↗",
     nav: ["Galeria de Estilos ↗", "Início Rápido", "132 Estilos", "FAQ", "Roadmap", "Comunidade"],
+    guideNav: "Guia no X",
     featuredHeading: "## Estilos Virais do YouTube, Recriados em Código",
     featuredQuote: "A estética 3D e motion graphics dos maiores canais explicativos do YouTube — renderizada 100% em Three.js e Canvas. Clique em qualquer prévia para testar ao vivo e copiar o prompt:",
     expandDrawerHint: "Clique para expandir os previews",
@@ -682,6 +688,7 @@ const EXTRA_README_LOCALES = {
     studioSub: "Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO ve Branch Education gibi kanallardan ilham alan stilleri keşfedin. `Three.js`, `WebGL` ve `Canvas` tabanlı **132 deterministik şablonun 32’si** geliştiricilere yönelik 3D ürün lansmanları, CLI demoları ve Shorts videoları içindir. **Claude Code**, **Codex**, **Antigravity** veya **Cursor** ile yerel olarak 1080p video oluşturun.",
     watchWithSound: "Sesli 40sn tam fragmanı izle ve tüm stilleri canlı incele ↗",
     nav: ["Tüm Stilleri Önizle ↗", "Hızlı Başlangıç", "132 Stil", "SSS", "Yol Haritası", "Topluluk"],
+    guideNav: "X’te Rehber",
     featuredHeading: "## Kodla Yeniden Yaratılan Popüler YouTube Stilleri",
     featuredQuote: "Milyonlarca aboneli YouTube kanallarının imza 3D ve hareketli grafik estetiği — tamamen Three.js ve Canvas koduyla üretildi. Canlı önizleme ve istemi kopyalamak için herhangi bir karta tıklayın:",
     expandDrawerHint: "Önizlemeleri açmak için tıklayın",
@@ -708,6 +715,7 @@ const EXTRA_README_LOCALES = {
     studioSub: "Pilih gaya Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education, dan lainnya. Tersedia **132 templat deterministik** berbasis `Three.js`, `WebGL`, dan `Canvas`, termasuk **32 templat untuk pengembang** yang membuat video peluncuran produk 3D, demo CLI, dan Shorts. Render video 1080p secara lokal dengan **Claude Code**, **Codex**, **Antigravity**, atau **Cursor**.",
     watchWithSound: "Tonton trailer lengkap 40 detik dengan audio & jelajahi semua gaya ↗",
     nav: ["Lihat Semua Gaya ↗", "Panduan Cepat", "132 Gaya", "FAQ", "Roadmap", "Komunitas"],
+    guideNav: "Panduan di X",
     featuredHeading: "## Gaya YouTube Viral, Dibuat Ulang dengan Kode",
     featuredQuote: "Estetika visual 3D dan motion graphics khas channel explainer terbesar di YouTube — dirender 100% dengan Three.js dan Canvas. Klik kartu mana saja untuk pratinjau langsung dan menyalin prompt:",
     expandDrawerHint: "Klik untuk membuka pratinjau",
@@ -734,6 +742,7 @@ const EXTRA_README_LOCALES = {
     studioSub: "Desde Vox, Kurzgesagt y Fern hasta 3Blue1Brown, LEMMiNO y Branch Education, explora **132 plantillas deterministas** en `Three.js`, `WebGL` y `Canvas`. Los desarrolladores disponen de **32 plantillas** para lanzamientos en 3D, demostraciones de CLI y Shorts. Renderiza en 1080p en tu equipo con **Claude Code**, **Codex**, **Antigravity** o **Cursor**.",
     watchWithSound: "Ver tráiler completo de 40s con sonido y explorar todos los estilos ↗",
     nav: ["Ver Todos los Estilos ↗", "Inicio Rápido", "132 Estilos", "FAQ", "Hoja de Ruta", "Comunidad"],
+    guideNav: "Guía en X",
     featuredHeading: "## Estilos Virales de YouTube, Recreados en Código",
     featuredQuote: "La estética 3D y motion graphics de los mayores canales explicativos de YouTube — renderizada 100% en Three.js y Canvas. Haz clic en cualquier tarjeta para previsualizar en vivo y copiar el prompt:",
     expandDrawerHint: "Haz clic para ver las vistas previas",

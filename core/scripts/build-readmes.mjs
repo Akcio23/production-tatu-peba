@@ -162,7 +162,7 @@ ${pack.workflowLine}
 
 ${pack.studioSub}
 
-[**${pack.nav[0]}**](${galleryUrl}) · [${pack.nav[1]}](#quick-start) · [${pack.nav[2]}](#styles) · [${pack.nav[3]}](#faq) · [${pack.nav[5]}](#community)
+[**${pack.nav[0]}**](${galleryUrl}) · [${pack.nav[1]}](#quick-start) · [${pack.guideNav}](https://x.com/AveryRunsAI/status/2129862667384897708) · [${pack.nav[2]}](#styles) · [${pack.nav[3]}](#faq) · [${pack.nav[5]}](#community)
 
 <br/>
 

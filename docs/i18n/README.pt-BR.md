@@ -18,7 +18,7 @@
 
 De Vox, Kurzgesagt e Fern a 3Blue1Brown, LEMMiNO e Branch Education, explore **132 modelos determinísticos** em `Three.js`, `WebGL` e `Canvas`. Há **32 opções para desenvolvedores** criarem lançamentos em 3D, demonstrações de CLI e Shorts. Renderize em 1080p localmente com **Claude Code**, **Codex**, **Antigravity** ou **Cursor**.
 
-[**Galeria de Estilos ↗**](https://kaomei.github.io/explainer-video/?lang=pt-BR) · [Início Rápido](#quick-start) · [132 Estilos](#styles) · [FAQ](#faq) · [Comunidade](#community)
+[**Galeria de Estilos ↗**](https://kaomei.github.io/explainer-video/?lang=pt-BR) · [Início Rápido](#quick-start) · [Guia no X](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Estilos](#styles) · [FAQ](#faq) · [Comunidade](#community)
 
 <br/>
 
