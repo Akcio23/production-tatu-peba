@@ -18,15 +18,15 @@
 
 Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education などのスタイルに対応。`Three.js`・`WebGL`・`Canvas` で実装した **全 132 種の決定論的テンプレート**には、開発者向けの 3D 製品発表、CLI デモ、ショート動画用の **32 種**も含まれます。**Claude Code**・**Codex**・**Antigravity**・**Cursor** でローカルから 1080p 動画を書き出せます。
 
-[**全スタイルをプレビュー ↗**](https://kaomei.github.io/explainer-video/?lang=ja) · [クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2129862667384897708) · [全132スタイル](#styles) · [FAQ](#faq) · [コミュニティ](#community)
+[クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2129862667384897708) · [全132スタイル](#styles) · [FAQ](#faq) · [コミュニティ](#community)
+
+[**▶ 音声付きで視聴 & 100+ スタイルをライブ体験 ↗**](https://kaomei.github.io/explainer-video/?lang=ja)
 
 <br/>
 
 <a href="https://kaomei.github.io/explainer-video/?lang=ja">
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
-<br/>
-<sub><a href="https://kaomei.github.io/explainer-video/?lang=ja"><b>▶ 音声付き 40秒フル版トレーラー & 全スタイル一覧を開く ↗</b></a></sub>
 
 </div>
 

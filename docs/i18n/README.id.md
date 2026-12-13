@@ -18,15 +18,15 @@
 
 Pilih gaya Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education, dan lainnya. Tersedia **132 templat deterministik** berbasis `Three.js`, `WebGL`, dan `Canvas`, termasuk **32 templat untuk pengembang** yang membuat video peluncuran produk 3D, demo CLI, dan Shorts. Render video 1080p secara lokal dengan **Claude Code**, **Codex**, **Antigravity**, atau **Cursor**.
 
-[**Lihat Semua Gaya ↗**](https://kaomei.github.io/explainer-video/?lang=id) · [Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Gaya](#styles) · [FAQ](#faq) · [Komunitas](#community)
+[Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Gaya](#styles) · [FAQ](#faq) · [Komunitas](#community)
+
+[**▶ Tonton dengan suara & coba 100+ gaya langsung ↗**](https://kaomei.github.io/explainer-video/?lang=id)
 
 <br/>
 
 <a href="https://kaomei.github.io/explainer-video/?lang=id">
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
-<br/>
-<sub><a href="https://kaomei.github.io/explainer-video/?lang=id"><b>▶ Tonton trailer lengkap 40 detik dengan audio & jelajahi semua gaya ↗</b></a></sub>
 
 </div>
 

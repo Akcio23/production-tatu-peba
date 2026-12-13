@@ -18,15 +18,15 @@
 
 Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO ve Branch Education gibi kanallardan ilham alan stilleri keşfedin. `Three.js`, `WebGL` ve `Canvas` tabanlı **132 deterministik şablonun 32’si** geliştiricilere yönelik 3D ürün lansmanları, CLI demoları ve Shorts videoları içindir. **Claude Code**, **Codex**, **Antigravity** veya **Cursor** ile yerel olarak 1080p video oluşturun.
 
-[**Tüm Stilleri Önizle ↗**](https://kaomei.github.io/explainer-video/?lang=tr) · [Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Stil](#styles) · [SSS](#faq) · [Topluluk](#community)
+[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Stil](#styles) · [SSS](#faq) · [Topluluk](#community)
+
+[**▶ Sesli izle & 100+ stili canlı dene ↗**](https://kaomei.github.io/explainer-video/?lang=tr)
 
 <br/>
 
 <a href="https://kaomei.github.io/explainer-video/?lang=tr">
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
-<br/>
-<sub><a href="https://kaomei.github.io/explainer-video/?lang=tr"><b>▶ Sesli 40sn tam fragmanı izle ve tüm stilleri canlı incele ↗</b></a></sub>
 
 </div>
 

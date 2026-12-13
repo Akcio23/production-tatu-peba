@@ -162,15 +162,15 @@ ${pack.workflowLine}
 
 ${pack.studioSub}
 
-[**${pack.nav[0]}**](${galleryUrl}) · [${pack.nav[1]}](#quick-start) · [${pack.guideNav}](https://x.com/AveryRunsAI/status/2129862667384897708) · [${pack.nav[2]}](#styles) · [${pack.nav[3]}](#faq) · [${pack.nav[5]}](#community)
+[${pack.nav[1]}](#quick-start) · [${pack.guideNav}](https://x.com/AveryRunsAI/status/2129862667384897708) · [${pack.nav[2]}](#styles) · [${pack.nav[3]}](#faq) · [${pack.nav[5]}](#community)
+
+[**${pack.watchWithSound}**](${galleryUrl})
 
 <br/>
 
 <a href="${galleryUrl}">
   <img src="${PAGES_ASSET_BASE}/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
-<br/>
-<sub><a href="${galleryUrl}"><b>▶ ${pack.watchWithSound}</b></a></sub>
 
 </div>
 

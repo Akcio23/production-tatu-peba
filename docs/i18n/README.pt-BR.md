@@ -18,15 +18,15 @@
 
 De Vox, Kurzgesagt e Fern a 3Blue1Brown, LEMMiNO e Branch Education, explore **132 modelos determinísticos** em `Three.js`, `WebGL` e `Canvas`. Há **32 opções para desenvolvedores** criarem lançamentos em 3D, demonstrações de CLI e Shorts. Renderize em 1080p localmente com **Claude Code**, **Codex**, **Antigravity** ou **Cursor**.
 
-[**Galeria de Estilos ↗**](https://kaomei.github.io/explainer-video/?lang=pt-BR) · [Início Rápido](#quick-start) · [Guia no X](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Estilos](#styles) · [FAQ](#faq) · [Comunidade](#community)
+[Início Rápido](#quick-start) · [Guia no X](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Estilos](#styles) · [FAQ](#faq) · [Comunidade](#community)
+
+[**▶ Assistir com som & testar 100+ estilos ao vivo ↗**](https://kaomei.github.io/explainer-video/?lang=pt-BR)
 
 <br/>
 
 <a href="https://kaomei.github.io/explainer-video/?lang=pt-BR">
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
-<br/>
-<sub><a href="https://kaomei.github.io/explainer-video/?lang=pt-BR"><b>▶ Assistir ao trailer completo de 40s com som & explorar todos os estilos ↗</b></a></sub>
 
 </div>
 

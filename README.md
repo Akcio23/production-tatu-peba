@@ -18,15 +18,15 @@
 
 132 deterministic `Three.js`, `WebGL` & `Canvas` templates — **100+ inspired by top YouTube explainer channels** (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) plus **32 for SaaS 3D launches, CLI demos & Shorts**. Render crisp 1080p MP4s locally with **Claude Code**, **Codex**, **Google Antigravity** or **Cursor**.
 
-[**Browse 100+ Styles Live ↗**](https://kaomei.github.io/explainer-video/) · [Quick Start](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Styles](#styles) · [FAQ](#faq) · [Community](#community)
+[Quick Start](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Styles](#styles) · [FAQ](#faq) · [Community](#community)
+
+[**▶ Watch with Sound & Try 100+ Styles Live ↗**](https://kaomei.github.io/explainer-video/)
 
 <br/>
 
 <a href="https://kaomei.github.io/explainer-video/">
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
-<br/>
-<sub><a href="https://kaomei.github.io/explainer-video/"><b>▶ Watch full 40s 1080p launch trailer with sound & browse all styles live ↗</b></a></sub>
 
 </div>
 

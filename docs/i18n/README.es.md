@@ -18,15 +18,15 @@
 
 Desde Vox, Kurzgesagt y Fern hasta 3Blue1Brown, LEMMiNO y Branch Education, explora **132 plantillas deterministas** en `Three.js`, `WebGL` y `Canvas`. Los desarrolladores disponen de **32 plantillas** para lanzamientos en 3D, demostraciones de CLI y Shorts. Renderiza en 1080p en tu equipo con **Claude Code**, **Codex**, **Antigravity** o **Cursor**.
 
-[**Ver Todos los Estilos ↗**](https://kaomei.github.io/explainer-video/?lang=es) · [Inicio Rápido](#quick-start) · [Guía en X](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Estilos](#styles) · [FAQ](#faq) · [Comunidad](#community)
+[Inicio Rápido](#quick-start) · [Guía en X](https://x.com/AveryRunsAI/status/2129862667384897708) · [132 Estilos](#styles) · [FAQ](#faq) · [Comunidad](#community)
+
+[**▶ Ver con sonido y probar 100+ estilos en vivo ↗**](https://kaomei.github.io/explainer-video/?lang=es)
 
 <br/>
 
 <a href="https://kaomei.github.io/explainer-video/?lang=es">
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
-<br/>
-<sub><a href="https://kaomei.github.io/explainer-video/?lang=es"><b>▶ Ver tráiler completo de 40s con sonido y explorar todos los estilos ↗</b></a></sub>
 
 </div>
 
