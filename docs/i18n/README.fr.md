@@ -1316,7 +1316,9 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 Envie de proposer le style visuel d'une chaîne YouTube ou de montrer votre dernière vidéo ? Rejoignez notre **[Communauté Telegram (`t.me/explainerskill`)](https://t.me/explainerskill)** :
 
 - **Proposer un style YouTube** : partagez le lien d'une chaîne ou d'une vidéo de référence — les plus demandées rejoindront le catalogue.
-- **Être mis en avant** : publiez vos créations pour figurer dans ce README et sur [@CrazyKaomei sur X](https://x.com/CrazyKaomei).
+- **Être mis en avant** : publiez vos créations pour figurer dans ce README et sur [@AveryRunsAI sur X](https://x.com/AveryRunsAI).
+
+🔔 **Suivez [@AveryRunsAI](https://x.com/AveryRunsAI) sur X pour de nouveaux tutoriels, des workflows vidéo 3D et des conseils de croissance YouTube.**
 
 Pour des **animations narratives 2D avec personnages**, découvrez notre projet à **11 000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).
 

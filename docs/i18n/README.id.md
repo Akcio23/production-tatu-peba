@@ -1316,7 +1316,9 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 Ingin mengusulkan gaya visual channel YouTube berikutnya atau memamerkan video hasil render Anda? Gabung ke **[Komunitas Telegram (`t.me/explainerskill`)](https://t.me/explainerskill)**:
 
 - **Ajukan Gaya YouTube**: kirim tautan channel atau video referensi — pilihan terbanyak akan segera ditambahkan ke katalog.
-- **Tampil di Showcase**: bagikan klip Anda untuk ditampilkan di README ini dan [@CrazyKaomei di X](https://x.com/CrazyKaomei).
+- **Tampil di Showcase**: bagikan klip Anda untuk ditampilkan di README ini dan [@AveryRunsAI di X](https://x.com/AveryRunsAI).
+
+🔔 **Ikuti [@AveryRunsAI](https://x.com/AveryRunsAI) di X untuk tutorial terbaru, alur produksi video 3D, dan tips pertumbuhan channel.**
 
 Untuk **animasi cerita stickman 2D berkarakter**, lihat proyek **11.000+ ★** kami [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).
 

@@ -1316,7 +1316,9 @@ ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
 想提名下一个要复刻的 YouTube 频道画风，或展示你做出的成片？欢迎加入 **[Telegram 创作者社群（`t.me/explainerskill`）](https://t.me/explainerskill)**：
 
 - **提名新频道画风**：发一个你想复刻的 YouTube 频道或参考视频链接，高票画风优先加入模板库。
-- **作品展示与互推**：晒出你渲染的短片，优秀作品将收录进本仓库主页并在 [X `@CrazyKaomei`](https://x.com/CrazyKaomei) 转发推荐。
+- **作品展示与互推**：晒出你渲染的短片，优秀作品将收录进本仓库主页并在 [X `@AveryRunsAI`](https://x.com/AveryRunsAI) 转发推荐。
+
+🔔 **在 X 上关注 [@AveryRunsAI](https://x.com/AveryRunsAI)，获取最新实操教程、纯代码 3D 视频工作流与频道增长技巧。**
 
 如果需要**角色表演驱动的 2D 火柴人叙事动画**，欢迎查看我们的 **11,000+ ★** 姊妹开源项目 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)（[火柴人 TG 群](https://t.me/stickmanskill)）。
 

@@ -486,7 +486,9 @@ export const README_PACKS = {
     communityBody: `Want a specific YouTube channel's visual style added next, or built a video with this skill? Join our **[Telegram Community (\`t.me/explainerskill\`)](https://t.me/explainerskill)**:
 
 - **Request a YouTube Style**: Drop a channel or reference video link + your niche — top community picks get built into the catalog next.
-- **Get Featured**: Share a clip you rendered to get showcased in this README and on [@CrazyKaomei on X](https://x.com/CrazyKaomei).`,
+- **Get Featured**: Share a clip you rendered to get showcased in this README and on [@AveryRunsAI on X](https://x.com/AveryRunsAI).
+
+🔔 **Follow [@AveryRunsAI](https://x.com/AveryRunsAI) on X for step-by-step tutorials, pure-code 3D video workflows, and faceless channel growth tips.**`,
     sisterText: "Need **character-led 2D stick-figure storytelling** instead of 3D & motion graphics? Explore our **11,000+ ★** sister project [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Stickman Telegram](https://t.me/stickmanskill)).",
     licenseHeading: "## License",
     licenseText: "Released under the [MIT License](LICENSE). Free for personal and commercial use.",
@@ -554,7 +556,9 @@ export const README_PACKS = {
     communityBody: `想提名下一个要复刻的 YouTube 频道画风，或展示你做出的成片？欢迎加入 **[Telegram 创作者社群（\`t.me/explainerskill\`）](https://t.me/explainerskill)**：
 
 - **提名新频道画风**：发一个你想复刻的 YouTube 频道或参考视频链接，高票画风优先加入模板库。
-- **作品展示与互推**：晒出你渲染的短片，优秀作品将收录进本仓库主页并在 [X \`@CrazyKaomei\`](https://x.com/CrazyKaomei) 转发推荐。`,
+- **作品展示与互推**：晒出你渲染的短片，优秀作品将收录进本仓库主页并在 [X \`@AveryRunsAI\`](https://x.com/AveryRunsAI) 转发推荐。
+
+🔔 **在 X 上关注 [@AveryRunsAI](https://x.com/AveryRunsAI)，获取最新实操教程、纯代码 3D 视频工作流与频道增长技巧。**`,
     sisterText: "如果需要**角色表演驱动的 2D 火柴人叙事动画**，欢迎查看我们的 **11,000+ ★** 姊妹开源项目 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)（[火柴人 TG 群](https://t.me/stickmanskill)）。",
     licenseHeading: "## 许可证",
     licenseText: "基于 [MIT License](LICENSE) 开源，个人与商业项目均可免费自由使用。",
@@ -592,7 +596,9 @@ const EXTRA_README_LOCALES = {
     communityBody: `次に再現してほしい YouTube チャンネルの提案や、本スキルで作成した動画の共有は **[Telegram コミュニティ（\`t.me/explainerskill\`）](https://t.me/explainerskill)** へ：
 
 - **新スタイルをリクエスト**：チャンネルや参考動画の URL を投稿してください。人気のスタイルから順に追加します。
-- **作例として掲載**：制作した動画をシェアすると、本 README や [X \`@CrazyKaomei\`](https://x.com/CrazyKaomei) で紹介します。`,
+- **作例として掲載**：制作した動画をシェアすると、本 README や [X \`@AveryRunsAI\`](https://x.com/AveryRunsAI) で紹介します。
+
+🔔 **X で [@AveryRunsAI](https://x.com/AveryRunsAI) をフォローして、最新チュートリアル、3D 動画制作ワークフロー、チャンネル成長のコツをチェック。**`,
     sisterText: "キャラクター主体の **2D 棒人間ストーリー動画**なら、**11,000+ ★** の姉妹スキル [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)（[Stickman Telegram](https://t.me/stickmanskill)）もご覧ください。",
   },
   ko: {
@@ -625,7 +631,9 @@ const EXTRA_README_LOCALES = {
     communityBody: `다음에 추가되길 원하는 YouTube 채널 화풍이 있거나 만든 영상을 공유하고 싶다면 **[Telegram 커뮤니티(\`t.me/explainerskill\`)](https://t.me/explainerskill)** 에 참여하세요:
 
 - **새 스타일 요청**: 원하는 YouTube 채널이나 참고 영상 링크를 올려 주시면 요청이 많은 스타일을 우선 제작합니다.
-- **작품 소개**: 이 스킬로 만든 영상을 공유해 주시면 README와 [X \`@CrazyKaomei\`](https://x.com/CrazyKaomei) 에 소개해 드립니다.`,
+- **작품 소개**: 이 스킬로 만든 영상을 공유해 주시면 README와 [X \`@AveryRunsAI\`](https://x.com/AveryRunsAI) 에 소개해 드립니다.
+
+🔔 **X에서 [@AveryRunsAI](https://x.com/AveryRunsAI)를 팔로우하고 최신 튜토리얼, 3D 영상 제작 워크플로, 채널 성장 팁을 확인하세요.**`,
     sisterText: "캐릭터 중심의 **2D 스틱맨 스토리 애니메이션**은 **11,000+ ★** 자매 프로젝트 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)([Stickman Telegram](https://t.me/stickmanskill))를 확인해 보세요.",
   },
   fr: {
@@ -652,7 +660,9 @@ const EXTRA_README_LOCALES = {
     communityBody: `Envie de proposer le style visuel d'une chaîne YouTube ou de montrer votre dernière vidéo ? Rejoignez notre **[Communauté Telegram (\`t.me/explainerskill\`)](https://t.me/explainerskill)** :
 
 - **Proposer un style YouTube** : partagez le lien d'une chaîne ou d'une vidéo de référence — les plus demandées rejoindront le catalogue.
-- **Être mis en avant** : publiez vos créations pour figurer dans ce README et sur [@CrazyKaomei sur X](https://x.com/CrazyKaomei).`,
+- **Être mis en avant** : publiez vos créations pour figurer dans ce README et sur [@AveryRunsAI sur X](https://x.com/AveryRunsAI).
+
+🔔 **Suivez [@AveryRunsAI](https://x.com/AveryRunsAI) sur X pour de nouveaux tutoriels, des workflows vidéo 3D et des conseils de croissance YouTube.**`,
     sisterText: "Pour des **animations narratives 2D avec personnages**, découvrez notre projet à **11 000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
   "pt-BR": {
@@ -679,7 +689,9 @@ const EXTRA_README_LOCALES = {
     communityBody: `Quer sugerir o estilo visual de um canal do YouTube ou mostrar um vídeo criado com esta skill? Entre na nossa **[Comunidade no Telegram (\`t.me/explainerskill\`)](https://t.me/explainerskill)**:
 
 - **Pedir um estilo**: envie o link de um canal ou vídeo de referência — os mais votados entram primeiro no catálogo.
-- **Aparecer no destaque**: compartilhe seu vídeo para aparecer neste README e no [@CrazyKaomei no X](https://x.com/CrazyKaomei).`,
+- **Aparecer no destaque**: compartilhe seu vídeo para aparecer neste README e no [@AveryRunsAI no X](https://x.com/AveryRunsAI).
+
+🔔 **Siga [@AveryRunsAI](https://x.com/AveryRunsAI) no X para novos tutoriais, fluxos de vídeo 3D em código e dicas de crescimento de canal.**`,
     sisterText: "Para **animações 2D narrativas com personagens stickman**, conheça nosso projeto com **11.000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
   tr: {
@@ -706,7 +718,9 @@ const EXTRA_README_LOCALES = {
     communityBody: `Eklenmesini istediğiniz bir YouTube kanal tarzı mı var veya bu araçla bir video mu ürettiniz? **[Telegram Topluluğumuza (\`t.me/explainerskill\`)](https://t.me/explainerskill)** katılın:
 
 - **Yeni stil iste**: Bir kanal veya referans video bağlantısı paylaşın — en çok istenenler kataloğa eklensin.
-- **Öne çık**: Ürettiğiniz videoyu paylaşın; seçilen çalışmalar bu README'de ve [X'te @CrazyKaomei](https://x.com/CrazyKaomei) hesabında yayınlansın.`,
+- **Öne çık**: Ürettiğiniz videoyu paylaşın; seçilen çalışmalar bu README'de ve [X'te @AveryRunsAI](https://x.com/AveryRunsAI) hesabında yayınlansın.
+
+🔔 **Yeni eğitimler, 3D video iş akışları ve kanal büyütme ipuçları için X’te [@AveryRunsAI](https://x.com/AveryRunsAI) hesabını takip edin.**`,
     sisterText: "Karakter odaklı **2D çöp adam hikâye animasyonları** için **11.000+ ★** alan [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Stickman Telegram](https://t.me/stickmanskill)) projemize göz atın.",
   },
   id: {
@@ -733,7 +747,9 @@ const EXTRA_README_LOCALES = {
     communityBody: `Ingin mengusulkan gaya visual channel YouTube berikutnya atau memamerkan video hasil render Anda? Gabung ke **[Komunitas Telegram (\`t.me/explainerskill\`)](https://t.me/explainerskill)**:
 
 - **Ajukan Gaya YouTube**: kirim tautan channel atau video referensi — pilihan terbanyak akan segera ditambahkan ke katalog.
-- **Tampil di Showcase**: bagikan klip Anda untuk ditampilkan di README ini dan [@CrazyKaomei di X](https://x.com/CrazyKaomei).`,
+- **Tampil di Showcase**: bagikan klip Anda untuk ditampilkan di README ini dan [@AveryRunsAI di X](https://x.com/AveryRunsAI).
+
+🔔 **Ikuti [@AveryRunsAI](https://x.com/AveryRunsAI) di X untuk tutorial terbaru, alur produksi video 3D, dan tips pertumbuhan channel.**`,
     sisterText: "Untuk **animasi cerita stickman 2D berkarakter**, lihat proyek **11.000+ ★** kami [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
   es: {
@@ -760,7 +776,9 @@ const EXTRA_README_LOCALES = {
     communityBody: `¿Quieres proponer el estilo visual de un canal de YouTube o mostrar tu último vídeo? Únete a nuestra **[Comunidad en Telegram (\`t.me/explainerskill\`)](https://t.me/explainerskill)**:
 
 - **Pedir un estilo**: envía el enlace de un canal o vídeo de referencia y los más votados se sumarán al catálogo.
-- **Salir destacado**: comparte tu vídeo para aparecer en este README y en [@CrazyKaomei en X](https://x.com/CrazyKaomei).`,
+- **Salir destacado**: comparte tu vídeo para aparecer en este README y en [@AveryRunsAI en X](https://x.com/AveryRunsAI).
+
+🔔 **Sigue a [@AveryRunsAI](https://x.com/AveryRunsAI) en X para nuevos tutoriales, flujos de trabajo de video 3D y consejos de crecimiento de canal.**`,
     sisterText: "Si buscas **animaciones narrativas 2D con personajes stickman**, explora nuestro proyecto con **11,000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
 };

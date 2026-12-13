@@ -1316,7 +1316,9 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 次に再現してほしい YouTube チャンネルの提案や、本スキルで作成した動画の共有は **[Telegram コミュニティ（`t.me/explainerskill`）](https://t.me/explainerskill)** へ：
 
 - **新スタイルをリクエスト**：チャンネルや参考動画の URL を投稿してください。人気のスタイルから順に追加します。
-- **作例として掲載**：制作した動画をシェアすると、本 README や [X `@CrazyKaomei`](https://x.com/CrazyKaomei) で紹介します。
+- **作例として掲載**：制作した動画をシェアすると、本 README や [X `@AveryRunsAI`](https://x.com/AveryRunsAI) で紹介します。
+
+🔔 **X で [@AveryRunsAI](https://x.com/AveryRunsAI) をフォローして、最新チュートリアル、3D 動画制作ワークフロー、チャンネル成長のコツをチェック。**
 
 キャラクター主体の **2D 棒人間ストーリー動画**なら、**11,000+ ★** の姉妹スキル [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)（[Stickman Telegram](https://t.me/stickmanskill)）もご覧ください。
 
