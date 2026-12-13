@@ -6,6 +6,19 @@
 
 **Recrea el estilo de 100+ canales icónicos de 3D y animación de YouTube solo con código, con $0 de coste de generación por IA.**
 
+<p align="center">
+  <a href="https://github.com/kaomei/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/kaomei/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
+  <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
+  <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://img.shields.io/badge/Templates-132_Pure_Code-2563eb?style=flat-square" alt="132 Pure-Code Templates" /></a>
+  <img src="https://img.shields.io/badge/AI_Video_API-%240-16a34a?style=flat-square" alt="$0 AI Video API Cost" />
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Agents-Claude_Code_%C2%B7_Codex_%C2%B7_Antigravity_%C2%B7_Cursor-0f172a?style=flat-square" alt="Supported Agents" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748b?style=flat-square" alt="MIT License" /></a>
+</p>
+
+💬 **1 prompt** → 🎨 **Elige entre 100+ estilos virales de YouTube** → 🎬 **MP4 1080p listo (voz, subtítulos y sonido)**
+
+<br/>
+
 Desde Vox, Kurzgesagt y Fern hasta 3Blue1Brown, LEMMiNO y Branch Education, explora **132 plantillas deterministas** en `Three.js`, `WebGL` y `Canvas`. Los desarrolladores disponen de **32 plantillas** para lanzamientos en 3D, demostraciones de CLI y Shorts. Renderiza en 1080p en tu equipo con **Claude Code**, **Codex**, **Antigravity** o **Cursor**.
 
 [**Estudio 60fps ↗**](https://kaomei.github.io/explainer-video/?lang=es) · [Inicio Rápido](#quick-start) · [132 Estilos](#styles) · [FAQ](#faq) · [Comunidad](#community) · [MIT](LICENSE)
@@ -19,6 +32,109 @@ Desde Vox, Kurzgesagt y Fern hasta 3Blue1Brown, LEMMiNO y Branch Education, expl
 <sub><a href="https://kaomei.github.io/explainer-video/?lang=es"><b>▶ Ver tráiler completo de 40s con sonido en el estudio interactivo a 60fps ↗</b></a></sub>
 
 </div>
+
+---
+
+## Why Explainer Video?
+
+| Approach | Text & Data Accuracy | Cost per Video | Effort & Style Library |
+| :--- | :--- | :--- | :--- |
+| **AI Video Models** (Sora / Runway / Kling) | Garbled text, hallucinated numbers & charts | $5 – $30 / video (gacha retries) | Unpredictable look; changing 1 word means re-rolling |
+| **Coding from Scratch** (Remotion / Manim) | Crisp programmatic text | $0 | Hours of manual scene & camera scaffolding |
+| **Explainer Video (This Skill)** | **Crisp 1080p 3D & Canvas + auto overlap QA** | **$0 API bills** | **1 prompt picks from 100+ battle-tested YouTube channel styles** |
+
+---
+
+## Estilos Icónicos de YouTube (Top 12)
+
+De @alanbecker (30M), @kurzgesagt (25.9M) y @TEDEd (21M) a @Vox (12.7M), @3blue1brown (8.83M) y @fern-tv (5.77M) — haz clic para ver a 60fps:
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/desktop-stickman-studio.webp" width="100%" alt="Desktop Stickman Studio" /></a><br/>
+      <a href="styles/desktop-stickman-studio/STYLE.md"><b>Desktop Stickman Studio</b></a> <sub><code>desktop-stickman-studio</code></sub><br/>
+      <sub>A stick figure steals the marquee tool and turns the tables on a very pushy cursor.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@alanbecker">@alanbecker</a> (30M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/kurzgesagt-cosmos.webp" width="100%" alt="Kurzgesagt Bold Vector Cosmos" /></a><br/>
+      <a href="styles/kurzgesagt-cosmos/STYLE.md"><b>Kurzgesagt Bold Vector Cosmos</b></a> <sub><code>kurzgesagt-cosmos</code></sub><br/>
+      <sub>A seaside expedition follows a beam of white light through a crystal and into a sky full of color.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@kurzgesagt">@kurzgesagt</a> (25.9M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/teded-editorial-cutout.webp" width="100%" alt="TED-Ed Rich Editorial Cutout Animation" /></a><br/>
+      <a href="styles/teded-editorial-cutout/STYLE.md"><b>TED-Ed Rich Editorial Cutout Animation</b></a> <sub><code>teded-editorial-cutout</code></sub><br/>
+      <sub>A breeze turns a dandelion's white filaments into a tiny traveler's parachute.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@TEDEd">@TEDEd</a> (21M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/vox-halftone.webp" width="100%" alt="Vox Documentary Editorial &amp; Relief Map" /></a><br/>
+      <a href="styles/vox-halftone/STYLE.md"><b>Vox Documentary Editorial &amp; Relief Map</b></a> <sub><code>vox-halftone</code></sub><br/>
+      <sub>Trace Vancouver’s shoreline from orbit, then see how a slender tower meets the street.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Vox">@Vox</a> (12.7M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/llm-transformer-3d.webp" width="100%" alt="Inside an LLM" /></a><br/>
+      <a href="styles/llm-transformer-3d/STYLE.md"><b>Inside an LLM</b></a> <sub><code>llm-transformer-3d</code></sub><br/>
+      <sub>Follow four tokens through a stack of matrices to see how context shapes the next word.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@3blue1brown">@3blue1brown</a> (8.83M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/geopolitics-chokepoint.webp" width="100%" alt="Maritime Chokepoint Atlas" /></a><br/>
+      <a href="styles/geopolitics-chokepoint/STYLE.md"><b>Maritime Chokepoint Atlas</b></a> <sub><code>geopolitics-chokepoint</code></sub><br/>
+      <sub>Dive from a paper globe to tanker level, measure a strait and follow the oil east.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@johnnyharris">@johnnyharris</a> (6.4M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/lemmino-noir-dossier.webp" width="100%" alt="LEMMiNO Obsidian Minimalist Dossier" /></a><br/>
+      <a href="styles/lemmino-noir-dossier/STYLE.md"><b>LEMMiNO Obsidian Minimalist Dossier</b></a> <sub><code>lemmino-noir-dossier</code></sub><br/>
+      <sub>An ink portrait leads to a single red landing and two witnesses, seventy-five minutes apart.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@LEMMiNO">@LEMMiNO</a> (5.8M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/fern-3d-crime-room.webp" width="100%" alt="3D Architectural Crime Reconstruction" /></a><br/>
+      <a href="styles/fern-3d-crime-room/STYLE.md"><b>3D Architectural Crime Reconstruction</b></a> <sub><code>fern-3d-crime-room</code></sub><br/>
+      <sub>A steel door swings open. Follow a seven-second walk through the vault, then read the route on the floor plan.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@fern-tv">@fern-tv</a> (5.77M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/machine-cutaway-3d.webp" width="100%" alt="3D Machine Cutaway" /></a><br/>
+      <a href="styles/machine-cutaway-3d/STYLE.md"><b>3D Machine Cutaway</b></a> <sub><code>machine-cutaway-3d</code></sub><br/>
+      <sub>Follow a moving part from the whole machine into a working cross section and back.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@JaredOwen">@JaredOwen</a> (4.45M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/3d-globe-network.webp" width="100%" alt="Orbital &amp; Subsea Globe" /></a><br/>
+      <a href="styles/3d-globe-network/STYLE.md"><b>Orbital &amp; Subsea Globe</b></a> <sub><code>3d-globe-network</code></sub><br/>
+      <sub>Trace a signal across the Atlantic, inside an armored fiber cable and through low Earth orbit.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@neoexplains">@neoexplains</a> (3.05M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/branch-hardware-3d.webp" width="100%" alt="Branch Education 3D Chip &amp; Hardware" /></a><br/>
+      <a href="styles/branch-hardware-3d/STYLE.md"><b>Branch Education 3D Chip &amp; Hardware</b></a> <sub><code>branch-hardware-3d</code></sub><br/>
+      <sub>Follow a processor from its voltage regulators down to a single conducting channel.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@BranchEducation">@BranchEducation</a> (2.78M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/wealth-scale-skyscraper.webp" width="100%" alt="3D Million vs Billion Skyscraper Scale" /></a><br/>
+      <a href="styles/wealth-scale-skyscraper/STYLE.md"><b>3D Million vs Billion Skyscraper Scale</b></a> <sub><code>wealth-scale-skyscraper</code></sub><br/>
+      <sub>Stand beside a million-dollar cube, then watch a thousand of them rise above the city.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@MetaBallStudios">@MetaBallStudios</a> (1.98M)</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -79,77 +195,6 @@ ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
 
 ---
 
-## Mundos Físicos 3D Destacados
-
-Iluminación ACESFilmic, sombras reales, cristal refractivo y transiciones de papel rasgado:
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/wealth-scale-skyscraper.webp" width="100%" alt="3D Million vs Billion Skyscraper Scale" /></a><br/>
-      <a href="styles/wealth-scale-skyscraper/STYLE.md"><b>3D Million vs Billion Skyscraper Scale</b></a> <sub><code>wealth-scale-skyscraper</code></sub><br/>
-      <sub>Stand beside a million-dollar cube, then watch a thousand of them rise above the city.</sub><br/>
-      <sub>Inspired by <a href="https://www.youtube.com/@MetaBallStudios">@MetaBallStudios</a> (1.98M)</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/domino-chain-3d.webp" width="100%" alt="Exponential Domino Chain" /></a><br/>
-      <a href="styles/domino-chain-3d/STYLE.md"><b>Exponential Domino Chain</b></a> <sub><code>domino-chain-3d</code></sub><br/>
-      <sub>A steel ball tips a five-centimetre domino. The thirtieth towers over the park at 101 metres.</sub><br/>
-      <sub>Inspired by <a href="https://www.youtube.com/@Dominoeffectsimulation">@Dominoeffectsimulation</a> (1.86M)</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/pareto-80-20-lever.webp" width="100%" alt="The 80/20 Asymmetric Fulcrum" /></a><br/>
-      <a href="styles/pareto-80-20-lever/STYLE.md"><b>The 80/20 Asymmetric Fulcrum</b></a> <sub><code>pareto-80-20-lever</code></sub><br/>
-      <sub>Four iron weights, one gold ball. See how a small share of the work can drive most of the results.</sub><br/>
-      <sub>Inspired by <a href="https://www.youtube.com/@BetterThanYesterday">@BetterThanYesterday</a> (2.62M)</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/fern-3d-crime-room.webp" width="100%" alt="3D Architectural Crime Reconstruction" /></a><br/>
-      <a href="styles/fern-3d-crime-room/STYLE.md"><b>3D Architectural Crime Reconstruction</b></a> <sub><code>fern-3d-crime-room</code></sub><br/>
-      <sub>A steel door swings open. Follow a seven-second walk through the vault, then read the route on the floor plan.</sub><br/>
-      <sub>Inspired by <a href="https://www.youtube.com/@fern-tv">@fern-tv</a> (5.77M)</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/spotlight-map-flyover.webp" width="100%" alt="Dark Topographic Spotlight Map" /></a><br/>
-      <a href="styles/spotlight-map-flyover/STYLE.md"><b>Dark Topographic Spotlight Map</b></a> <sub><code>spotlight-map-flyover</code></sub><br/>
-      <sub>A spotlight follows one gold container from a ship in Honolulu to a barge bound for Hilo.</sub><br/>
-      <sub>Inspired by <a href="https://www.youtube.com/@Wendoverproductions">@Wendoverproductions</a> (4.92M)</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/sunnyv2-rise-fall.webp" width="100%" alt="Creator Rise &amp; Fall Chronicle" /></a><br/>
-      <a href="styles/sunnyv2-rise-fall/STYLE.md"><b>Creator Rise &amp; Fall Chronicle</b></a> <sub><code>sunnyv2-rise-fall</code></sub><br/>
-      <sub>A skater spends four years building an audience. In three minutes, 4.2 million subscribers leave.</sub><br/>
-      <sub>Inspired by <a href="https://www.youtube.com/@SunnyV2">@SunnyV2</a> (4.4M)</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/ai-automation-pipeline.webp" width="100%" alt="Autonomous Content &amp; Lead Pipeline" /></a><br/>
-      <a href="styles/ai-automation-pipeline/STYLE.md"><b>Autonomous Content &amp; Lead Pipeline</b></a> <sub><code>ai-automation-pipeline</code></sub><br/>
-      <sub>Slate marbles pass through three brass gates and a glass prism. A stream of gold takes over the flywheel.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/liquid-glass-manifesto.webp" width="100%" alt="Editorial Serif × Liquid Glass Manifesto" /></a><br/>
-      <a href="styles/liquid-glass-manifesto/STYLE.md"><b>Editorial Serif × Liquid Glass Manifesto</b></a> <sub><code>liquid-glass-manifesto</code></sub><br/>
-      <sub>Three turning optics bring a suspended pair of crimson and cobalt spheres into and out of focus.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/macbook-3d-showcase.webp" width="100%" alt="Titanium Laptop Reveal" /></a><br/>
-      <a href="styles/macbook-3d-showcase/STYLE.md"><b>Titanium Laptop Reveal</b></a> <sub><code>macbook-3d-showcase</code></sub><br/>
-      <sub>A hinged notebook opens on a porcelain turntable. Its live blue display carries the camera into a personalized repository launch.</sub>
-    </td>
-    <td width="50%"></td>
-  </tr>
-</table>
-
----
-
 <a id="styles"></a>
 
 ## Catálogo Completo — 132 Estilos en 8 Colecciones
@@ -160,7 +205,11 @@ Every template natively reframes camera, typography, and safe zones for both **`
 
 <br/>
 
-### <a id="01-product-launch"></a>01 · Productos y Lanzamientos
+<a id="01-product-launch"></a>
+<details>
+<summary><b>01 · Productos y Lanzamientos</b> <sub>(10 estilos — Haz clic para ver las vistas previas)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=es#01-product-launch">
@@ -235,7 +284,13 @@ Every template natively reframes camera, typography, and safe zones for both **`
   </tr>
 </table>
 
-### <a id="02-viral-shorts"></a>02 · Shorts Virales y Tops
+</details>
+
+<a id="02-viral-shorts"></a>
+<details>
+<summary><b>02 · Shorts Virales y Tops</b> <sub>(11 estilos · @TheInfographicsShow, @CasuallyExplained, @theangryexplainer — Haz clic para ver las vistas previas)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=es#02-viral-shorts">
@@ -321,7 +376,13 @@ Every template natively reframes camera, typography, and safe zones for both **`
   </tr>
 </table>
 
-### <a id="03-ai-tech"></a>03 · Flujos IA y Reseñas
+</details>
+
+<a id="03-ai-tech"></a>
+<details>
+<summary><b>03 · Flujos IA y Reseñas</b> <sub>(18 estilos · @3blue1brown, @BranchEducation, @ByteByteGo, @DataIsBeautifulOfficial — Haz clic para ver las vistas previas)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=es#03-ai-tech">
@@ -452,7 +513,13 @@ Every template natively reframes camera, typography, and safe zones for both **`
   </tr>
 </table>
 
-### <a id="04-documentary"></a>04 · Investigación y Casos
+</details>
+
+<a id="04-documentary"></a>
+<details>
+<summary><b>04 · Investigación y Casos</b> <sub>(14 estilos · @Vox, @LEMMiNO, @fern-tv, @ColdFusion — Haz clic para ver las vistas previas)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=es#04-documentary">
@@ -565,7 +632,13 @@ Every template natively reframes camera, typography, and safe zones for both **`
   </tr>
 </table>
 
-### <a id="05-finance-maps"></a>05 · Negocios y Mapas
+</details>
+
+<a id="05-finance-maps"></a>
+<details>
+<summary><b>05 · Negocios y Mapas</b> <sub>(31 estilos · @OverSimplified, @RealLifeLore, @johnnyharris, @Wendoverproductions — Haz clic para ver las vistas previas)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=es#05-finance-maps">
@@ -799,7 +872,13 @@ Every template natively reframes camera, typography, and safe zones for both **`
   </tr>
 </table>
 
-### <a id="06-science-3d"></a>06 · Escala 3D y Ciencia
+</details>
+
+<a id="06-science-3d"></a>
+<details>
+<summary><b>06 · Escala 3D y Ciencia</b> <sub>(33 estilos · @kurzgesagt, @nucleusmedicalmedia, @Lesics, @JaredOwen — Haz clic para ver las vistas previas)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=es#06-science-3d">
@@ -1047,7 +1126,13 @@ Every template natively reframes camera, typography, and safe zones for both **`
   </tr>
 </table>
 
-### <a id="07-courses-books"></a>07 · Mentalidad y Libros
+</details>
+
+<a id="07-courses-books"></a>
+<details>
+<summary><b>07 · Mentalidad y Libros</b> <sub>(9 estilos · @alanbecker, @theschooloflifetv, @CGPGrey, @BetterThanYesterday — Haz clic para ver las vistas previas)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=es#07-courses-books">
@@ -1127,7 +1212,13 @@ Every template natively reframes camera, typography, and safe zones for both **`
   </tr>
 </table>
 
-### <a id="08-creative-brand"></a>08 · Cine y Arte Visual
+</details>
+
+<a id="08-creative-brand"></a>
+<details>
+<summary><b>08 · Cine y Arte Visual</b> <sub>(6 estilos · @TEDEd, @Tifo — Haz clic para ver las vistas previas)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=es#08-creative-brand">
@@ -1179,6 +1270,8 @@ Every template natively reframes camera, typography, and safe zones for both **`
     </td>
   </tr>
 </table>
+
+</details>
 
 ---
 

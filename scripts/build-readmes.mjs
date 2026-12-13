@@ -71,6 +71,21 @@ function buildStyleGrid(stylesList, locale, galleryUrl) {
   return html;
 }
 
+const README_TOP12_IDS = [
+  "desktop-stickman-studio",
+  "kurzgesagt-cosmos",
+  "teded-editorial-cutout",
+  "vox-halftone",
+  "llm-transformer-3d",
+  "geopolitics-chokepoint",
+  "lemmino-noir-dossier",
+  "fern-3d-crime-room",
+  "machine-cutaway-3d",
+  "3d-globe-network",
+  "branch-hardware-3d",
+  "wealth-scale-skyscraper",
+];
+
 function buildLocaleReadme(locale, styles, stations) {
   const pack = README_PACKS[locale] || README_PACKS.en;
   const sitePack = SITE_PACKS[locale] || SITE_PACKS.en;
@@ -78,9 +93,8 @@ function buildLocaleReadme(locale, styles, stations) {
   const assetLang = useZhAssets ? "zh" : "en";
   const galleryUrl = locale === "en" ? `${PAGES_ASSET_BASE}/` : `${PAGES_ASSET_BASE}/?lang=${locale}`;
 
-  const featured = styles
-    .filter((s) => s.featured)
-    .sort((a, b) => (a.featuredRank || 99) - (b.featuredRank || 99));
+  const byId = new Map(styles.map((s) => [s.id, s]));
+  const featured = README_TOP12_IDS.map((id) => byId.get(id)).filter(Boolean);
 
   const featuredBlock =
     featured.length > 0
@@ -99,10 +113,13 @@ function buildLocaleReadme(locale, styles, stations) {
     const st = stations[i];
     const num = String(i + 1).padStart(2, "0");
     const label = (sitePack.stations && sitePack.stations[st.id]) || (useZhAssets ? st.titleZh : st.titleEn);
-    const headingText = useZhAssets ? `${st.titleZh}（${st.titleEn}）` : `${num} · ${label}`;
-    stationBlocks += `### <a id="${st.id}"></a>${headingText}\n\n`;
-    stationBlocks += `<p align="center">\n`;
-    // Station WebPs bake in the count from the last full card render.
+    const headingText = useZhAssets ? `${st.titleZh}（${st.titleEn}）` : label;
+    const handles = st.styles
+      .filter((s) => s.benchmarkChannel?.handle)
+      .sort((a, b) => (b.benchmarkChannel.subscribers || 0) - (a.benchmarkChannel.subscribers || 0))
+      .slice(0, 4)
+      .map((s) => escapeHtml(s.benchmarkChannel.handle));
+    const handlesNote = handles.length ? ` · ${handles.join(", ")}` : "";
     const banner = st.styles.every((s) => s.hasCard)
       ? buildThemedPicture(
           `${PAGES_ASSET_BASE}/readme/stations/${st.id}-${assetLang}-dark.webp`,
@@ -110,14 +127,26 @@ function buildLocaleReadme(locale, styles, stations) {
           `${num} · ${label}`
         )
       : `<img src="${PAGES_ASSET_BASE}/logo.svg" width="18" alt="" /> ${st.styles.length} ${sitePack.countSuffix} · ${pack.nav[0]}`;
-    stationBlocks += `  <a href="${galleryUrl}#${st.id}">\n  ${banner}\n  </a>\n`;
-    stationBlocks += `</p>\n\n`;
+
+    stationBlocks += `<a id="${st.id}"></a>\n<details>\n`;
+    stationBlocks += `<summary><b>${num} · ${escapeHtml(headingText)}</b> <sub>(${st.styles.length} ${escapeHtml(sitePack.countSuffix)}${handlesNote} — ${escapeHtml(pack.expandDrawerHint)})</sub></summary>\n\n<br/>\n\n`;
+    stationBlocks += `<p align="center">\n  <a href="${galleryUrl}#${st.id}">\n  ${banner}\n  </a>\n</p>\n\n`;
     stationBlocks += buildStyleGrid(st.styles, locale, galleryUrl);
+    stationBlocks += `</details>\n\n`;
   }
 
   const faqBlocks = pack.faqs
     .map(([q, a], idx) => `<details${idx < 2 ? " open" : ""}>\n<summary><b>${q}</b></summary>\n\n${a}\n\n</details>`)
     .join("\n\n");
+
+  const badgesBar = `<p align="center">
+  <a href="https://github.com/kaomei/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/kaomei/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
+  <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
+  <a href="${galleryUrl}"><img src="https://img.shields.io/badge/Templates-132_Pure_Code-2563eb?style=flat-square" alt="132 Pure-Code Templates" /></a>
+  <img src="https://img.shields.io/badge/AI_Video_API-%240-16a34a?style=flat-square" alt="$0 AI Video API Cost" />
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Agents-Claude_Code_%C2%B7_Codex_%C2%B7_Antigravity_%C2%B7_Cursor-0f172a?style=flat-square" alt="Supported Agents" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748b?style=flat-square" alt="MIT License" /></a>
+</p>`;
 
   return `<div align="center">
 
@@ -126,6 +155,12 @@ function buildLocaleReadme(locale, styles, stations) {
 # Explainer Video
 
 **${pack.studioLead}**
+
+${badgesBar}
+
+${pack.workflowLine}
+
+<br/>
 
 ${pack.studioSub}
 
@@ -143,7 +178,13 @@ ${pack.studioSub}
 
 ---
 
-<a id="quick-start"></a>
+${pack.whyHeading}
+
+${pack.whyTable}
+
+---
+
+${featuredBlock}<a id="quick-start"></a>
 
 ${pack.quickHeading}
 
@@ -200,7 +241,7 @@ ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
 
 ---
 
-${featuredBlock}<a id="styles"></a>
+<a id="styles"></a>
 
 ${pack.catalogHeading}
 

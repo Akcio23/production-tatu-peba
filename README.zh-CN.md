@@ -6,6 +6,19 @@
 
 **用纯代码 1:1 复刻 100+ 爆款 YouTube 3D 与动画频道画风（$0 生图账单）。**
 
+<p align="center">
+  <a href="https://github.com/kaomei/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/kaomei/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
+  <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
+  <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://img.shields.io/badge/Templates-132_Pure_Code-2563eb?style=flat-square" alt="132 Pure-Code Templates" /></a>
+  <img src="https://img.shields.io/badge/AI_Video_API-%240-16a34a?style=flat-square" alt="$0 AI Video API Cost" />
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Agents-Claude_Code_%C2%B7_Codex_%C2%B7_Antigravity_%C2%B7_Cursor-0f172a?style=flat-square" alt="Supported Agents" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748b?style=flat-square" alt="MIT License" /></a>
+</p>
+
+💬 **发一句话选题** → 🎨 **套用 100+ 油管爆款画风** → 🎬 **本地直出 1080p 成片（含配音 · 字幕 · 音效）**
+
+<br/>
+
 涵盖 Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education 等频道画风。共 **132 款确定性模板**，含 **32 款开发者 3D 产品发布、命令行演示与 Shorts 模板**。基于 `Three.js`、`WebGL` 和 `Canvas`，可用 **Claude Code**、**Codex**、**Google Antigravity** 或 **Cursor** 在本地导出 1080p 视频。
 
 [**60fps 在线审片室 ↗**](https://kaomei.github.io/explainer-video/?lang=zh-CN) · [快速上手](#quick-start) · [132 款风格](#styles) · [常见问题](#faq) · [社区](#community) · [MIT](LICENSE)
@@ -19,6 +32,109 @@
 <sub><a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><b>▶ 点此打开在线 60fps 审片室，观看带原声配乐的 40s 完整版宣传片 ↗</b></a></sub>
 
 </div>
+
+---
+
+## 为什么用它？
+
+| 方案 | 画面与文字精准度 | 单条成本 | 上手门槛与画风库 |
+| :--- | :--- | :--- | :--- |
+| **AI 视频大模型**（Sora / 可灵 / Runway） | 文字、数字与图表经常乱码变形 | $5 – $30 / 条（反复抽卡） | 风格不可控，改一个字要重新生成 |
+| **从零手写代码**（Remotion / Manim） | 文字锐利精准 | $0 | 需自己写几百行场景与镜头代码 |
+| **Explainer Video（本仓库）** | **1080p 纯代码矢量/3D，文字零乱码 + 自动防遮挡质检** | **$0 API 账单** | **1 句提示词直接套用 100+ 成熟油管频道画风** |
+
+---
+
+## 顶流油管频道复刻精选（12 大高粉代表作）
+
+涵盖 @alanbecker（30M）、@kurzgesagt（25.9M）、@TEDEd（21M）、@Vox（12.7M）、@3blue1brown（8.83M）、@fern-tv（5.77M）等王牌画风——点击任意动图进入 60fps 在线审片室：
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/desktop-stickman-studio.webp" width="100%" alt="桌面交互火柴人剧场" /></a><br/>
+      <a href="styles/desktop-stickman-studio/STYLE.md"><b>桌面交互火柴人剧场</b></a> <sub><code>desktop-stickman-studio</code></sub><br/>
+      <sub>火柴人从工具栏拽下选框，反手框住了追着它跑的光标。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@alanbecker">@alanbecker</a>（30M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/kurzgesagt-cosmos.webp" width="100%" alt="Kurzgesagt 高饱和扁平矢量宇宙科普" /></a><br/>
+      <a href="styles/kurzgesagt-cosmos/STYLE.md"><b>Kurzgesagt 高饱和扁平矢量宇宙科普</b></a> <sub><code>kurzgesagt-cosmos</code></sub><br/>
+      <sub>一场海上探险，追着一束白光穿过晶体，看它如何分成满天彩虹。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@kurzgesagt">@kurzgesagt</a>（25.9M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/teded-editorial-cutout.webp" width="100%" alt="TED-Ed 艺术感扁平插画与纸艺剧场" /></a><br/>
+      <a href="styles/teded-editorial-cutout/STYLE.md"><b>TED-Ed 艺术感扁平插画与纸艺剧场</b></a> <sub><code>teded-editorial-cutout</code></sub><br/>
+      <sub>一阵风把蒲公英的白绒毛撑成了小旅客的降落伞。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@TEDEd">@TEDEd</a>（21M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/vox-halftone.webp" width="100%" alt="Vox 深度新闻地形图与批注画风" /></a><br/>
+      <a href="styles/vox-halftone/STYLE.md"><b>Vox 深度新闻地形图与批注画风</b></a> <sub><code>vox-halftone</code></sub><br/>
+      <sub>从卫星地形图推近温哥华海岸，拆解细高塔楼如何与街道衔接。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Vox">@Vox</a>（12.7M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/llm-transformer-3d.webp" width="100%" alt="走进大语言模型" /></a><br/>
+      <a href="styles/llm-transformer-3d/STYLE.md"><b>走进大语言模型</b></a> <sub><code>llm-transformer-3d</code></sub><br/>
+      <sub>跟随四个词元穿过层层矩阵，看上下文如何影响下一个词的预测。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@3blue1brown">@3blue1brown</a>（8.83M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/geopolitics-chokepoint.webp" width="100%" alt="海峡航运立体图谱" /></a><br/>
+      <a href="styles/geopolitics-chokepoint/STYLE.md"><b>海峡航运立体图谱</b></a> <sub><code>geopolitics-chokepoint</code></sub><br/>
+      <sub>从纸质地球仪俯冲至油轮航道，量出海峡最窄处，追踪石油东运路线。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@johnnyharris">@johnnyharris</a>（6.4M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/lemmino-noir-dossier.webp" width="100%" alt="LEMMiNO 极简暗黑空间档案片" /></a><br/>
+      <a href="styles/lemmino-noir-dossier/STYLE.md"><b>LEMMiNO 极简暗黑空间档案片</b></a> <sub><code>lemmino-noir-dossier</code></sub><br/>
+      <sub>从一幅黑白版画走进红色楼梯平台，追溯两次目击之间的七十五分钟。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@LEMMiNO">@LEMMiNO</a>（5.8M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/fern-3d-crime-room.webp" width="100%" alt="Fern 风三维案件空间还原" /></a><br/>
+      <a href="styles/fern-3d-crime-room/STYLE.md"><b>Fern 风三维案件空间还原</b></a> <sub><code>fern-3d-crime-room</code></sub><br/>
+      <sub>钢门开启，镜头跟随人影走过金库走廊。七秒后，俯视蓝图显出完整路径。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@fern-tv">@fern-tv</a>（5.77M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/machine-cutaway-3d.webp" width="100%" alt="机械剖视三维拆解" /></a><br/>
+      <a href="styles/machine-cutaway-3d/STYLE.md"><b>机械剖视三维拆解</b></a> <sub><code>machine-cutaway-3d</code></sub><br/>
+      <sub>从整机追到运动部件，剖开外壳看清原理，再回到现场看它如何做功。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@JaredOwen">@JaredOwen</a>（4.45M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/3d-globe-network.webp" width="100%" alt="三维地球光缆与航路" /></a><br/>
+      <a href="styles/3d-globe-network/STYLE.md"><b>三维地球光缆与航路</b></a> <sub><code>3d-globe-network</code></sub><br/>
+      <sub>跟随信号跨越大西洋，剖开铠装海缆，再升至近地轨道。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@neoexplains">@neoexplains</a>（3.05M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/branch-hardware-3d.webp" width="100%" alt="Branch 级芯片与计算机 3D 剖视" /></a><br/>
+      <a href="styles/branch-hardware-3d/STYLE.md"><b>Branch 级芯片与计算机 3D 剖视</b></a> <sub><code>branch-hardware-3d</code></sub><br/>
+      <sub>从主板供电区推向芯片内部，看晶体管的导电沟道如何形成。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@BranchEducation">@BranchEducation</a>（2.78M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/wealth-scale-skyscraper.webp" width="100%" alt="百万与十亿美元的三维尺度" /></a><br/>
+      <a href="styles/wealth-scale-skyscraper/STYLE.md"><b>百万与十亿美元的三维尺度</b></a> <sub><code>wealth-scale-skyscraper</code></sub><br/>
+      <sub>从一块代表百万美元的金色立方体出发，看一千块如何叠成高楼。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@MetaBallStudios">@MetaBallStudios</a>（1.98M 订阅）</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -79,77 +195,6 @@ ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
 
 ---
 
-## 镇馆三维物理奇观（12 款代表作）
-
-ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸张物理撕裂转场——彻底告别黑底发光仪表盘：
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/wealth-scale-skyscraper.webp" width="100%" alt="百万与十亿美元的三维尺度" /></a><br/>
-      <a href="styles/wealth-scale-skyscraper/STYLE.md"><b>百万与十亿美元的三维尺度</b></a> <sub><code>wealth-scale-skyscraper</code></sub><br/>
-      <sub>从一块代表百万美元的金色立方体出发，看一千块如何叠成高楼。</sub><br/>
-      <sub>视觉对标 <a href="https://www.youtube.com/@MetaBallStudios">@MetaBallStudios</a>（1.98M 订阅）</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/domino-chain-3d.webp" width="100%" alt="三维多米诺复利连锁" /></a><br/>
-      <a href="styles/domino-chain-3d/STYLE.md"><b>三维多米诺复利连锁</b></a> <sub><code>domino-chain-3d</code></sub><br/>
-      <sub>钢珠撞倒五厘米高的第一块骨牌，连锁反应一路传到公园里高达一百零一米的第三十块。</sub><br/>
-      <sub>视觉对标 <a href="https://www.youtube.com/@Dominoeffectsimulation">@Dominoeffectsimulation</a>（1.86M 订阅）</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/pareto-80-20-lever.webp" width="100%" alt="二八定律非对称杠杆模型" /></a><br/>
-      <a href="styles/pareto-80-20-lever/STYLE.md"><b>二八定律非对称杠杆模型</b></a> <sub><code>pareto-80-20-lever</code></sub><br/>
-      <sub>四枚铁砝码，一颗金球。用长臂杠杆演示为什么少数任务能带来大部分成果。</sub><br/>
-      <sub>视觉对标 <a href="https://www.youtube.com/@BetterThanYesterday">@BetterThanYesterday</a>（2.62M 订阅）</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/fern-3d-crime-room.webp" width="100%" alt="Fern 风三维案件空间还原" /></a><br/>
-      <a href="styles/fern-3d-crime-room/STYLE.md"><b>Fern 风三维案件空间还原</b></a> <sub><code>fern-3d-crime-room</code></sub><br/>
-      <sub>钢门开启，镜头跟随人影走过金库走廊。七秒后，俯视蓝图显出完整路径。</sub><br/>
-      <sub>视觉对标 <a href="https://www.youtube.com/@fern-tv">@fern-tv</a>（5.77M 订阅）</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/spotlight-map-flyover.webp" width="100%" alt="聚光灯暗黑地缘故事地图" /></a><br/>
-      <a href="styles/spotlight-map-flyover/STYLE.md"><b>聚光灯暗黑地缘故事地图</b></a> <sub><code>spotlight-map-flyover</code></sub><br/>
-      <sub>从远洋货轮到岛际驳船，一束光追踪集装箱在夏威夷的旅程。</sub><br/>
-      <sub>视觉对标 <a href="https://www.youtube.com/@Wendoverproductions">@Wendoverproductions</a>（4.92M 订阅）</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/sunnyv2-rise-fall.webp" width="100%" alt="网红塌房与掉粉纪实" /></a><br/>
-      <a href="styles/sunnyv2-rise-fall/STYLE.md"><b>网红塌房与掉粉纪实</b></a> <sub><code>sunnyv2-rise-fall</code></sub><br/>
-      <sub>一名滑板创作者用了四年积累观众，却在三分钟内失去 420 万订阅者。</sub><br/>
-      <sub>视觉对标 <a href="https://www.youtube.com/@SunnyV2">@SunnyV2</a>（4.4M 订阅）</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/ai-automation-pipeline.webp" width="100%" alt="全自动 AI 工作流引擎" /></a><br/>
-      <a href="styles/ai-automation-pipeline/STYLE.md"><b>全自动 AI 工作流引擎</b></a> <sub><code>ai-automation-pipeline</code></sub><br/>
-      <sub>石墨色弹珠穿过三道黄铜环与玻璃棱镜，化为一串金珠，带动飞轮。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/liquid-glass-manifesto.webp" width="100%" alt="液态毛玻璃与衬线宣言大片" /></a><br/>
-      <a href="styles/liquid-glass-manifesto/STYLE.md"><b>液态毛玻璃与衬线宣言大片</b></a> <sub><code>liquid-glass-manifesto</code></sub><br/>
-      <sub>三枚旋转的光学镜片映照悬挂的绯红与钴蓝双球，时而相合，时而分离。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/macbook-3d-showcase.webp" width="100%" alt="3D 笔记本实机揭幕" /></a><br/>
-      <a href="styles/macbook-3d-showcase/STYLE.md"><b>3D 笔记本实机揭幕</b></a> <sub><code>macbook-3d-showcase</code></sub><br/>
-      <sub>瓷面展台上的笔记本缓缓开盖，镜头掠过实时蓝色屏幕，带出仓库名称与安装命令。</sub>
-    </td>
-    <td width="50%"></td>
-  </tr>
-</table>
-
----
-
 <a id="styles"></a>
 
 ## 完整目录 — 8 大系列共 132 款纯代码风格
@@ -160,7 +205,11 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
 
 <br/>
 
-### <a id="01-product-launch"></a>产品揭幕与独立开发（Product & App Showcases）
+<a id="01-product-launch"></a>
+<details>
+<summary><b>01 · 产品揭幕与独立开发（Product &amp; App Showcases）</b> <sub>(10 款 — 点击展开动图预览)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN#01-product-launch">
@@ -235,7 +284,13 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
   </tr>
 </table>
 
-### <a id="02-viral-shorts"></a>爆款短视频与盘点打榜（Viral Shorts & Countdowns）
+</details>
+
+<a id="02-viral-shorts"></a>
+<details>
+<summary><b>02 · 爆款短视频与盘点打榜（Viral Shorts &amp; Countdowns）</b> <sub>(11 款 · @TheInfographicsShow, @CasuallyExplained, @theangryexplainer — 点击展开动图预览)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN#02-viral-shorts">
@@ -321,7 +376,13 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
   </tr>
 </table>
 
-### <a id="03-ai-tech"></a>AI 工作流与科技横评（AI Workflows & Tech Reviews）
+</details>
+
+<a id="03-ai-tech"></a>
+<details>
+<summary><b>03 · AI 工作流与科技横评（AI Workflows &amp; Tech Reviews）</b> <sub>(18 款 · @3blue1brown, @BranchEducation, @ByteByteGo, @DataIsBeautifulOfficial — 点击展开动图预览)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN#03-ai-tech">
@@ -452,7 +513,13 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
   </tr>
 </table>
 
-### <a id="04-documentary"></a>起底调查、塌房与真实悬案（Investigations, Scams & True Crime）
+</details>
+
+<a id="04-documentary"></a>
+<details>
+<summary><b>04 · 起底调查、塌房与真实悬案（Investigations, Scams &amp; True Crime）</b> <sub>(14 款 · @Vox, @LEMMiNO, @fern-tv, @ColdFusion — 点击展开动图预览)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN#04-documentary">
@@ -565,7 +632,13 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
   </tr>
 </table>
 
-### <a id="05-finance-maps"></a>商业拆解、财富逻辑与全球地图（Business, Money & Global Maps）
+</details>
+
+<a id="05-finance-maps"></a>
+<details>
+<summary><b>05 · 商业拆解、财富逻辑与全球地图（Business, Money &amp; Global Maps）</b> <sub>(31 款 · @OverSimplified, @RealLifeLore, @johnnyharris, @Wendoverproductions — 点击展开动图预览)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN#05-finance-maps">
@@ -799,7 +872,13 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
   </tr>
 </table>
 
-### <a id="06-science-3d"></a>万物原理与三维视觉奇观（How Things Work & 3D Cutaways）
+</details>
+
+<a id="06-science-3d"></a>
+<details>
+<summary><b>06 · 万物原理与三维视觉奇观（How Things Work &amp; 3D Cutaways）</b> <sub>(33 款 · @kurzgesagt, @nucleusmedicalmedia, @Lesics, @JaredOwen — 点击展开动图预览)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN#06-science-3d">
@@ -1047,7 +1126,13 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
   </tr>
 </table>
 
-### <a id="07-courses-books"></a>认知心理、自律觉醒与拆书（Mindset, Psychology & Books）
+</details>
+
+<a id="07-courses-books"></a>
+<details>
+<summary><b>07 · 认知心理、自律觉醒与拆书（Mindset, Psychology &amp; Books）</b> <sub>(9 款 · @alanbecker, @theschooloflifetv, @CGPGrey, @BetterThanYesterday — 点击展开动图预览)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN#07-courses-books">
@@ -1127,7 +1212,13 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
   </tr>
 </table>
 
-### <a id="08-creative-brand"></a>电影感视觉随笔与先锋美学（Cinematic Essays & Visual Craft）
+</details>
+
+<a id="08-creative-brand"></a>
+<details>
+<summary><b>08 · 电影感视觉随笔与先锋美学（Cinematic Essays &amp; Visual Craft）</b> <sub>(6 款 · @TEDEd, @Tifo — 点击展开动图预览)</sub></summary>
+
+<br/>
 
 <p align="center">
   <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN#08-creative-brand">
@@ -1179,6 +1270,8 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
     </td>
   </tr>
 </table>
+
+</details>
 
 ---
 

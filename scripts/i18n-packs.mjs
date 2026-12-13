@@ -425,11 +425,19 @@ export const SITE_PACKS = {
 export const README_PACKS = {
   en: {
     studioLead: "Replicate the styles of 100+ iconic YouTube 3D & animation channels in pure code at $0 AI generation cost.",
+    workflowLine: "💬 **One prompt** → 🎨 **Pick from 100+ viral YouTube styles** → 🎬 **Finished 1080p MP4 (voice, captions & sound)**",
     studioSub: "From Vox, Kurzgesagt and Fern to 3Blue1Brown, LEMMiNO and Branch Education, choose from **132 deterministic templates** in `Three.js`, `WebGL` and `Canvas`, including **32 for developer 3D launches, CLI demos and Shorts**. Render 1080p locally with **Claude Code**, **Codex**, **Google Antigravity** or **Cursor**.",
     watchWithSound: "Watch full 40s 1080p launch trailer with sound & interactive 60fps studio ↗",
     nav: ["Live 60fps Studio ↗", "Quick Start", "132 Styles", "FAQ", "Roadmap", "Community"],
-    featuredHeading: "## Flagship 3D Physical Worlds",
-    featuredQuote: "ACESFilmic lighting, real soft shadows, refractive optics, and paper-tear transitions — zero dark-dashboard filler:",
+    whyHeading: "## Why Explainer Video?",
+    whyTable: `| Approach | Text & Data Accuracy | Cost per Video | Effort & Style Library |
+| :--- | :--- | :--- | :--- |
+| **AI Video Models** (Sora / Runway / Kling) | Garbled text, hallucinated numbers & charts | $5 – $30 / video (gacha retries) | Unpredictable look; changing 1 word means re-rolling |
+| **Coding from Scratch** (Remotion / Manim) | Crisp programmatic text | $0 | Hours of manual scene & camera scaffolding |
+| **Explainer Video (This Skill)** | **Crisp 1080p 3D & Canvas + auto overlap QA** | **$0 API bills** | **1 prompt picks from 100+ battle-tested YouTube channel styles** |`,
+    featuredHeading: "## Iconic YouTube Channel Styles (Top 12 Showpieces)",
+    featuredQuote: "From @alanbecker (30M), @kurzgesagt (25.9M) and @TEDEd (21M) to @Vox (12.7M), @3blue1brown (8.83M) and @fern-tv (5.77M) — click any preview to explore live at 60fps:",
+    expandDrawerHint: "Click to expand animated previews",
     quickHeading: "## Quick Start",
     quickIntro: "Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, and **Cursor** — no paid image or video API keys needed.",
     step1Title: "### 1. Install via your coding agent",
@@ -481,11 +489,19 @@ export const README_PACKS = {
   },
   "zh-CN": {
     studioLead: "用纯代码 1:1 复刻 100+ 爆款 YouTube 3D 与动画频道画风（$0 生图账单）。",
+    workflowLine: "💬 **发一句话选题** → 🎨 **套用 100+ 油管爆款画风** → 🎬 **本地直出 1080p 成片（含配音 · 字幕 · 音效）**",
     studioSub: "涵盖 Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education 等频道画风。共 **132 款确定性模板**，含 **32 款开发者 3D 产品发布、命令行演示与 Shorts 模板**。基于 `Three.js`、`WebGL` 和 `Canvas`，可用 **Claude Code**、**Codex**、**Google Antigravity** 或 **Cursor** 在本地导出 1080p 视频。",
     watchWithSound: "点此打开在线 60fps 审片室，观看带原声配乐的 40s 完整版宣传片 ↗",
     nav: ["60fps 在线审片室 ↗", "快速上手", "132 款风格", "常见问题", "路线图", "社区"],
-    featuredHeading: "## 镇馆三维物理奇观（12 款代表作）",
-    featuredQuote: "ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸张物理撕裂转场——彻底告别黑底发光仪表盘：",
+    whyHeading: "## 为什么用它？",
+    whyTable: `| 方案 | 画面与文字精准度 | 单条成本 | 上手门槛与画风库 |
+| :--- | :--- | :--- | :--- |
+| **AI 视频大模型**（Sora / 可灵 / Runway） | 文字、数字与图表经常乱码变形 | $5 – $30 / 条（反复抽卡） | 风格不可控，改一个字要重新生成 |
+| **从零手写代码**（Remotion / Manim） | 文字锐利精准 | $0 | 需自己写几百行场景与镜头代码 |
+| **Explainer Video（本仓库）** | **1080p 纯代码矢量/3D，文字零乱码 + 自动防遮挡质检** | **$0 API 账单** | **1 句提示词直接套用 100+ 成熟油管频道画风** |`,
+    featuredHeading: "## 顶流油管频道复刻精选（12 大高粉代表作）",
+    featuredQuote: "涵盖 @alanbecker（30M）、@kurzgesagt（25.9M）、@TEDEd（21M）、@Vox（12.7M）、@3blue1brown（8.83M）、@fern-tv（5.77M）等王牌画风——点击任意动图进入 60fps 在线审片室：",
+    expandDrawerHint: "点击展开动图预览",
     quickHeading: "## 快速上手",
     quickIntro: "原生适配 **Claude Code**、**OpenAI Codex**、**Google Antigravity** 与 **Cursor**，无需配置任何付费生图或生视频 API Key。",
     step1Title: "### 1. 发一句话交给编程 Agent 安装",
@@ -540,11 +556,19 @@ export const README_PACKS = {
 const EXTRA_README_LOCALES = {
   ja: {
     studioLead: "YouTube の人気 3D・アニメーションチャンネル 100+ の映像表現をコードだけで再現。AI 生成費用は $0。",
+    workflowLine: "💬 **1プロンプト入力** → 🎨 **100+ の人気 YouTube スタイルを選択** → 🎬 **ローカルで 1080p 完成動画を出力（音声・字幕付き）**",
     studioSub: "Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education などのスタイルに対応。`Three.js`・`WebGL`・`Canvas` で実装した **全 132 種の決定論的テンプレート**には、開発者向けの 3D 製品発表、CLI デモ、ショート動画用の **32 種**も含まれます。**Claude Code**・**Codex**・**Antigravity**・**Cursor** でローカルから 1080p 動画を書き出せます。",
     watchWithSound: "音声付き 40秒フル版トレーラー & 60fps ライブスタジオを開く ↗",
     nav: ["60fps スタジオ ↗", "クイックスタート", "全132スタイル", "FAQ", "ロードマップ", "コミュニティ"],
-    featuredHeading: "## 代表 3D フィジカルワールド（12選）",
-    featuredQuote: "ACESFilmic 照明、リアルな影、ガラス屈折、紙破れトランジション — 黒背景ダッシュボードの量産から脱却：",
+    whyHeading: "## なぜ Explainer Video なのか？",
+    whyTable: `| アプローチ | 文字・数値の正確性 | 1本あたりのコスト | 制作工数・スタイル数 |
+| :--- | :--- | :--- | :--- |
+| **動画生成AI**（Sora / Runway / Kling） | 文字化けや数値・グラフの破綻が多い | $5 – $30 / 本（ガチャ再生成） | 画風が安定せず修正コストが高い |
+| **ゼロから実装**（Remotion / Manim） | 文字がくっきり正確 | $0 | シーン・カメラ実装に毎回長いコードが必要 |
+| **Explainer Video（本スキル）** | **1080p 純粋コード生成 + 自動重複チェック** | **$0 API 課金** | **1プロンプトで 100+ の人気 YouTube 画風を即適用** |`,
+    featuredHeading: "## 人気 YouTube チャンネル再現セレクション（厳選12作）",
+    featuredQuote: "@alanbecker（30M）・@kurzgesagt（25.9M）・@TEDEd（21M）・@Vox（12.7M）・@3blue1brown（8.83M）・@fern-tv（5.77M）など——クリックして 60fps スタジオで体験：",
+    expandDrawerHint: "クリックしてプレビューを展開",
     quickHeading: "## クイックスタート",
     step1Title: "### 1. AI エージェント経由で導入",
     step1Desc: "以下の1文をエージェントに送信：",
@@ -559,11 +583,19 @@ const EXTRA_README_LOCALES = {
   },
   ko: {
     studioLead: "인기 YouTube 3D 및 애니메이션 채널 100+곳의 스타일을 코드만으로 재현하세요. AI 생성 비용은 $0입니다.",
+    workflowLine: "💬 **프롬프트 1줄** → 🎨 **100+ 인기 YouTube 스타일 선택** → 🎬 **1080p 완성 영상 로컬 렌더링 (음성·자막 포함)**",
     studioSub: "Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education 등의 스타일을 제공합니다. `Three.js`, `WebGL`, `Canvas` 기반의 **결정론적 템플릿 132개** 중 **32개**는 개발자용 3D 제품 출시 영상, CLI 데모, 쇼츠용입니다. **Claude Code**, **Codex**, **Antigravity**, **Cursor**로 1080p 영상을 로컬에서 렌더링하세요.",
     watchWithSound: "사운드가 포함된 40초 풀 트레일러 & 60fps 라이브 스튜디오 열기 ↗",
     nav: ["60fps 스튜디오 ↗", "빠른 시작", "132가지 스타일", "FAQ", "로드맵", "커뮤니티"],
-    featuredHeading: "## 대표 3D 피지컬 월드 (12선)",
-    featuredQuote: "ACESFilmic 조명, 실제 소프트 그림자, 유리 굴절과 종이 찢김 전환 — 뻔한 어두운 대시보드를 대체합니다:",
+    whyHeading: "## 왜 Explainer Video 인가요?",
+    whyTable: `| 방식 | 텍스트·데이터 정확도 | 영상당 비용 | 작업량 & 스타일 라이브러리 |
+| :--- | :--- | :--- | :--- |
+| **AI 영상 모델** (Sora / Runway / Kling) | 글자 깨짐 및 수치·차트 왜곡 빈번 | $5 – $30 / 회 (반복 뽑기) | 스타일 유지 불가, 수정 시 전체 재생성 |
+| **직접 코딩** (Remotion / Manim) | 선명하고 정확한 텍스트 | $0 | 씬과 카메라 구성을 매번 수백 줄 코딩 |
+| **Explainer Video (본 스킬)** | **1080p 코드 렌더링 + 자동 겹침 QA** | **$0 API 요금** | **프롬프트 1줄로 100+ 검증된 YouTube 화풍 즉시 적용** |`,
+    featuredHeading: "## 인기 YouTube 채널 대표 스타일 (Top 12)",
+    featuredQuote: "@alanbecker (30M), @kurzgesagt (25.9M), @TEDEd (21M), @Vox (12.7M), @3blue1brown (8.83M), @fern-tv (5.77M) 등 — 클릭하여 60fps 스튜디오에서 확인:",
+    expandDrawerHint: "클릭하여 미리보기 펼치기",
     quickHeading: "## 빠른 시작",
     step1Title: "### 1. 코딩 에이전트로 설치",
     step1Desc: "아래 메시지를 에이전트에게 전송하세요:",
@@ -578,11 +610,13 @@ const EXTRA_README_LOCALES = {
   },
   fr: {
     studioLead: "Recréez le style de 100+ chaînes YouTube de référence en 3D et en animation, tout en code, avec 0 $ de frais de génération par IA.",
+    workflowLine: "💬 **1 prompt** → 🎨 **100+ styles YouTube viraux** → 🎬 **MP4 1080p complet (voix, sous-titres & son)**",
     studioSub: "De Vox, Kurzgesagt et Fern à 3Blue1Brown, LEMMiNO et Branch Education, explorez **132 modèles déterministes** en `Three.js`, `WebGL` et `Canvas`. Les développeurs disposent de **32 modèles** pour les lancements en 3D, les démos en ligne de commande et les Shorts. Rendu local en 1080p avec **Claude Code**, **Codex**, **Antigravity** ou **Cursor**.",
     watchWithSound: "Voir la bande-annonce complète 40s avec audio dans le studio 60fps ↗",
     nav: ["Studio 60fps ↗", "Démarrage rapide", "132 Styles", "FAQ", "Roadmap", "Communauté"],
-    featuredHeading: "## Mondes Physiques 3D Phares",
-    featuredQuote: "Éclairage ACESFilmic, ombres portées réelles, verre réfractif et transitions papier déchiré :",
+    featuredHeading: "## Styles YouTube Iconiques (Top 12)",
+    featuredQuote: "De @alanbecker (30M), @kurzgesagt (25.9M) et @TEDEd (21M) à @Vox (12.7M), @3blue1brown (8.83M) et @fern-tv (5.77M) — cliquez pour ouvrir à 60fps :",
+    expandDrawerHint: "Cliquer pour déplier les aperçus",
     quickHeading: "## Démarrage Rapide",
     step1Title: "### 1. Installer via votre agent de code",
     step1Desc: "Envoyez ce message à votre agent :",
@@ -597,11 +631,13 @@ const EXTRA_README_LOCALES = {
   },
   "pt-BR": {
     studioLead: "Recrie o estilo de 100+ canais icônicos de 3D e animação do YouTube só com código, a US$ 0 de custo de geração por IA.",
+    workflowLine: "💬 **1 prompt** → 🎨 **100+ estilos virais do YouTube** → 🎬 **MP4 1080p finalizado (voz, legendas e som)**",
     studioSub: "De Vox, Kurzgesagt e Fern a 3Blue1Brown, LEMMiNO e Branch Education, explore **132 modelos determinísticos** em `Three.js`, `WebGL` e `Canvas`. Há **32 opções para desenvolvedores** criarem lançamentos em 3D, demonstrações de CLI e Shorts. Renderize em 1080p localmente com **Claude Code**, **Codex**, **Antigravity** ou **Cursor**.",
     watchWithSound: "Assistir ao trailer completo de 40s com som no estúdio 60fps ↗",
     nav: ["Estúdio 60fps ↗", "Início Rápido", "132 Estilos", "FAQ", "Roadmap", "Comunidade"],
-    featuredHeading: "## Mundos Físicos 3D em Destaque",
-    featuredQuote: "Iluminação ACESFilmic, sombras suaves reais, vidro refrativo e transição de papel rasgado:",
+    featuredHeading: "## Estilos Icônicos do YouTube (Top 12)",
+    featuredQuote: "De @alanbecker (30M), @kurzgesagt (25.9M) e @TEDEd (21M) a @Vox (12.7M), @3blue1brown (8.83M) e @fern-tv (5.77M) — clique para testar a 60fps:",
+    expandDrawerHint: "Clique para expandir os previews",
     quickHeading: "## Início Rápido",
     step1Title: "### 1. Instalar pelo agente de IA",
     step1Desc: "Envie esta mensagem ao seu agente:",
@@ -616,11 +652,13 @@ const EXTRA_README_LOCALES = {
   },
   tr: {
     studioLead: "3D ve animasyon alanında 100+ ikonik YouTube kanalının tarzını yalnızca kodla yeniden yaratın. Yapay zekâyla üretim maliyeti $0.",
+    workflowLine: "💬 **Tek istem** → 🎨 **100+ popüler YouTube stili seçin** → 🎬 **Ses, altyazı ve 1080p MP4 hazır**",
     studioSub: "Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO ve Branch Education gibi kanallardan ilham alan stilleri keşfedin. `Three.js`, `WebGL` ve `Canvas` tabanlı **132 deterministik şablonun 32’si** geliştiricilere yönelik 3D ürün lansmanları, CLI demoları ve Shorts videoları içindir. **Claude Code**, **Codex**, **Antigravity** veya **Cursor** ile yerel olarak 1080p video oluşturun.",
     watchWithSound: "Sesli 40sn tam fragmanı ve 60fps canlı stüdyoyu aç ↗",
     nav: ["60fps Stüdyo ↗", "Hızlı Başlangıç", "132 Stil", "SSS", "Yol Haritası", "Topluluk"],
-    featuredHeading: "## Öne Çıkan Fiziksel 3D Dünyalar",
-    featuredQuote: "ACESFilmic ışıklandırma, gerçek gölgeler, kırılmalı cam ve kağıt yırtılma geçişleri:",
+    featuredHeading: "## İkonik YouTube Kanal Stilleri (Top 12)",
+    featuredQuote: "@alanbecker (30M), @kurzgesagt (25.9M), @TEDEd (21M), @Vox (12.7M), @3blue1brown (8.83M) ve @fern-tv (5.77M) — 60fps önizleme için tıklayın:",
+    expandDrawerHint: "Önizlemeleri açmak için tıklayın",
     quickHeading: "## Hızlı Başlangıç",
     step1Title: "### 1. Kodlama ajanınızla kurun",
     step1Desc: "Bu mesajı ajanınıza gönderin:",
@@ -635,11 +673,13 @@ const EXTRA_README_LOCALES = {
   },
   id: {
     studioLead: "Tiru gaya 100+ channel YouTube ikonik di bidang 3D dan animasi hanya dengan kode. Biaya pembuatan gambar dan video dengan AI sebesar $0.",
+    workflowLine: "💬 **1 prompt** → 🎨 **Pilih 100+ gaya YouTube viral** → 🎬 **Render lokal 1080p MP4 (suara & takarir)**",
     studioSub: "Pilih gaya Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education, dan lainnya. Tersedia **132 templat deterministik** berbasis `Three.js`, `WebGL`, dan `Canvas`, termasuk **32 templat untuk pengembang** yang membuat video peluncuran produk 3D, demo CLI, dan Shorts. Render video 1080p secara lokal dengan **Claude Code**, **Codex**, **Antigravity**, atau **Cursor**.",
     watchWithSound: "Tonton trailer lengkap 40 detik dengan audio di studio 60fps ↗",
     nav: ["Studio 60fps ↗", "Panduan Cepat", "132 Gaya", "FAQ", "Roadmap", "Komunitas"],
-    featuredHeading: "## Dunia Fisik 3D Unggulan",
-    featuredQuote: "Pencahayaan ACESFilmic, bayangan lembut nyata, kaca refraktif, dan transisi sobekan kertas:",
+    featuredHeading: "## Gaya Channel YouTube Ikonik (Top 12)",
+    featuredQuote: "Dari @alanbecker (30M), @kurzgesagt (25.9M), @TEDEd (21M) hingga @Vox (12.7M), @3blue1brown (8.83M) & @fern-tv (5.77M) — klik untuk buka di 60fps:",
+    expandDrawerHint: "Klik untuk membuka pratinjau",
     quickHeading: "## Panduan Cepat",
     step1Title: "### 1. Instal melalui agen AI Anda",
     step1Desc: "Kirim pesan ini ke agen Anda:",
@@ -654,11 +694,13 @@ const EXTRA_README_LOCALES = {
   },
   es: {
     studioLead: "Recrea el estilo de 100+ canales icónicos de 3D y animación de YouTube solo con código, con $0 de coste de generación por IA.",
+    workflowLine: "💬 **1 prompt** → 🎨 **Elige entre 100+ estilos virales de YouTube** → 🎬 **MP4 1080p listo (voz, subtítulos y sonido)**",
     studioSub: "Desde Vox, Kurzgesagt y Fern hasta 3Blue1Brown, LEMMiNO y Branch Education, explora **132 plantillas deterministas** en `Three.js`, `WebGL` y `Canvas`. Los desarrolladores disponen de **32 plantillas** para lanzamientos en 3D, demostraciones de CLI y Shorts. Renderiza en 1080p en tu equipo con **Claude Code**, **Codex**, **Antigravity** o **Cursor**.",
     watchWithSound: "Ver tráiler completo de 40s con sonido en el estudio interactivo a 60fps ↗",
     nav: ["Estudio 60fps ↗", "Inicio Rápido", "132 Estilos", "FAQ", "Hoja de Ruta", "Comunidad"],
-    featuredHeading: "## Mundos Físicos 3D Destacados",
-    featuredQuote: "Iluminación ACESFilmic, sombras reales, cristal refractivo y transiciones de papel rasgado:",
+    featuredHeading: "## Estilos Icónicos de YouTube (Top 12)",
+    featuredQuote: "De @alanbecker (30M), @kurzgesagt (25.9M) y @TEDEd (21M) a @Vox (12.7M), @3blue1brown (8.83M) y @fern-tv (5.77M) — haz clic para ver a 60fps:",
+    expandDrawerHint: "Haz clic para ver las vistas previas",
     quickHeading: "## Inicio Rápido",
     step1Title: "### 1. Instalar con tu agente de código",
     step1Desc: "Envía este mensaje a tu agente:",
