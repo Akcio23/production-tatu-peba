@@ -1313,7 +1313,7 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 
 ## 커뮤니티 & 스타일 요청
 
-다음에 추가되길 원하는 YouTube 채널 화풍이 있거나 만든 영상을 공유하고 싶다면 **[Telegram 커뮤니티(`t.me/explainerskill`)](https://t.me/explainerskill)** 에 참여하세요:
+다음에 추가되길 원하는 YouTube 채널 화풍이 있거나 만든 영상을 공유하고 싶다면 **[Telegram 커뮤니티](https://t.me/explainerskill)** 에 참여하세요:
 
 - **새 스타일 요청**: 원하는 YouTube 채널이나 참고 영상 링크를 올려 주시면 요청이 많은 스타일을 우선 제작합니다.
 - **작품 소개**: 이 스킬로 만든 영상을 공유해 주시면 README와 [X `@AveryRunsAI`](https://x.com/AveryRunsAI) 에 소개해 드립니다.

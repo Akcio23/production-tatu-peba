@@ -1313,7 +1313,7 @@ Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The 
 
 ## Communauté & Demandes de Styles
 
-Envie de proposer le style visuel d'une chaîne YouTube ou de montrer votre dernière vidéo ? Rejoignez notre **[Communauté Telegram (`t.me/explainerskill`)](https://t.me/explainerskill)** :
+Envie de proposer le style visuel d'une chaîne YouTube ou de montrer votre dernière vidéo ? Rejoignez notre **[Communauté Telegram](https://t.me/explainerskill)** :
 
 - **Proposer un style YouTube** : partagez le lien d'une chaîne ou d'une vidéo de référence — les plus demandées rejoindront le catalogue.
 - **Être mis en avant** : publiez vos créations pour figurer dans ce README et sur [@AveryRunsAI sur X](https://x.com/AveryRunsAI).

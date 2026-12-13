@@ -483,7 +483,7 @@ export const README_PACKS = {
       [" ", "10,000 Stars", "Multi-chapter long-form documentary assembly (10–20 min automated pacing)"],
     ],
     communityHeading: "## Community & Style Requests",
-    communityBody: `Want a specific YouTube channel's visual style added next, or built a video with this skill? Join our **[Telegram Community (\`t.me/explainerskill\`)](https://t.me/explainerskill)**:
+    communityBody: `Want a specific YouTube channel's visual style added next, or built a video with this skill? Join our **[Telegram Community](https://t.me/explainerskill)**:
 
 - **Request a YouTube Style**: Drop a channel or reference video link + your niche — top community picks get built into the catalog next.
 - **Get Featured**: Share a clip you rendered to get showcased in this README and on [@AveryRunsAI on X](https://x.com/AveryRunsAI).
@@ -553,7 +553,7 @@ export const README_PACKS = {
       [" ", "10,000 Stars", "10～20 分钟多章节中长纪录片全自动编排引擎"],
     ],
     communityHeading: "## 创作者社群与画风许愿",
-    communityBody: `想提名下一个要复刻的 YouTube 频道画风，或展示你做出的成片？欢迎加入 **[Telegram 创作者社群（\`t.me/explainerskill\`）](https://t.me/explainerskill)**：
+    communityBody: `想提名下一个要复刻的 YouTube 频道画风，或展示你做出的成片？欢迎加入 **[Telegram 创作者社群](https://t.me/explainerskill)**：
 
 - **提名新频道画风**：发一个你想复刻的 YouTube 频道或参考视频链接，高票画风优先加入模板库。
 - **作品展示与互推**：晒出你渲染的短片，优秀作品将收录进本仓库主页并在 [X \`@AveryRunsAI\`](https://x.com/AveryRunsAI) 转发推荐。
@@ -593,7 +593,7 @@ const EXTRA_README_LOCALES = {
     faqHeading: "## よくある質問 (FAQ)",
     roadmapHeading: "## ロードマップ",
     communityHeading: "## コミュニティ & スタイルリクエスト",
-    communityBody: `次に再現してほしい YouTube チャンネルの提案や、本スキルで作成した動画の共有は **[Telegram コミュニティ（\`t.me/explainerskill\`）](https://t.me/explainerskill)** へ：
+    communityBody: `次に再現してほしい YouTube チャンネルの提案や、本スキルで作成した動画の共有は **[Telegram コミュニティ](https://t.me/explainerskill)** へ：
 
 - **新スタイルをリクエスト**：チャンネルや参考動画の URL を投稿してください。人気のスタイルから順に追加します。
 - **作例として掲載**：制作した動画をシェアすると、本 README や [X \`@AveryRunsAI\`](https://x.com/AveryRunsAI) で紹介します。
@@ -628,7 +628,7 @@ const EXTRA_README_LOCALES = {
     faqHeading: "## 자주 묻는 질문 (FAQ)",
     roadmapHeading: "## 로드맵",
     communityHeading: "## 커뮤니티 & 스타일 요청",
-    communityBody: `다음에 추가되길 원하는 YouTube 채널 화풍이 있거나 만든 영상을 공유하고 싶다면 **[Telegram 커뮤니티(\`t.me/explainerskill\`)](https://t.me/explainerskill)** 에 참여하세요:
+    communityBody: `다음에 추가되길 원하는 YouTube 채널 화풍이 있거나 만든 영상을 공유하고 싶다면 **[Telegram 커뮤니티](https://t.me/explainerskill)** 에 참여하세요:
 
 - **새 스타일 요청**: 원하는 YouTube 채널이나 참고 영상 링크를 올려 주시면 요청이 많은 스타일을 우선 제작합니다.
 - **작품 소개**: 이 스킬로 만든 영상을 공유해 주시면 README와 [X \`@AveryRunsAI\`](https://x.com/AveryRunsAI) 에 소개해 드립니다.
@@ -657,7 +657,7 @@ const EXTRA_README_LOCALES = {
     faqHeading: "## FAQ",
     roadmapHeading: "## Roadmap",
     communityHeading: "## Communauté & Demandes de Styles",
-    communityBody: `Envie de proposer le style visuel d'une chaîne YouTube ou de montrer votre dernière vidéo ? Rejoignez notre **[Communauté Telegram (\`t.me/explainerskill\`)](https://t.me/explainerskill)** :
+    communityBody: `Envie de proposer le style visuel d'une chaîne YouTube ou de montrer votre dernière vidéo ? Rejoignez notre **[Communauté Telegram](https://t.me/explainerskill)** :
 
 - **Proposer un style YouTube** : partagez le lien d'une chaîne ou d'une vidéo de référence — les plus demandées rejoindront le catalogue.
 - **Être mis en avant** : publiez vos créations pour figurer dans ce README et sur [@AveryRunsAI sur X](https://x.com/AveryRunsAI).
@@ -686,7 +686,7 @@ const EXTRA_README_LOCALES = {
     faqHeading: "## Perguntas Frequentes (FAQ)",
     roadmapHeading: "## Roadmap",
     communityHeading: "## Comunidade & Pedidos de Estilos",
-    communityBody: `Quer sugerir o estilo visual de um canal do YouTube ou mostrar um vídeo criado com esta skill? Entre na nossa **[Comunidade no Telegram (\`t.me/explainerskill\`)](https://t.me/explainerskill)**:
+    communityBody: `Quer sugerir o estilo visual de um canal do YouTube ou mostrar um vídeo criado com esta skill? Entre na nossa **[Comunidade no Telegram](https://t.me/explainerskill)**:
 
 - **Pedir um estilo**: envie o link de um canal ou vídeo de referência — os mais votados entram primeiro no catálogo.
 - **Aparecer no destaque**: compartilhe seu vídeo para aparecer neste README e no [@AveryRunsAI no X](https://x.com/AveryRunsAI).
@@ -715,7 +715,7 @@ const EXTRA_README_LOCALES = {
     faqHeading: "## Sıkça Sorulan Sorular (SSS)",
     roadmapHeading: "## Yol Haritası",
     communityHeading: "## Topluluk & Stil İstekleri",
-    communityBody: `Eklenmesini istediğiniz bir YouTube kanal tarzı mı var veya bu araçla bir video mu ürettiniz? **[Telegram Topluluğumuza (\`t.me/explainerskill\`)](https://t.me/explainerskill)** katılın:
+    communityBody: `Eklenmesini istediğiniz bir YouTube kanal tarzı mı var veya bu araçla bir video mu ürettiniz? **[Telegram Topluluğumuza](https://t.me/explainerskill)** katılın:
 
 - **Yeni stil iste**: Bir kanal veya referans video bağlantısı paylaşın — en çok istenenler kataloğa eklensin.
 - **Öne çık**: Ürettiğiniz videoyu paylaşın; seçilen çalışmalar bu README'de ve [X'te @AveryRunsAI](https://x.com/AveryRunsAI) hesabında yayınlansın.
@@ -744,7 +744,7 @@ const EXTRA_README_LOCALES = {
     faqHeading: "## Pertanyaan Umum (FAQ)",
     roadmapHeading: "## Roadmap",
     communityHeading: "## Komunitas & Permintaan Gaya",
-    communityBody: `Ingin mengusulkan gaya visual channel YouTube berikutnya atau memamerkan video hasil render Anda? Gabung ke **[Komunitas Telegram (\`t.me/explainerskill\`)](https://t.me/explainerskill)**:
+    communityBody: `Ingin mengusulkan gaya visual channel YouTube berikutnya atau memamerkan video hasil render Anda? Gabung ke **[Komunitas Telegram](https://t.me/explainerskill)**:
 
 - **Ajukan Gaya YouTube**: kirim tautan channel atau video referensi — pilihan terbanyak akan segera ditambahkan ke katalog.
 - **Tampil di Showcase**: bagikan klip Anda untuk ditampilkan di README ini dan [@AveryRunsAI di X](https://x.com/AveryRunsAI).
@@ -773,7 +773,7 @@ const EXTRA_README_LOCALES = {
     faqHeading: "## Preguntas Frecuentes (FAQ)",
     roadmapHeading: "## Hoja de Ruta",
     communityHeading: "## Comunidad y Petición de Estilos",
-    communityBody: `¿Quieres proponer el estilo visual de un canal de YouTube o mostrar tu último vídeo? Únete a nuestra **[Comunidad en Telegram (\`t.me/explainerskill\`)](https://t.me/explainerskill)**:
+    communityBody: `¿Quieres proponer el estilo visual de un canal de YouTube o mostrar tu último vídeo? Únete a nuestra **[Comunidad en Telegram](https://t.me/explainerskill)**:
 
 - **Pedir un estilo**: envía el enlace de un canal o vídeo de referencia y los más votados se sumarán al catálogo.
 - **Salir destacado**: comparte tu vídeo para aparecer en este README y en [@AveryRunsAI en X](https://x.com/AveryRunsAI).
