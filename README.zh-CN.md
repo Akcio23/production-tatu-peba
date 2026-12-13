@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>[🇺🇸 EN](README.md) · **🇨🇳 简中** · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)</sub>
+[🇺🇸 EN](README.md) · **🇨🇳 简中** · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # Explainer Video
 
@@ -9,10 +9,7 @@
 <p align="center">
   <a href="https://github.com/kaomei/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/kaomei/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
   <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
-  <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://img.shields.io/badge/Templates-132_Pure_Code-2563eb?style=flat-square" alt="132 Pure-Code Templates" /></a>
-  <img src="https://img.shields.io/badge/AI_Video_API-%240-16a34a?style=flat-square" alt="$0 AI Video API Cost" />
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Agents-Claude_Code_%C2%B7_Codex_%C2%B7_Antigravity_%C2%B7_Cursor-0f172a?style=flat-square" alt="Supported Agents" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748b?style=flat-square" alt="MIT License" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>
 
 💬 **发一句话选题** → 🎨 **套用 100+ 油管爆款画风** → 🎬 **本地直出 1080p 成片（含配音 · 字幕 · 音效）**
@@ -21,7 +18,7 @@
 
 涵盖 Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education 等频道画风。共 **132 款确定性模板**，含 **32 款开发者 3D 产品发布、命令行演示与 Shorts 模板**。基于 `Three.js`、`WebGL` 和 `Canvas`，可用 **Claude Code**、**Codex**、**Google Antigravity** 或 **Cursor** 在本地导出 1080p 视频。
 
-[**60fps 在线审片室 ↗**](https://kaomei.github.io/explainer-video/?lang=zh-CN) · [快速上手](#quick-start) · [132 款风格](#styles) · [常见问题](#faq) · [社区](#community) · [MIT](LICENSE)
+[**在线预览全部画风 ↗**](https://kaomei.github.io/explainer-video/?lang=zh-CN) · [快速上手](#quick-start) · [132 款风格](#styles) · [常见问题](#faq) · [社区](#community)
 
 <br/>
 
@@ -29,7 +26,7 @@
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
 <br/>
-<sub><a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><b>▶ 点此打开在线 60fps 审片室，观看带原声配乐的 40s 完整版宣传片 ↗</b></a></sub>
+<sub><a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><b>▶ 点此观看 40s 有声完整版宣传片 & 在线预览全部画风 ↗</b></a></sub>
 
 </div>
 
@@ -47,7 +44,7 @@
 
 ## 顶流油管频道复刻精选（12 大高粉代表作）
 
-涵盖 @alanbecker（30M）、@kurzgesagt（25.9M）、@TEDEd（21M）、@Vox（12.7M）、@3blue1brown（8.83M）、@fern-tv（5.77M）等王牌画风——点击任意动图进入 60fps 在线审片室：
+涵盖 @alanbecker（30M）、@kurzgesagt（25.9M）、@TEDEd（21M）、@Vox（12.7M）、@3blue1brown（8.83M）、@fern-tv（5.77M）等王牌画风——点击任意动图即可在线预览与复制提示词：
 
 <table width="100%">
   <tr>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>[🇺🇸 EN](README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · **🇫🇷 FR** · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)</sub>
+[🇺🇸 EN](README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · **🇫🇷 FR** · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # Explainer Video
 
@@ -9,10 +9,7 @@
 <p align="center">
   <a href="https://github.com/kaomei/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/kaomei/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
   <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
-  <a href="https://kaomei.github.io/explainer-video/?lang=fr"><img src="https://img.shields.io/badge/Templates-132_Pure_Code-2563eb?style=flat-square" alt="132 Pure-Code Templates" /></a>
-  <img src="https://img.shields.io/badge/AI_Video_API-%240-16a34a?style=flat-square" alt="$0 AI Video API Cost" />
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Agents-Claude_Code_%C2%B7_Codex_%C2%B7_Antigravity_%C2%B7_Cursor-0f172a?style=flat-square" alt="Supported Agents" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748b?style=flat-square" alt="MIT License" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>
 
 💬 **1 prompt** → 🎨 **100+ styles YouTube viraux** → 🎬 **MP4 1080p complet (voix, sous-titres & son)**
@@ -21,7 +18,7 @@
 
 De Vox, Kurzgesagt et Fern à 3Blue1Brown, LEMMiNO et Branch Education, explorez **132 modèles déterministes** en `Three.js`, `WebGL` et `Canvas`. Les développeurs disposent de **32 modèles** pour les lancements en 3D, les démos en ligne de commande et les Shorts. Rendu local en 1080p avec **Claude Code**, **Codex**, **Antigravity** ou **Cursor**.
 
-[**Studio 60fps ↗**](https://kaomei.github.io/explainer-video/?lang=fr) · [Démarrage rapide](#quick-start) · [132 Styles](#styles) · [FAQ](#faq) · [Communauté](#community) · [MIT](LICENSE)
+[**Galerie des Styles ↗**](https://kaomei.github.io/explainer-video/?lang=fr) · [Démarrage rapide](#quick-start) · [132 Styles](#styles) · [FAQ](#faq) · [Communauté](#community)
 
 <br/>
 
@@ -29,7 +26,7 @@ De Vox, Kurzgesagt et Fern à 3Blue1Brown, LEMMiNO et Branch Education, explorez
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
 <br/>
-<sub><a href="https://kaomei.github.io/explainer-video/?lang=fr"><b>▶ Voir la bande-annonce complète 40s avec audio dans le studio 60fps ↗</b></a></sub>
+<sub><a href="https://kaomei.github.io/explainer-video/?lang=fr"><b>▶ Voir la bande-annonce complète 40s avec audio & parcourir tous les styles ↗</b></a></sub>
 
 </div>
 

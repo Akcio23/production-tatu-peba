@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>[🇺🇸 EN](README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · **🇰🇷 한국어** · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)</sub>
+[🇺🇸 EN](README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · **🇰🇷 한국어** · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # Explainer Video
 
@@ -9,10 +9,7 @@
 <p align="center">
   <a href="https://github.com/kaomei/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/kaomei/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
   <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
-  <a href="https://kaomei.github.io/explainer-video/?lang=ko"><img src="https://img.shields.io/badge/Templates-132_Pure_Code-2563eb?style=flat-square" alt="132 Pure-Code Templates" /></a>
-  <img src="https://img.shields.io/badge/AI_Video_API-%240-16a34a?style=flat-square" alt="$0 AI Video API Cost" />
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Agents-Claude_Code_%C2%B7_Codex_%C2%B7_Antigravity_%C2%B7_Cursor-0f172a?style=flat-square" alt="Supported Agents" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748b?style=flat-square" alt="MIT License" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>
 
 💬 **프롬프트 1줄** → 🎨 **100+ 인기 YouTube 스타일 선택** → 🎬 **1080p 완성 영상 로컬 렌더링 (음성·자막 포함)**
@@ -21,7 +18,7 @@
 
 Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education 등의 스타일을 제공합니다. `Three.js`, `WebGL`, `Canvas` 기반의 **결정론적 템플릿 132개** 중 **32개**는 개발자용 3D 제품 출시 영상, CLI 데모, 쇼츠용입니다. **Claude Code**, **Codex**, **Antigravity**, **Cursor**로 1080p 영상을 로컬에서 렌더링하세요.
 
-[**60fps 스튜디오 ↗**](https://kaomei.github.io/explainer-video/?lang=ko) · [빠른 시작](#quick-start) · [132가지 스타일](#styles) · [FAQ](#faq) · [커뮤니티](#community) · [MIT](LICENSE)
+[**전체 스타일 미리보기 ↗**](https://kaomei.github.io/explainer-video/?lang=ko) · [빠른 시작](#quick-start) · [132가지 스타일](#styles) · [FAQ](#faq) · [커뮤니티](#community)
 
 <br/>
 
@@ -29,7 +26,7 @@ Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education 등의 스타일�
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
 <br/>
-<sub><a href="https://kaomei.github.io/explainer-video/?lang=ko"><b>▶ 사운드가 포함된 40초 풀 트레일러 & 60fps 라이브 스튜디오 열기 ↗</b></a></sub>
+<sub><a href="https://kaomei.github.io/explainer-video/?lang=ko"><b>▶ 사운드가 포함된 40초 풀 트레일러 & 전체 스타일 미리보기 ↗</b></a></sub>
 
 </div>
 
@@ -47,7 +44,7 @@ Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education 등의 스타일�
 
 ## 인기 YouTube 채널 대표 스타일 (Top 12)
 
-@alanbecker (30M), @kurzgesagt (25.9M), @TEDEd (21M), @Vox (12.7M), @3blue1brown (8.83M), @fern-tv (5.77M) 등 — 클릭하여 60fps 스튜디오에서 확인:
+@alanbecker (30M), @kurzgesagt (25.9M), @TEDEd (21M), @Vox (12.7M), @3blue1brown (8.83M), @fern-tv (5.77M) 등 — 클릭하여 실시간 미리보기 및 프롬프트 복사:
 
 <table width="100%">
   <tr>

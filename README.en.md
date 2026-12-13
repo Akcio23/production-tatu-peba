@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>**🇺🇸 EN** · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)</sub>
+**🇺🇸 EN** · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # Explainer Video
 
@@ -9,10 +9,7 @@
 <p align="center">
   <a href="https://github.com/kaomei/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/kaomei/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
   <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
-  <a href="https://kaomei.github.io/explainer-video/"><img src="https://img.shields.io/badge/Templates-132_Pure_Code-2563eb?style=flat-square" alt="132 Pure-Code Templates" /></a>
-  <img src="https://img.shields.io/badge/AI_Video_API-%240-16a34a?style=flat-square" alt="$0 AI Video API Cost" />
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Agents-Claude_Code_%C2%B7_Codex_%C2%B7_Antigravity_%C2%B7_Cursor-0f172a?style=flat-square" alt="Supported Agents" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748b?style=flat-square" alt="MIT License" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>
 
 💬 **One prompt** → 🎨 **Pick from 100+ viral YouTube styles** → 🎬 **Finished 1080p MP4 (voice, captions & sound)**
@@ -21,7 +18,7 @@
 
 From Vox, Kurzgesagt and Fern to 3Blue1Brown, LEMMiNO and Branch Education, choose from **132 deterministic templates** in `Three.js`, `WebGL` and `Canvas`, including **32 for developer 3D launches, CLI demos and Shorts**. Render 1080p locally with **Claude Code**, **Codex**, **Google Antigravity** or **Cursor**.
 
-[**Live 60fps Studio ↗**](https://kaomei.github.io/explainer-video/) · [Quick Start](#quick-start) · [132 Styles](#styles) · [FAQ](#faq) · [Community](#community) · [MIT](LICENSE)
+[**Browse 100+ Styles Live ↗**](https://kaomei.github.io/explainer-video/) · [Quick Start](#quick-start) · [132 Styles](#styles) · [FAQ](#faq) · [Community](#community)
 
 <br/>
 
@@ -29,7 +26,7 @@ From Vox, Kurzgesagt and Fern to 3Blue1Brown, LEMMiNO and Branch Education, choo
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
 <br/>
-<sub><a href="https://kaomei.github.io/explainer-video/"><b>▶ Watch full 40s 1080p launch trailer with sound & interactive 60fps studio ↗</b></a></sub>
+<sub><a href="https://kaomei.github.io/explainer-video/"><b>▶ Watch full 40s 1080p launch trailer with sound & browse all styles live ↗</b></a></sub>
 
 </div>
 
@@ -47,7 +44,7 @@ From Vox, Kurzgesagt and Fern to 3Blue1Brown, LEMMiNO and Branch Education, choo
 
 ## Iconic YouTube Channel Styles (Top 12 Showpieces)
 
-From @alanbecker (30M), @kurzgesagt (25.9M) and @TEDEd (21M) to @Vox (12.7M), @3blue1brown (8.83M) and @fern-tv (5.77M) — click any preview to explore live at 60fps:
+From @alanbecker (30M), @kurzgesagt (25.9M) and @TEDEd (21M) to @Vox (12.7M), @3blue1brown (8.83M) and @fern-tv (5.77M) — click any preview to browse live & copy its prompt:
 
 <table width="100%">
   <tr>

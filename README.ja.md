@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>[🇺🇸 EN](README.md) · [🇨🇳 简中](README.zh-CN.md) · **🇯🇵 日本語** · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)</sub>
+[🇺🇸 EN](README.md) · [🇨🇳 简中](README.zh-CN.md) · **🇯🇵 日本語** · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # Explainer Video
 
@@ -9,10 +9,7 @@
 <p align="center">
   <a href="https://github.com/kaomei/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/kaomei/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
   <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
-  <a href="https://kaomei.github.io/explainer-video/?lang=ja"><img src="https://img.shields.io/badge/Templates-132_Pure_Code-2563eb?style=flat-square" alt="132 Pure-Code Templates" /></a>
-  <img src="https://img.shields.io/badge/AI_Video_API-%240-16a34a?style=flat-square" alt="$0 AI Video API Cost" />
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Agents-Claude_Code_%C2%B7_Codex_%C2%B7_Antigravity_%C2%B7_Cursor-0f172a?style=flat-square" alt="Supported Agents" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748b?style=flat-square" alt="MIT License" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>
 
 💬 **1プロンプト入力** → 🎨 **100+ の人気 YouTube スタイルを選択** → 🎬 **ローカルで 1080p 完成動画を出力（音声・字幕付き）**
@@ -21,7 +18,7 @@
 
 Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education などのスタイルに対応。`Three.js`・`WebGL`・`Canvas` で実装した **全 132 種の決定論的テンプレート**には、開発者向けの 3D 製品発表、CLI デモ、ショート動画用の **32 種**も含まれます。**Claude Code**・**Codex**・**Antigravity**・**Cursor** でローカルから 1080p 動画を書き出せます。
 
-[**60fps スタジオ ↗**](https://kaomei.github.io/explainer-video/?lang=ja) · [クイックスタート](#quick-start) · [全132スタイル](#styles) · [FAQ](#faq) · [コミュニティ](#community) · [MIT](LICENSE)
+[**全スタイルをプレビュー ↗**](https://kaomei.github.io/explainer-video/?lang=ja) · [クイックスタート](#quick-start) · [全132スタイル](#styles) · [FAQ](#faq) · [コミュニティ](#community)
 
 <br/>
 
@@ -29,7 +26,7 @@ Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education などのス�
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
 <br/>
-<sub><a href="https://kaomei.github.io/explainer-video/?lang=ja"><b>▶ 音声付き 40秒フル版トレーラー & 60fps ライブスタジオを開く ↗</b></a></sub>
+<sub><a href="https://kaomei.github.io/explainer-video/?lang=ja"><b>▶ 音声付き 40秒フル版トレーラー & 全スタイル一覧を開く ↗</b></a></sub>
 
 </div>
 
@@ -47,7 +44,7 @@ Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education などのス�
 
 ## 人気 YouTube チャンネル再現セレクション（厳選12作）
 
-@alanbecker（30M）・@kurzgesagt（25.9M）・@TEDEd（21M）・@Vox（12.7M）・@3blue1brown（8.83M）・@fern-tv（5.77M）など——クリックして 60fps スタジオで体験：
+@alanbecker（30M）・@kurzgesagt（25.9M）・@TEDEd（21M）・@Vox（12.7M）・@3blue1brown（8.83M）・@fern-tv（5.77M）など——クリックしてライブプレビュー & プロンプトをコピー：
 
 <table width="100%">
   <tr>
