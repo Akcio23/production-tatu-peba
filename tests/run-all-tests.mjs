@@ -326,7 +326,7 @@ async function testDocsAndReadmes(styles) {
     const zh = readmeName === "README.zh-CN.md";
     const cells = new Map();
     for (const [, cell] of content.matchAll(/<td [^>]*>([\s\S]*?)<\/td>/g)) {
-      const id = cell.match(/<code>([^<]+)<\/code>/)?.[1];
+      const id = cell.match(/styles\/([a-z0-9-]+)\/STYLE\.md/)?.[1];
       if (id) cells.set(id, cell);
     }
     assert.equal(cells.size, styles.length, `Incomplete catalog in ${readmeName}`);

@@ -48,7 +48,7 @@ function buildStyleGrid(stylesList, locale, galleryUrl) {
           const demo = escapeHtml(useZh ? s.demoTitleZh : s.demoTitleEn);
           html += `      <a href="${PAGES_ASSET_BASE}/demos/${s.id}/index.html">▶ ${demo}</a><br/>\n`;
         }
-        html += `      <a href="styles/${s.id}/STYLE.md"><b>${title}</b></a> <sub><code>${s.id}</code></sub><br/>\n`;
+        html += `      <a href="styles/${s.id}/STYLE.md"><b>${title}</b></a><br/>\n`;
         html += `      <sub>${tagline}</sub>`;
         if (s.benchmarkChannel) {
           const { url, handle, subscribersDisplay } = s.benchmarkChannel;

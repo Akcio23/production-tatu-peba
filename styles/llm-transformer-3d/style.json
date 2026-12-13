@@ -4,8 +4,8 @@
   "stationTitleEn": "AI Workflows & Tech Reviews",
   "stationTitleZh": "AI 工作流与科技横评",
   "order": 25,
-  "titleEn": "Inside an LLM",
-  "titleZh": "走进大语言模型",
+  "titleEn": "3D Neural & Math Matrix",
+  "titleZh": "三维矩阵与数学可视化",
   "taglineEn": "Follow four tokens through a stack of matrices to see how context shapes the next word.",
   "taglineZh": "跟随四个词元穿过层层矩阵，看上下文如何影响下一个词的预测。",
   "palette": [

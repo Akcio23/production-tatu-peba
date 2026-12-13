@@ -4,8 +4,8 @@
   "stationTitleEn": "AI Workflows & Tech Reviews",
   "stationTitleZh": "AI 工作流与科技横评",
   "order": 37,
-  "titleEn": "Cloud Lock-In vs Local Sovereign AI",
-  "titleZh": "云端限流与本地私有算力对比",
+  "titleEn": "Cloud vs. Local AI Architecture",
+  "titleZh": "云端与本地私有算力对比",
   "taglineEn": "Follow a single prompt from a throttled cloud gate into a shielded GPU.",
   "taglineZh": "追踪一个提示词，看它如何从拥堵的云端闸口转入封闭的本地 GPU 回路。",
   "palette": [

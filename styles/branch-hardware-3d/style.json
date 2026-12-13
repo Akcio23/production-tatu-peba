@@ -4,8 +4,8 @@
   "stationTitleEn": "AI Workflows & Tech Reviews",
   "stationTitleZh": "AI 工作流与科技横评",
   "order": 39,
-  "titleEn": "Branch Education 3D Chip & Hardware",
-  "titleZh": "Branch 级芯片与计算机 3D 剖视",
+  "titleEn": "3D Microchip & Silicon Cutaway",
+  "titleZh": "三维芯片与硬件剖视",
   "taglineEn": "Follow a processor from its voltage regulators down to a single conducting channel.",
   "taglineZh": "从主板供电区推向芯片内部，看晶体管的导电沟道如何形成。",
   "palette": [
