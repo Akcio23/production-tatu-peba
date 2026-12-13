@@ -3,19 +3,21 @@
   "station": "03-ai-tech",
   "stationTitleEn": "AI Workflows & Tech Reviews",
   "stationTitleZh": "AI 工作流与科技横评",
-  "order": 17,
-  "titleEn": "3D Attention Layers",
-  "titleZh": "三维注意力张量透视",
-  "taglineEn": "Translucent 3D tensor planes where token cubes project curved multi-head attention beams.",
-  "taglineZh": "半透明三维网络层中呈现词元向量、多头注意力连线与输出概率分布。",
+  "order": 25,
+  "titleEn": "Inside an LLM",
+  "titleZh": "走进大语言模型",
+  "taglineEn": "Follow four tokens through a stack of matrices to see how context shapes the next word.",
+  "taglineZh": "跟随四个词元穿过层层矩阵，看上下文如何影响下一个词的预测。",
   "palette": [
-    "#060916",
-    "#60A5FA",
-    "#C084FC",
-    "#34D399",
-    "#FBBF24"
+    "#080808",
+    "#FAF9F5",
+    "#58C4DD",
+    "#83C167",
+    "#FC6255",
+    "#FFFF00",
+    "#FFE36A"
   ],
-  "bgm": "cyber_grid",
+  "bgm": "editorial_pulse",
   "bestForEn": [
     "LLM & foundation model architecture films",
     "AI research paper visual summaries",
@@ -26,17 +28,42 @@
     "AI 顶会论文可视化深度解读",
     "深度学习技术发布会开场短片"
   ],
-  "demoTitleEn": "Inside a 3D Transformer: From Token Cubes to 94.2% Next-Token Prediction",
-  "demoTitleZh": "透视 3D Transformer：从词元嵌入到 94.2% 概率塔输出",
-  "duration": 20,
+  "demoTitleEn": "Inside an LLM — The river broke its…",
+  "demoTitleZh": "走进大语言模型：河水冲破了什么？",
+  "duration": 24,
   "supports": [
     "16:9",
     "9:16"
   ],
   "tech": [
     "Three.js WebGL",
-    "24 Attention Tubes",
-    "3D Tensor Slabs",
-    "Projected 2D HUD"
+    "Procedural weight matrices",
+    "Causal attention tubes",
+    "Softmax probability towers",
+    "Projected serif typography"
+  ],
+  "fps": 30,
+  "benchmarkChannel": {
+    "name": "3Blue1Brown",
+    "handle": "@3blue1brown",
+    "url": "https://www.youtube.com/@3blue1brown",
+    "subscribers": 8830000,
+    "subscribersDisplay": "8.83M",
+    "referenceVideo": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+    "referenceTitle": "Transformers, the tech behind LLMs | Deep Learning Chapter 5"
+  },
+  "darkHorses": [
+    {
+      "name": "Gal Lahat",
+      "handle": "@GalLahat",
+      "subscribers": 29600,
+      "subscriber_source": "yt-dlp channel/videos or ytsearch metadata",
+      "recent_hit_title": "I Visualised Attention in Transformers",
+      "recent_hit_url": "https://www.youtube.com/watch?v=RNF0FvRjGZk",
+      "views": 458937,
+      "why_code_can_replicate": "Custom attention/transformer visualizers—meshes, beams, and softmax towers are native Three.js subjects",
+      "faceless": true,
+      "checked_at": "2026-12-12T15:20:00+08:00"
+    }
   ]
 }

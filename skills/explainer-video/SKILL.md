@@ -1,7 +1,10 @@
 ---
 name: explainer-video
 description: >-
-  Directs and renders code-driven faceless YouTube documentaries, 3D product launch reels, GLSL shader films, spotlight maps, and high-retention explainer videos (16:9 & 9:16) across 100 templates in 8 creator & developer categories (SunnyV2/Coffeezilla/Fern investigations, Johnny Harris spotlight maps, 3D wealth skyscrapers, Life in 4,000 Weeks grids, Dan Koe/Hormozi visual essays, Three.js MacBook/iPhone showcases, spatial liquid glass, GLSL black holes, viral Shorts countdowns), plus zero-config GitHub repo-to-3D-video compilation (`npx explainer-video <owner/repo>`), neural TTS, procedural Foley SFX, -14 LUFS audio mastering, and automated dual-aspect readcheck QA. Use whenever the user asks to create an explainer video, faceless YouTube video, SaaS/repo launch video, 3D code animation, motion graphics video, or short-form reel.
+  Replicate the visual styles of 100+ iconic YouTube 3D & animation channels including Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris, LEMMiNO, Branch Education, OverSimplified, TED-Ed, Hoog and MetaBallStudios in pure Three.js and Canvas code at $0 AI generation cost.
+  Choose from 132 deterministic templates across 8 categories, including 32 developer 3D launch styles, CLI demos and Shorts.
+  Use for youtube-animation, 3d-explainer videos, faceless documentaries, motion graphics, maps, SaaS launches and GitHub repo videos (`npx explainer-video <owner/repo>`).
+  Render 1080p MP4 in 16:9 or 9:16 with neural TTS, captions, Foley, -14 LUFS mastering and automated dual-aspect readcheck QA.
 ---
 
 # Explainer Video Studio (`explainer-video`)
@@ -20,7 +23,7 @@ node "$EXPLAINER_ROOT/bin/cli.mjs" <owner/repo-or-path> --style macbook-3d-showc
 ### Step 1 · Pick Style & Aspect Ratio
 1. Resolve the repository root (`$EXPLAINER_ROOT`, containing `core/runtime/stage.js` and `styles/`).
 2. Read [`styles/INDEX.md`](../../styles/INDEX.md) (or call `open_explainer_studio` / `list_explainer_styles` in Google Antigravity to open the interactive **Explainer Studio** side pane).
-3. Match the user's topic to one of the **100 templates across 8 categories** (or use the style named by the user), then read `styles/<style-id>/STYLE.md` and inspect `styles/<style-id>/demo/index.html` as your visual quality bar.
+3. Use the requested style or match the topic to one of **132 templates across 8 categories**. Choose from **100+ YouTube 3D & animation styles** and **32 developer launch, CLI and Shorts templates**. Read `styles/<style-id>/STYLE.md` and inspect `styles/<style-id>/demo/index.html` as your visual quality bar.
 4. Confirm target aspect ratio:
    - **`16:9`** (`1920×1080`, default for YouTube explainers, product launches, lectures).
    - **`9:16`** (`1080×1920`, for YouTube Shorts, Reels, TikTok).

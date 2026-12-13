@@ -8,13 +8,17 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { loadAllStyles, groupByStation } from "./build-catalog.mjs";
 import { LOCALES, SITE_PACKS, README_PACKS } from "./i18n-packs.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "..");
 const PAGES_ASSET_BASE = "https://kaomei.github.io/explainer-video";
+
+function escapeHtml(value) {
+  return value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+}
 
 function buildThemedPicture(darkUrl, lightUrl, alt) {
   return `<picture>\n    <source media="(prefers-color-scheme: dark)" srcset="${darkUrl}" />\n    <source media="(prefers-color-scheme: light)" srcset="${lightUrl}" />\n    <img src="${lightUrl}" width="100%" alt="${alt}" />\n  </picture>`;
@@ -35,12 +39,27 @@ function buildStyleGrid(stylesList, locale, galleryUrl) {
     for (let k = i; k < i + 2; k++) {
       if (k < stylesList.length) {
         const s = stylesList[k];
-        const title = useZh ? s.titleZh : s.titleEn;
-        const tagline = useZh ? s.taglineZh : s.taglineEn;
+        const title = escapeHtml(useZh ? s.titleZh : s.titleEn);
+        const tagline = escapeHtml(useZh ? s.taglineZh : s.taglineEn);
         html += `    <td width="50%" valign="top">\n`;
-        html += `      <a href="${galleryUrl}"><img src="${PAGES_ASSET_BASE}/cards/${s.id}.webp" width="100%" alt="${title}" /></a><br/>\n`;
+        if (s.hasCard) {
+          html += `      <a href="${galleryUrl}"><img src="${PAGES_ASSET_BASE}/cards/${s.id}.webp" width="100%" alt="${title}" /></a><br/>\n`;
+        } else {
+          const demo = escapeHtml(useZh ? s.demoTitleZh : s.demoTitleEn);
+          html += `      <a href="${PAGES_ASSET_BASE}/demos/${s.id}/index.html">▶ ${demo}</a><br/>\n`;
+        }
         html += `      <a href="styles/${s.id}/STYLE.md"><b>${title}</b></a> <sub><code>${s.id}</code></sub><br/>\n`;
-        html += `      <sub>${tagline}</sub>\n`;
+        html += `      <sub>${tagline}</sub>`;
+        if (s.benchmarkChannel) {
+          const { url, handle, subscribersDisplay } = s.benchmarkChannel;
+          const link = `<a href="${escapeHtml(url)}">${escapeHtml(handle)}</a>`;
+          const subs = subscribersDisplay && escapeHtml(subscribersDisplay);
+          const credit = useZh
+            ? `视觉对标 ${link}${subs ? `（${subs} 订阅）` : ""}`
+            : `Inspired by ${link}${subs ? ` (${subs})` : ""}`;
+          html += `<br/>\n      <sub>${credit}</sub>`;
+        }
+        html += "\n";
         html += `    </td>\n`;
       } else {
         html += `    <td width="50%"></td>\n`;
@@ -83,11 +102,15 @@ function buildLocaleReadme(locale, styles, stations) {
     const headingText = useZhAssets ? `${st.titleZh}（${st.titleEn}）` : `${num} · ${label}`;
     stationBlocks += `### <a id="${st.id}"></a>${headingText}\n\n`;
     stationBlocks += `<p align="center">\n`;
-    stationBlocks += `  <a href="${galleryUrl}#${st.id}">\n  ${buildThemedPicture(
-      `${PAGES_ASSET_BASE}/readme/stations/${st.id}-${assetLang}-dark.webp`,
-      `${PAGES_ASSET_BASE}/readme/stations/${st.id}-${assetLang}-light.webp`,
-      `${num} · ${label}`
-    )}\n  </a>\n`;
+    // Station WebPs bake in the count from the last full card render.
+    const banner = st.styles.every((s) => s.hasCard)
+      ? buildThemedPicture(
+          `${PAGES_ASSET_BASE}/readme/stations/${st.id}-${assetLang}-dark.webp`,
+          `${PAGES_ASSET_BASE}/readme/stations/${st.id}-${assetLang}-light.webp`,
+          `${num} · ${label}`
+        )
+      : `<img src="${PAGES_ASSET_BASE}/logo.svg" width="18" alt="" /> ${st.styles.length} ${sitePack.countSuffix} · ${pack.nav[0]}`;
+    stationBlocks += `  <a href="${galleryUrl}#${st.id}">\n  ${banner}\n  </a>\n`;
     stationBlocks += `</p>\n\n`;
     stationBlocks += buildStyleGrid(st.styles, locale, galleryUrl);
   }
@@ -212,7 +235,10 @@ ${pack.licenseText}
 }
 
 export function buildReadmes() {
-  const styles = loadAllStyles();
+  const styles = loadAllStyles().map((s) => ({
+    ...s,
+    hasCard: fs.existsSync(path.join(REPO_ROOT, "assets/readme/cards", `${s.id}.webp`)),
+  }));
   const stations = groupByStation(styles);
 
   const written = [];
@@ -229,6 +255,6 @@ export function buildReadmes() {
   console.log(`Generated ${written.length} localized READMEs (${written.join(", ")}) for ${styles.length} styles.`);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   buildReadmes();
 }

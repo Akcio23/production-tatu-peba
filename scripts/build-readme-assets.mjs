@@ -11,7 +11,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { startStaticServer, REPO_ROOT } from "../core/render/server.mjs";
 import { launchHeadlessBrowser } from "../core/render/browser.mjs";
 import { loadAllStyles, groupByStation } from "./build-catalog.mjs";
@@ -27,32 +27,32 @@ const STATION_SUBS = {
     zh: "三维硬件实机揭幕、空间毛玻璃导览、高转化定价与增长里程碑",
   },
   "02-viral-shorts": {
-    en: "Beat-synced hooks, Reddit storytime cards, Top-10 countdowns & 30-day trackers",
-    zh: "黄金三秒钩子、神帖故事卡、高燃 Top10 倒计时与 30 天实测榜",
+    en: "Beat-synced hooks, social threads, quiz countdowns & 30-day trackers",
+    zh: "黄金三秒钩子、社交媒体长帖、限时问答与 30 天实测榜",
   },
   "03-ai-tech": {
     en: "Autonomous AI pipelines, old-vs-new workflows, side-hustle ROI & stack blueprints",
     zh: "全自动 AI 工作流、新旧效率对比、副业回报横评与一人团队工具栈",
   },
   "04-documentary": {
-    en: "Creator rise-and-fall timelines, scam wallet traces, 3D crime rooms & wiretap reels",
-    zh: "网红塌房时间线、链上骗局追踪、Fern 风三维悬案还原与录音实锤",
+    en: "Creator timelines, flight radar, 3D crime rooms & investigative evidence boards",
+    zh: "网红兴衰时间线、飞行雷达、三维悬案还原与调查证据板",
   },
   "05-finance-maps": {
-    en: "Hidden profit icebergs, shadow-bank cashflows, spotlight maps & supply chains",
-    zh: "商业巨头水下暴利冰山、隐形银行资金流、聚光灯地缘地图与跨洋供应链",
+    en: "Compound growth, inflation, spotlight maps & shifting borders",
+    zh: "复利增长、通胀、聚光灯地缘地图与国界变迁",
   },
   "06-science-3d": {
-    en: "3D wealth skyscrapers, Mariana trench dives, raymarched black holes & LiDAR scans",
-    zh: "三维财富高塔对比、万米深海下潜、黑洞引力透镜与三维激光点云",
+    en: "3D wealth skyscrapers, cell biology, black holes & machine cutaways",
+    zh: "三维财富高塔对比、细胞生物学、黑洞引力透镜与机械剖面",
   },
   "07-courses-books": {
-    en: "Life-in-4,000-weeks grids, Monk Mode essays, value equations & 3D book notes",
-    zh: "人生 4000 周格子矩阵、Dan Koe 极简觉醒、价值公式黑板与三维拆书",
+    en: "Illustrated history, ink essays, the 80/20 principle & domino chains",
+    zh: "图说历史、极简随笔、二八法则与多米诺骨牌",
   },
   "08-creative-brand": {
-    en: "Liquid glass manifestos, VHS camcorder nostalgia, punk halftone zines & cyber noir",
-    zh: "液态毛玻璃衬线宣言、复古磁带纪实、拼贴网点杂志与暗夜霓虹编年史",
+    en: "Liquid glass, editorial cutouts, Swiss typography & fluid shaders",
+    zh: "液态玻璃、剪纸插画、瑞士网格排版与流体着色器",
   },
 };
 
@@ -185,12 +185,17 @@ async function renderStationBanners(browser, stations) {
 async function renderHeroCovers(browser, baseUrl, styles) {
   const candidateIds = [
     "wealth-scale-skyscraper",
-    "subscription-trap-leak",
+    "vox-halftone",
     "domino-chain-3d",
-    "hidden-monopoly-iceberg",
+    "kurzgesagt-cosmos",
     "fern-3d-crime-room",
     "macbook-3d-showcase",
-  ].filter((id) => fs.existsSync(path.join(REPO_ROOT, "styles", id, "demo/index.html")));
+  ];
+  for (const id of candidateIds) {
+    if (!fs.existsSync(path.join(REPO_ROOT, "styles", id, "demo/index.html"))) {
+      throw new Error(`Missing hero cover demo for ${id}`);
+    }
+  }
 
   const stillDataUrls = [];
   const capCtx = await browser.newContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 0.45 });
@@ -229,8 +234,8 @@ async function renderHeroCovers(browser, baseUrl, styles) {
           : `Explainer Video<br/><span style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:${secondary};font-size:46px;">Motion graphics, written in code.</span>`;
       const lead =
         lang === "zh"
-          ? `为不出镜 YouTube 创作者与独立开发者打造的 ${styles.length} 套确定性纯代码视频模板——涵盖三维悬案剖面、商业暴利冰山、聚光灯地缘地图、人生 4000 周矩阵、钛金属硬件发布与实时着色器。`
-          : `${styles.length} deterministic film and explainer templates for faceless YouTube creators & developers — spanning 3D crime cutaways, profit icebergs, spotlight maps, 4,000-week grids, 3D launches, and GLSL shaders.`;
+          ? `用纯代码复刻 100+ 爆款 YouTube 3D 与动画频道画风，涵盖 Vox、Kurzgesagt、Fern 等。含开发者 3D 发布模板在内，共 ${styles.length} 款确定性模板，AI 生图与视频生成费用为 $0。`
+          : `Replicate 100+ YouTube 3D & animation styles (${styles.length} total deterministic templates), from Vox and Kurzgesagt to Fern. Create developer 3D launches in pure code at $0 AI generation cost.`;
       const specs =
         lang === "zh"
           ? `${styles.length} STYLES   ·   16:9 & 9:16   ·   NEURAL VOICE & -14 LUFS   ·   READCHECK QA`
@@ -308,7 +313,7 @@ async function main() {
   }
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().catch((err) => {
     console.error(err);
     process.exit(1);

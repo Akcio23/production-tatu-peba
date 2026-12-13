@@ -4,11 +4,11 @@
 
 # Explainer Video
 
-**Motion graphics y mundos 3D, escritos íntegramente en código.**
+**Recrea el estilo de 100+ canales icónicos de 3D y animación de YouTube solo con código, con $0 de coste de generación por IA.**
 
-100 plantillas deterministas en `Three.js`, `WebGL` y `Canvas` para **Claude Code**, **Codex**, **Antigravity** y **Cursor** — renderizado local 1080p con `$0` en APIs.
+Desde Vox, Kurzgesagt y Fern hasta 3Blue1Brown, LEMMiNO y Branch Education, explora **132 plantillas deterministas** en `Three.js`, `WebGL` y `Canvas`. Los desarrolladores disponen de **32 plantillas** para lanzamientos en 3D, demostraciones de CLI y Shorts. Renderiza en 1080p en tu equipo con **Claude Code**, **Codex**, **Antigravity** o **Cursor**.
 
-[**Estudio 60fps ↗**](https://kaomei.github.io/explainer-video/?lang=es) · [Inicio Rápido](#quick-start) · [100 Estilos](#styles) · [FAQ](#faq) · [Comunidad](#community) · [MIT](LICENSE)
+[**Estudio 60fps ↗**](https://kaomei.github.io/explainer-video/?lang=es) · [Inicio Rápido](#quick-start) · [132 Estilos](#styles) · [FAQ](#faq) · [Comunidad](#community) · [MIT](LICENSE)
 
 <br/>
 
@@ -16,7 +16,7 @@
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
 <br/>
-<sub><a href="https://kaomei.github.io/explainer-video/?lang=es"><b>▶ Ver tráiler completo de 24s con sonido 128 BPM en el estudio interactivo a 60fps ↗</b></a></sub>
+<sub><a href="https://kaomei.github.io/explainer-video/?lang=es"><b>▶ Ver tráiler completo de 40s con sonido en el estudio interactivo a 60fps ↗</b></a></sub>
 
 </div>
 
@@ -88,73 +88,63 @@ Iluminación ACESFilmic, sombras reales, cristal refractivo y transiciones de pa
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/wealth-scale-skyscraper.webp" width="100%" alt="3D Million vs Billion Skyscraper Scale" /></a><br/>
       <a href="styles/wealth-scale-skyscraper/STYLE.md"><b>3D Million vs Billion Skyscraper Scale</b></a> <sub><code>wealth-scale-skyscraper</code></sub><br/>
-      <sub>A paper chart tears open onto a sunlit plaza. Four monuments put a million and a billion dollars on the same scale.</sub>
+      <sub>Stand beside a million-dollar cube, then watch a thousand of them rise above the city.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@MetaBallStudios">@MetaBallStudios</a> (1.98M)</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/domino-chain-3d.webp" width="100%" alt="Exponential Domino Chain" /></a><br/>
       <a href="styles/domino-chain-3d/STYLE.md"><b>Exponential Domino Chain</b></a> <sub><code>domino-chain-3d</code></sub><br/>
-      <sub>A chain of 22 ivory dominoes carries a single push from the sand to the rooftops of a miniature city.</sub>
+      <sub>A steel ball tips a five-centimetre domino. The thirtieth towers over the park at 101 metres.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Dominoeffectsimulation">@Dominoeffectsimulation</a> (1.86M)</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/subscription-trap-leak.webp" width="100%" alt="Death by 12 Subscriptions" /></a><br/>
-      <a href="styles/subscription-trap-leak/STYLE.md"><b>Death by 12 Subscriptions</b></a> <sub><code>subscription-trap-leak</code></sub><br/>
-      <sub>Twelve red handwheels bleed a cobalt reservoir onto a gallery floor, one subscription at a time.</sub>
-    </td>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/pareto-80-20-lever.webp" width="100%" alt="The 80/20 Asymmetric Fulcrum" /></a><br/>
       <a href="styles/pareto-80-20-lever/STYLE.md"><b>The 80/20 Asymmetric Fulcrum</b></a> <sub><code>pareto-80-20-lever</code></sub><br/>
-      <sub>Four weights barely tip a short beam. One gold sphere lifts a basalt boulder.</sub>
+      <sub>Four iron weights, one gold ball. See how a small share of the work can drive most of the results.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@BetterThanYesterday">@BetterThanYesterday</a> (2.62M)</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/hidden-monopoly-iceberg.webp" width="100%" alt="Surface Retail vs Hidden Profit Iceberg" /></a><br/>
-      <a href="styles/hidden-monopoly-iceberg/STYLE.md"><b>Surface Retail vs Hidden Profit Iceberg</b></a> <sub><code>hidden-monopoly-iceberg</code></sub><br/>
-      <sub>Dive beneath a paper burger stand at sunset to discover an estate carved in ice.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/life-in-4000-weeks.webp" width="100%" alt="Your Life in 4,000 Weeks Grid" /></a><br/>
-      <a href="styles/life-in-4000-weeks/STYLE.md"><b>Your Life in 4,000 Weeks Grid</b></a> <sub><code>life-in-4000-weeks</code></sub><br/>
-      <sub>A gallery wave carries 4,000 paper tiles. Week 1,560 rises into the light.</sub>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/fern-3d-crime-room.webp" width="100%" alt="3D Architectural Crime Reconstruction" /></a><br/>
       <a href="styles/fern-3d-crime-room/STYLE.md"><b>3D Architectural Crime Reconstruction</b></a> <sub><code>fern-3d-crime-room</code></sub><br/>
-      <sub>A camera scans a plaster vault. A red threshold beam catches the witness in its blind spot.</sub>
+      <sub>A steel door swings open. Follow a seven-second walk through the vault, then read the route on the floor plan.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@fern-tv">@fern-tv</a> (5.77M)</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/spotlight-map-flyover.webp" width="100%" alt="Dark Topographic Spotlight Map" /></a><br/>
       <a href="styles/spotlight-map-flyover/STYLE.md"><b>Dark Topographic Spotlight Map</b></a> <sub><code>spotlight-map-flyover</code></sub><br/>
-      <sub>A freight train threads a gold rail between snow-dusted ridges, from one sea to the other.</sub>
+      <sub>A spotlight follows one gold container from a ship in Honolulu to a barge bound for Hilo.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Wendoverproductions">@Wendoverproductions</a> (4.92M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/sunnyv2-rise-fall.webp" width="100%" alt="Creator Rise &amp; Fall Chronicle" /></a><br/>
+      <a href="styles/sunnyv2-rise-fall/STYLE.md"><b>Creator Rise &amp; Fall Chronicle</b></a> <sub><code>sunnyv2-rise-fall</code></sub><br/>
+      <sub>A skater spends four years building an audience. In three minutes, 4.2 million subscribers leave.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@SunnyV2">@SunnyV2</a> (4.4M)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/sunnyv2-rise-fall.webp" width="100%" alt="Creator Rise & Fall Chronicle" /></a><br/>
-      <a href="styles/sunnyv2-rise-fall/STYLE.md"><b>Creator Rise & Fall Chronicle</b></a> <sub><code>sunnyv2-rise-fall</code></sub><br/>
-      <sub>A brushed-gold creator award reaches its peak and fractures into eight pieces.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/ai-automation-pipeline.webp" width="100%" alt="Autonomous Content & Lead Pipeline" /></a><br/>
-      <a href="styles/ai-automation-pipeline/STYLE.md"><b>Autonomous Content & Lead Pipeline</b></a> <sub><code>ai-automation-pipeline</code></sub><br/>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/ai-automation-pipeline.webp" width="100%" alt="Autonomous Content &amp; Lead Pipeline" /></a><br/>
+      <a href="styles/ai-automation-pipeline/STYLE.md"><b>Autonomous Content &amp; Lead Pipeline</b></a> <sub><code>ai-automation-pipeline</code></sub><br/>
       <sub>Slate marbles pass through three brass gates and a glass prism. A stream of gold takes over the flywheel.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/liquid-glass-manifesto.webp" width="100%" alt="Editorial Serif × Liquid Glass Manifesto" /></a><br/>
       <a href="styles/liquid-glass-manifesto/STYLE.md"><b>Editorial Serif × Liquid Glass Manifesto</b></a> <sub><code>liquid-glass-manifesto</code></sub><br/>
       <sub>Three turning optics bring a suspended pair of crimson and cobalt spheres into and out of focus.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/macbook-3d-showcase.webp" width="100%" alt="Titanium Laptop Reveal" /></a><br/>
       <a href="styles/macbook-3d-showcase/STYLE.md"><b>Titanium Laptop Reveal</b></a> <sub><code>macbook-3d-showcase</code></sub><br/>
       <sub>A hinged notebook opens on a porcelain turntable. Its live blue display carries the camera into a personalized repository launch.</sub>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -162,7 +152,7 @@ Iluminación ACESFilmic, sombras reales, cristal refractivo y transiciones de pa
 
 <a id="styles"></a>
 
-## Catálogo Completo — 100 Estilos en 8 Colecciones
+## Catálogo Completo — 132 Estilos en 8 Colecciones
 
 Every template natively reframes camera, typography, and safe zones for both **`16:9`** and **`9:16`**.
 
@@ -233,8 +223,8 @@ Every template natively reframes camera, typography, and safe zones for both **`
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/pricing-tier-magnet.webp" width="100%" alt="SaaS Pricing & Pro-Tier Spotlight" /></a><br/>
-      <a href="styles/pricing-tier-magnet/STYLE.md"><b>SaaS Pricing & Pro-Tier Spotlight</b></a> <sub><code>pricing-tier-magnet</code></sub><br/>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/pricing-tier-magnet.webp" width="100%" alt="SaaS Pricing &amp; Pro-Tier Spotlight" /></a><br/>
+      <a href="styles/pricing-tier-magnet/STYLE.md"><b>SaaS Pricing &amp; Pro-Tier Spotlight</b></a> <sub><code>pricing-tier-magnet</code></sub><br/>
       <sub>Three glass plans orbit a billing switch before the Pro cohort resolves into monthly revenue.</sub>
     </td>
     <td width="50%" valign="top">
@@ -265,33 +255,9 @@ Every template natively reframes camera, typography, and safe zones for both **`
       <sub>Full-bleed color inversions and beat-synced typographic slams built for fast-paced teasers.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/social-thread-viral.webp" width="100%" alt="Thread & Chat Breakdown" /></a><br/>
-      <a href="styles/social-thread-viral/STYLE.md"><b>Thread & Chat Breakdown</b></a> <sub><code>social-thread-viral</code></sub><br/>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/social-thread-viral.webp" width="100%" alt="Thread &amp; Chat Breakdown" /></a><br/>
+      <a href="styles/social-thread-viral/STYLE.md"><b>Thread &amp; Chat Breakdown</b></a> <sub><code>social-thread-viral</code></sub><br/>
       <sub>3D-angled social post thread paired with team chat excerpts and optical highlight zoom.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/bar-chart-race.webp" width="100%" alt="Editorial Leaderboard Race" /></a><br/>
-      <a href="styles/bar-chart-race/STYLE.md"><b>Editorial Leaderboard Race</b></a> <sub><code>bar-chart-race</code></sub><br/>
-      <sub>Broadsheet-toned multi-year ranking race with smooth spring overtakes and era watermarks.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/tier-list-arena.webp" width="100%" alt="S-Tier Verdict Board" /></a><br/>
-      <a href="styles/tier-list-arena/STYLE.md"><b>S-Tier Verdict Board</b></a> <sub><code>tier-list-arena</code></sub><br/>
-      <sub>Five-tier ranking board with crisp contender cards, suspenseful hover, and top-tier lockup.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/versus-head2head.webp" width="100%" alt="Split-Screen Benchmark" /></a><br/>
-      <a href="styles/versus-head2head/STYLE.md"><b>Split-Screen Benchmark</b></a> <sub><code>versus-head2head</code></sub><br/>
-      <sub>Diagonal two-contender comparison with round-by-round metric bars and five-axis radar profile.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/hook-myth-buster.webp" width="100%" alt="Myth vs. Reality Split" /></a><br/>
-      <a href="styles/hook-myth-buster/STYLE.md"><b>Myth vs. Reality Split</b></a> <sub><code>hook-myth-buster</code></sub><br/>
-      <sub>Bold opening misconception card that tears open into side-by-side retention data and key takeaways.</sub>
     </td>
   </tr>
   <tr>
@@ -301,46 +267,57 @@ Every template natively reframes camera, typography, and safe zones for both **`
       <sub>Kinetic geometric ribbons, rolling milestone odometers, ranked highlights, and summary persona card.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/reddit-story-reel.webp" width="100%" alt="Viral Thread & Storytime Card" /></a><br/>
-      <a href="styles/reddit-story-reel/STYLE.md"><b>Viral Thread & Storytime Card</b></a> <sub><code>reddit-story-reel</code></sub><br/>
-      <sub>Follow a midnight forum post into the spools of a lost cassette.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/satire-punch-explainer.webp" width="100%" alt="Satire Punch Explainer" /></a><br/>
+      <a href="styles/satire-punch-explainer/STYLE.md"><b>Satire Punch Explainer</b></a> <sub><code>satire-punch-explainer</code></sub><br/>
+      <sub>A smug stick figure makes one tiny change. Hand-lettered punchlines and a row of toppling dominoes do the rest.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@theangryexplainer">@theangryexplainer</a> (350K)</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/top10-countdown-vault.webp" width="100%" alt="Cinema Top-10 Countdown Reveal" /></a><br/>
-      <a href="styles/top10-countdown-vault/STYLE.md"><b>Cinema Top-10 Countdown Reveal</b></a> <sub><code>top10-countdown-vault</code></sub><br/>
-      <sub>A metal drum counts down the paper planes that flew the farthest.</sub>
-    </td>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/quiz-countdown-hook.webp" width="100%" alt="5-Second Brain-Teaser Quiz Reel" /></a><br/>
       <a href="styles/quiz-countdown-hook/STYLE.md"><b>5-Second Brain-Teaser Quiz Reel</b></a> <sub><code>quiz-countdown-hook</code></sub><br/>
       <sub>Three folds, one hole, and five seconds to call the result.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/receipt-expose-scroll.webp" width="100%" alt="Itemized Cost Receipt Unroll" /></a><br/>
       <a href="styles/receipt-expose-scroll/STYLE.md"><b>Itemized Cost Receipt Unroll</b></a> <sub><code>receipt-expose-scroll</code></sub><br/>
       <sub>An adding machine follows a cabin quote all the way to checkout.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/day30-challenge-tracker.webp" width="100%" alt="30-Day Experiment Scoreboard" /></a><br/>
       <a href="styles/day30-challenge-tracker/STYLE.md"><b>30-Day Experiment Scoreboard</b></a> <sub><code>day30-challenge-tracker</code></sub><br/>
       <sub>A printmaker's order log stamps every sale and every quiet day.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/quote-highlighter-reel.webp" width="100%" alt="Editorial Book Quote Highlighter" /></a><br/>
       <a href="styles/quote-highlighter-reel/STYLE.md"><b>Editorial Book Quote Highlighter</b></a> <sub><code>quote-highlighter-reel</code></sub><br/>
       <sub>An open clothbound book becomes a two-color pull quote you can pass on.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/viral-retention-hook.webp" width="100%" alt="3-Second Pattern-Interrupt Hook" /></a><br/>
       <a href="styles/viral-retention-hook/STYLE.md"><b>3-Second Pattern-Interrupt Hook</b></a> <sub><code>viral-retention-hook</code></sub><br/>
       <sub>A drop jumps back into the pipette, posing a question that holds the cut together.</sub>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/casually-minimal-doodle.webp" width="100%" alt="Casually Explained Deadpan MS-Paint Doodle" /></a><br/>
+      <a href="styles/casually-minimal-doodle/STYLE.md"><b>Casually Explained Deadpan MS-Paint Doodle</b></a> <sub><code>casually-minimal-doodle</code></sub><br/>
+      <sub>A crooked marker line, an uncomfortably long stare and a chart that gives away the joke.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@CasuallyExplained">@CasuallyExplained</a> (4.1M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/infographics-flat-motion.webp" width="100%" alt="Bold Flat Character Motion Infographic" /></a><br/>
+      <a href="styles/infographics-flat-motion/STYLE.md"><b>Bold Flat Character Motion Infographic</b></a> <sub><code>infographics-flat-motion</code></sub><br/>
+      <sub>A broker takes a four-dollar coupon from the bank steps to a crowded market and a classroom.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@TheInfographicsShow">@TheInfographicsShow</a> (15.5M)</sub>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -364,21 +341,9 @@ Every template natively reframes camera, typography, and safe zones for both **`
       <sub>Central orchestrator fanning tasks across six live sandbox panes with self-healing QA feedback.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/cinema-code-diff.webp" width="100%" alt="Code Diff & Flamegraph" /></a><br/>
-      <a href="styles/cinema-code-diff/STYLE.md"><b>Code Diff & Flamegraph</b></a> <sub><code>cinema-code-diff</code></sub><br/>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/cinema-code-diff.webp" width="100%" alt="Code Diff &amp; Flamegraph" /></a><br/>
+      <a href="styles/cinema-code-diff/STYLE.md"><b>Code Diff &amp; Flamegraph</b></a> <sub><code>cinema-code-diff</code></sub><br/>
       <sub>Clean dark-mode editor showing a live algorithmic refactor alongside a collapsing latency flamegraph.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/llm-transformer-3d.webp" width="100%" alt="3D Attention Layers" /></a><br/>
-      <a href="styles/llm-transformer-3d/STYLE.md"><b>3D Attention Layers</b></a> <sub><code>llm-transformer-3d</code></sub><br/>
-      <sub>Translucent 3D tensor planes where token cubes project curved multi-head attention beams.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/system-arch-iso.webp" width="100%" alt="Isometric Cloud Diagram" /></a><br/>
-      <a href="styles/system-arch-iso/STYLE.md"><b>Isometric Cloud Diagram</b></a> <sub><code>system-arch-iso</code></sub><br/>
-      <sub>Light-slate 2.5D architecture map tracing live request traffic across edge, cache, and database tiers.</sub>
     </td>
   </tr>
   <tr>
@@ -388,15 +353,58 @@ Every template natively reframes camera, typography, and safe zones for both **`
       <sub>Translucent terminal over an aurora desktop running a one-line build alongside a live preview window.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/ai-benchmark-arena.webp" width="100%" alt="Pareto Frontier Chart" /></a><br/>
-      <a href="styles/ai-benchmark-arena/STYLE.md"><b>Pareto Frontier Chart</b></a> <sub><code>ai-benchmark-arena</code></sub><br/>
-      <sub>Log-scale intelligence-versus-cost scatter plot tracking frontier shifts and throughput bars.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/llm-transformer-3d.webp" width="100%" alt="Inside an LLM" /></a><br/>
+      <a href="styles/llm-transformer-3d/STYLE.md"><b>Inside an LLM</b></a> <sub><code>llm-transformer-3d</code></sub><br/>
+      <sub>Follow four tokens through a stack of matrices to see how context shapes the next word.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@3blue1brown">@3blue1brown</a> (8.83M)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/ai-automation-pipeline.webp" width="100%" alt="Autonomous Content & Lead Pipeline" /></a><br/>
-      <a href="styles/ai-automation-pipeline/STYLE.md"><b>Autonomous Content & Lead Pipeline</b></a> <sub><code>ai-automation-pipeline</code></sub><br/>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/system-arch-iso.webp" width="100%" alt="Isometric Cloud Diagram" /></a><br/>
+      <a href="styles/system-arch-iso/STYLE.md"><b>Isometric Cloud Diagram</b></a> <sub><code>system-arch-iso</code></sub><br/>
+      <sub>Follow a profile request through an isometric server pool, Redis and PostgreSQL on a white diagram board.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@ByteByteGo">@ByteByteGo</a> (1.44M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/algorithm-manim-canvas.webp" width="100%" alt="Algorithm Waves on Canvas" /></a><br/>
+      <a href="styles/algorithm-manim-canvas/STYLE.md"><b>Algorithm Waves on Canvas</b></a> <sub><code>algorithm-manim-canvas</code></sub><br/>
+      <sub>Watch two search fronts cross a river of violet ink and trace the same shortest path.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Reducible">@Reducible</a> (338K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/intuitive-3d-physics.webp" width="100%" alt="Intuitive 3D Physics" /></a><br/>
+      <a href="styles/intuitive-3d-physics/STYLE.md"><b>Intuitive 3D Physics</b></a> <sub><code>intuitive-3d-physics</code></sub><br/>
+      <sub>Follow the red arrows around a gold circuit, then look inside the transistor to see what sets the electrons in motion.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@EugeneKhutoryansky">@EugeneKhutoryansky</a> (1.04M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/kinetic-data-poster.webp" width="100%" alt="Kinetic Data Poster" /></a><br/>
+      <a href="styles/kinetic-data-poster/STYLE.md"><b>Kinetic Data Poster</b></a> <sub><code>kinetic-data-poster</code></sub><br/>
+      <sub>A red electric sedan races from a factory floor to a global delivery tally, one illustrated chart at a time.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@visualcap">@visualcap</a> (95K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/stat-chart-race.webp" width="100%" alt="Statistical Chart Race" /></a><br/>
+      <a href="styles/stat-chart-race/STYLE.md"><b>Statistical Chart Race</b></a> <sub><code>stat-chart-race</code></sub><br/>
+      <sub>Follow ten colorful bars through a thousand years of changing ranks.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@DataIsBeautifulOfficial">@DataIsBeautifulOfficial</a> (1.41M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/ai-risk-creature-fable.webp" width="100%" alt="AI Risk Creature Fable" /></a><br/>
+      <a href="styles/ai-risk-creature-fable/STYLE.md"><b>AI Risk Creature Fable</b></a> <sub><code>ai-risk-creature-fable</code></sub><br/>
+      <sub>A one-eyed guard earns a medal for locking up the rabbits it was meant to protect.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@RationalAnimations">@RationalAnimations</a> (506K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/ai-automation-pipeline.webp" width="100%" alt="Autonomous Content &amp; Lead Pipeline" /></a><br/>
+      <a href="styles/ai-automation-pipeline/STYLE.md"><b>Autonomous Content &amp; Lead Pipeline</b></a> <sub><code>ai-automation-pipeline</code></sub><br/>
       <sub>Slate marbles pass through three brass gates and a glass prism. A stream of gold takes over the flywheel.</sub>
     </td>
     <td width="50%" valign="top">
@@ -407,8 +415,8 @@ Every template natively reframes camera, typography, and safe zones for both **`
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/prompt-to-profit-loop.webp" width="100%" alt="One Asset -> Five Channels Flywheel" /></a><br/>
-      <a href="styles/prompt-to-profit-loop/STYLE.md"><b>One Asset -> Five Channels Flywheel</b></a> <sub><code>prompt-to-profit-loop</code></sub><br/>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/prompt-to-profit-loop.webp" width="100%" alt="One Asset -&gt; Five Channels Flywheel" /></a><br/>
+      <a href="styles/prompt-to-profit-loop/STYLE.md"><b>One Asset -&gt; Five Channels Flywheel</b></a> <sub><code>prompt-to-profit-loop</code></sub><br/>
       <sub>Watch one research idea take five shapes and feed the next edition.</sub>
     </td>
     <td width="50%" valign="top">
@@ -435,7 +443,12 @@ Every template natively reframes camera, typography, and safe zones for both **`
       <a href="styles/tool-stack-blueprint/STYLE.md"><b>Solo Creator Tech Stack Layers</b></a> <sub><code>tool-stack-blueprint</code></sub><br/>
       <sub>Explode a one-person production line into four glass plates and follow one idea through it.</sub>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/branch-hardware-3d.webp" width="100%" alt="Branch Education 3D Chip &amp; Hardware" /></a><br/>
+      <a href="styles/branch-hardware-3d/STYLE.md"><b>Branch Education 3D Chip &amp; Hardware</b></a> <sub><code>branch-hardware-3d</code></sub><br/>
+      <sub>Follow a processor from its voltage regulators down to a single conducting channel.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@BranchEducation">@BranchEducation</a> (2.78M)</sub>
+    </td>
   </tr>
 </table>
 
@@ -454,95 +467,101 @@ Every template natively reframes camera, typography, and safe zones for both **`
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/vox-halftone.webp" width="100%" alt="Newsprint & Highlighter" /></a><br/>
-      <a href="styles/vox-halftone/STYLE.md"><b>Newsprint & Highlighter</b></a> <sub><code>vox-halftone</code></sub><br/>
-      <sub>Warm halftone paper, torn document cutouts, chisel-tip yellow marker sweeps, and clean diagrams.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/coldfusion-empire.webp" width="100%" alt="ColdFusion Dark Tech Documentary" /></a><br/>
+      <a href="styles/coldfusion-empire/STYLE.md"><b>ColdFusion Dark Tech Documentary</b></a> <sub><code>coldfusion-empire</code></sub><br/>
+      <sub>Follow a graphics chip from a flight simulator to the racks of an AI data center.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@ColdFusion">@ColdFusion</a> (4.9M)</sub>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/vox-halftone.webp" width="100%" alt="Vox Documentary Editorial &amp; Relief Map" /></a><br/>
+      <a href="styles/vox-halftone/STYLE.md"><b>Vox Documentary Editorial &amp; Relief Map</b></a> <sub><code>vox-halftone</code></sub><br/>
+      <sub>Trace Vancouver’s shoreline from orbit, then see how a slender tower meets the street.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Vox">@Vox</a> (12.7M)</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/magnates-corkboard.webp" width="100%" alt="Investigative Evidence Board" /></a><br/>
       <a href="styles/magnates-corkboard/STYLE.md"><b>Investigative Evidence Board</b></a> <sub><code>magnates-corkboard</code></sub><br/>
-      <sub>Tungsten spotlight sweeping across pinned Polaroids, wire ledgers, audio reels, and red string.</sub>
+      <sub>Follow a crimson thread from a shared mailbox to a midnight wire under a moving tungsten lamp.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@MagnatesMedia">@MagnatesMedia</a> (1.86M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/split-timeline-heist.webp" width="100%" alt="Split Timeline Heist" /></a><br/>
+      <a href="styles/split-timeline-heist/STYLE.md"><b>Split Timeline Heist</b></a> <sub><code>split-timeline-heist</code></sub><br/>
+      <sub>One clock follows a figure at a window and a car on the street until their paths meet.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@primalspace">@primalspace</a> (1.95M)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/coldfusion-empire.webp" width="100%" alt="35mm Rise & Fall Chronicle" /></a><br/>
-      <a href="styles/coldfusion-empire/STYLE.md"><b>35mm Rise & Fall Chronicle</b></a> <sub><code>coldfusion-empire</code></sub><br/>
-      <sub>Film-perforated documentary timeline tracing a valuation ascent, market fracture, and post-mortem.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/sunnyv2-rise-fall.webp" width="100%" alt="Creator Rise &amp; Fall Chronicle" /></a><br/>
+      <a href="styles/sunnyv2-rise-fall/STYLE.md"><b>Creator Rise &amp; Fall Chronicle</b></a> <sub><code>sunnyv2-rise-fall</code></sub><br/>
+      <sub>A skater spends four years building an audience. In three minutes, 4.2 million subscribers leave.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@SunnyV2">@SunnyV2</a> (4.4M)</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/headline-microfiche.webp" width="100%" alt="Press Archive & Loupe" /></a><br/>
-      <a href="styles/headline-microfiche/STYLE.md"><b>Press Archive & Loupe</b></a> <sub><code>headline-microfiche</code></sub><br/>
-      <sub>Sepia broadsheet clippings inspected under a sliding optical magnifying lens.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/aviation-blackbox-radar.webp" width="100%" alt="Flight Radar &amp; Black-Box Timeline" /></a><br/>
+      <a href="styles/aviation-blackbox-radar/STYLE.md"><b>Flight Radar &amp; Black-Box Timeline</b></a> <sub><code>aviation-blackbox-radar</code></sub><br/>
+      <sub>Radar loses Flight 721. The recorders capture another 36 seconds.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@MiniAirCrashInvestigation">@MiniAirCrashInvestigation</a> (238K)</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/declassified-redacted.webp" width="100%" alt="Declassified UV Dossier" /></a><br/>
-      <a href="styles/declassified-redacted/STYLE.md"><b>Declassified UV Dossier</b></a> <sub><code>declassified-redacted</code></sub><br/>
-      <sub>Kraft archival folder where a forensic ultraviolet sweep dissolves black redaction bars.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/split-timeline-heist.webp" width="100%" alt="Synchronized Crisis Split" /></a><br/>
-      <a href="styles/split-timeline-heist/STYLE.md"><b>Synchronized Crisis Split</b></a> <sub><code>split-timeline-heist</code></sub><br/>
-      <sub>Three-panel simultaneous telemetry feed—radar, comms audio, and pressure gauges—counting down to zero.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/sunnyv2-rise-fall.webp" width="100%" alt="Creator Rise & Fall Chronicle" /></a><br/>
-      <a href="styles/sunnyv2-rise-fall/STYLE.md"><b>Creator Rise & Fall Chronicle</b></a> <sub><code>sunnyv2-rise-fall</code></sub><br/>
-      <sub>A brushed-gold creator award reaches its peak and fractures into eight pieces.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/coffeezilla-wallet-trace.webp" width="100%" alt="Forensic Crypto Scam Trace" /></a><br/>
-      <a href="styles/coffeezilla-wallet-trace/STYLE.md"><b>Forensic Crypto Scam Trace</b></a> <sub><code>coffeezilla-wallet-trace</code></sub><br/>
-      <sub>Follow one pool through three mixer branches to a marina invoice.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/voice-tape-wiretap.webp" width="100%" alt="Leaked Wiretap & Oscilloscope" /></a><br/>
-      <a href="styles/voice-tape-wiretap/STYLE.md"><b>Leaked Wiretap & Oscilloscope</b></a> <sub><code>voice-tape-wiretap</code></sub><br/>
-      <sub>Twin reels, stereo phosphor and a grease-pencil splice reconstruct six words on a leaked tape.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/courtroom-exhibit-desk.webp" width="100%" alt="Spotlight Courtroom Exhibit" /></a><br/>
-      <a href="styles/courtroom-exhibit-desk/STYLE.md"><b>Spotlight Courtroom Exhibit</b></a> <sub><code>courtroom-exhibit-desk</code></sub><br/>
-      <sub>A tungsten lamp follows three exhibits from a signed order to a verdict on the timing of a wire.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/aviation-blackbox-radar.webp" width="100%" alt="Flight Radar & Black-Box Timeline" /></a><br/>
-      <a href="styles/aviation-blackbox-radar/STYLE.md"><b>Flight Radar & Black-Box Timeline</b></a> <sub><code>aviation-blackbox-radar</code></sub><br/>
-      <sub>A radar return drops away while two channels on the flight recorder keep writing.</sub>
-    </td>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/fern-3d-crime-room.webp" width="100%" alt="3D Architectural Crime Reconstruction" /></a><br/>
       <a href="styles/fern-3d-crime-room/STYLE.md"><b>3D Architectural Crime Reconstruction</b></a> <sub><code>fern-3d-crime-room</code></sub><br/>
-      <sub>A camera scans a plaster vault. A red threshold beam catches the witness in its blind spot.</sub>
+      <sub>A steel door swings open. Follow a seven-second walk through the vault, then read the route on the floor plan.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@fern-tv">@fern-tv</a> (5.77M)</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/ponzi-pyramid-collapse.webp" width="100%" alt="3D Ponzi Liquidity Collapse" /></a><br/>
       <a href="styles/ponzi-pyramid-collapse/STYLE.md"><b>3D Ponzi Liquidity Collapse</b></a> <sub><code>ponzi-pyramid-collapse</code></sub><br/>
-      <sub>Follow a deposit through five glass tiers until the bottom course gives way.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/darkweb-chat-breach.webp" width="100%" alt="Encrypted Breach & Chat Leak" /></a><br/>
-      <a href="styles/darkweb-chat-breach/STYLE.md"><b>Encrypted Breach & Chat Leak</b></a> <sub><code>darkweb-chat-breach</code></sub><br/>
-      <sub>A sealed transcript, three relay hops and a record count reconstructed from a fictional archive.</sub>
+      <sub>Trace a $100 deposit up a glass pyramid and watch the base split when the money stops.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Explains101">@Explains101</a> (354K)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/corporate-fraud-ledger.webp" width="100%" alt="X-Ray Cooked Books Ledger" /></a><br/>
-      <a href="styles/corporate-fraud-ledger/STYLE.md"><b>X-Ray Cooked Books Ledger</b></a> <sub><code>corporate-fraud-ledger</code></sub><br/>
-      <sub>Lift a glossy annual report into the light and read the obligations buried in its second layer.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/dayone-docu-essay.webp" width="100%" alt="Monochrome Ink &amp; Crimson Essay" /></a><br/>
+      <a href="styles/dayone-docu-essay/STYLE.md"><b>Monochrome Ink &amp; Crimson Essay</b></a> <sub><code>dayone-docu-essay</code></sub><br/>
+      <sub>A shadow offers one more minute. A bedside clock keeps the receipt.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@dayonefilmsofficial">@dayonefilmsofficial</a> (200K)</sub>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/aviation-design-chronicle.webp" width="100%" alt="Aviation Design Chronicle (Cinematic CGI)" /></a><br/>
+      <a href="styles/aviation-design-chronicle/STYLE.md"><b>Aviation Design Chronicle (Cinematic CGI)</b></a> <sub><code>aviation-design-chronicle</code></sub><br/>
+      <sub>Orbit a polar airliner, peel back its silver skin and trace the route that shaped its wings.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@MustardChannel">@MustardChannel</a> (2.4M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/kento-bento-blueprint.webp" width="100%" alt="Kento Bento Paper-Cut Heist Storyboard" /></a><br/>
+      <a href="styles/kento-bento-blueprint/STYLE.md"><b>Kento Bento Paper-Cut Heist Storyboard</b></a> <sub><code>kento-bento-blueprint</code></sub><br/>
+      <sub>A broken cord, three suspects and two photographs trace a missing theatre mask.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@KentoBento">@KentoBento</a> (1.3M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/lemmino-noir-dossier.webp" width="100%" alt="LEMMiNO Obsidian Minimalist Dossier" /></a><br/>
+      <a href="styles/lemmino-noir-dossier/STYLE.md"><b>LEMMiNO Obsidian Minimalist Dossier</b></a> <sub><code>lemmino-noir-dossier</code></sub><br/>
+      <sub>An ink portrait leads to a single red landing and two witnesses, seventy-five minutes apart.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@LEMMiNO">@LEMMiNO</a> (5.8M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/epichistory-3d-campaign.webp" width="100%" alt="Epic History Atmospheric 3D Campaign" /></a><br/>
+      <a href="styles/epichistory-3d-campaign/STYLE.md"><b>Epic History Atmospheric 3D Campaign</b></a> <sub><code>epichistory-3d-campaign</code></sub><br/>
+      <sub>A commander signals through a break in the storm. A painted chart follows his fleet through the narrows.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@EpichistoryTv">@EpichistoryTv</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/macmave-3d-mystery.webp" width="100%" alt="Cinematic Dark 3D Mystery CGI" /></a><br/>
+      <a href="styles/macmave-3d-mystery/STYLE.md"><b>Cinematic Dark 3D Mystery CGI</b></a> <sub><code>macmave-3d-mystery</code></sub><br/>
+      <sub>A search helicopter banks over a mountain lake. A second light holds still above the water.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@MacMaveStudios">@MacMaveStudios</a> (173K)</sub>
+    </td>
   </tr>
 </table>
 
@@ -561,99 +580,222 @@ Every template natively reframes camera, typography, and safe zones for both **`
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/bloomberg-quant.webp" width="100%" alt="Institutional Quant Desk" /></a><br/>
-      <a href="styles/bloomberg-quant/STYLE.md"><b>Institutional Quant Desk</b></a> <sub><code>bloomberg-quant</code></sub><br/>
-      <sub>Four-pane market terminal combining intraday candlesticks, Level-2 depth walls, and alpha metrics.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/3d-globe-network.webp" width="100%" alt="Orbital &amp; Subsea Globe" /></a><br/>
+      <a href="styles/3d-globe-network/STYLE.md"><b>Orbital &amp; Subsea Globe</b></a> <sub><code>3d-globe-network</code></sub><br/>
+      <sub>Trace a signal across the Atlantic, inside an armored fiber cable and through low Earth orbit.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@neoexplains">@neoexplains</a> (3.05M)</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/3d-globe-network.webp" width="100%" alt="Orbital & Subsea Globe" /></a><br/>
-      <a href="styles/3d-globe-network/STYLE.md"><b>Orbital & Subsea Globe</b></a> <sub><code>3d-globe-network</code></sub><br/>
-      <sub>Interactive 3D Earth tracing transoceanic fiber corridors, orbital rings, and latency callouts.</sub>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/geopolitics-chokepoint.webp" width="100%" alt="Maritime Chokepoint Atlas" /></a><br/>
       <a href="styles/geopolitics-chokepoint/STYLE.md"><b>Maritime Chokepoint Atlas</b></a> <sub><code>geopolitics-chokepoint</code></sub><br/>
-      <sub>Bathymetric strait cartography with naval sonar sweeps, tanker wakes, and commodity shock charts.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/wealth-compounding.webp" width="100%" alt="Sankey Cashflow & Flywheel" /></a><br/>
-      <a href="styles/wealth-compounding/STYLE.md"><b>Sankey Cashflow & Flywheel</b></a> <sub><code>wealth-compounding</code></sub><br/>
-      <sub>Deep emerald canvas mapping Bezier capital streams into a self-reinforcing compounding wheel.</sub>
+      <sub>Dive from a paper globe to tanker level, measure a strait and follow the oil east.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@johnnyharris">@johnnyharris</a> (6.4M)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/isometric-city-3d.webp" width="100%" alt="Miniature Logistics City" /></a><br/>
-      <a href="styles/isometric-city-3d/STYLE.md"><b>Miniature Logistics City</b></a> <sub><code>isometric-city-3d</code></sub><br/>
-      <sub>Sunlit orthographic 3D urban blocks with autonomous fleet routing and dispatch pins.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/wealth-compounding.webp" width="100%" alt="The Compounding Machine" /></a><br/>
+      <a href="styles/wealth-compounding/STYLE.md"><b>The Compounding Machine</b></a> <sub><code>wealth-compounding</code></sub><br/>
+      <sub>A torn banknote opens onto a working brass vault. Follow one deposit from a split paycheck to four decades of growth.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@HowMoneyWorks">@HowMoneyWorks</a> (1.77M)</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/macro-cycle-clock.webp" width="100%" alt="Macroeconomic Gear Train" /></a><br/>
       <a href="styles/macro-cycle-clock/STYLE.md"><b>Macroeconomic Gear Train</b></a> <sub><code>macro-cycle-clock</code></sub><br/>
-      <sub>Five meshing burnished-brass gears illustrating how interest rates, credit, and inflation interlock.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/hidden-monopoly-iceberg.webp" width="100%" alt="Surface Retail vs Hidden Profit Iceberg" /></a><br/>
-      <a href="styles/hidden-monopoly-iceberg/STYLE.md"><b>Surface Retail vs Hidden Profit Iceberg</b></a> <sub><code>hidden-monopoly-iceberg</code></sub><br/>
-      <sub>Dive beneath a paper burger stand at sunset to discover an estate carved in ice.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/starbucks-bank-float.webp" width="100%" alt="Unregulated App Float Pipeline" /></a><br/>
-      <a href="styles/starbucks-bank-float/STYLE.md"><b>Unregulated App Float Pipeline</b></a> <sub><code>starbucks-bank-float</code></sub><br/>
-      <sub>Track a reload through brass plumbing, a vault wheel and the waiting time before redemption.</sub>
+      <sub>A brass gear train shows how a rate change travels through credit, spending, inflation and asset prices.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@principlesbyraydalio">@principlesbyraydalio</a> (3.21M)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/rich-vs-broke-cashflow.webp" width="100%" alt="Paycheck Leak vs Asset Flywheel" /></a><br/>
       <a href="styles/rich-vs-broke-cashflow/STYLE.md"><b>Paycheck Leak vs Asset Flywheel</b></a> <sub><code>rich-vs-broke-cashflow</code></sub><br/>
-      <sub>Watch a pay envelope split between a red drain and a dividend-driven return wheel.</sub>
+      <sub>One paycheck splits between car payments and shares that can pay dividends.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@escaping.ordinary">@escaping.ordinary</a> (1.76M)</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/pricing-decoy-trap.webp" width="100%" alt="Decoy Pricing Psychology" /></a><br/>
-      <a href="styles/pricing-decoy-trap/STYLE.md"><b>Decoy Pricing Psychology</b></a> <sub><code>pricing-decoy-trap</code></sub><br/>
-      <sub>Slide a third carton onto a cinema counter and watch the audience change its order.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/inflation-basket-shrink.webp" width="100%" alt="Purchasing Power &amp; Shrinkflation" /></a><br/>
+      <a href="styles/inflation-basket-shrink/STYLE.md"><b>Purchasing Power &amp; Shrinkflation</b></a> <sub><code>inflation-basket-shrink</code></sub><br/>
+      <sub>Follow $100 through a grocery aisle, weigh a lighter pack and compare cash with a hypothetical CPI hedge.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@EconomicsExplained">@EconomicsExplained</a> (2.9M)</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/inflation-basket-shrink.webp" width="100%" alt="Purchasing Power & Shrinkflation" /></a><br/>
-      <a href="styles/inflation-basket-shrink/STYLE.md"><b>Purchasing Power & Shrinkflation</b></a> <sub><code>inflation-basket-shrink</code></sub><br/>
-      <sub>Feed a hundred through a checkout scanner, weigh a shrinking pack and plot an indexed hedge.</sub>
-    </td>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/spotlight-map-flyover.webp" width="100%" alt="Dark Topographic Spotlight Map" /></a><br/>
       <a href="styles/spotlight-map-flyover/STYLE.md"><b>Dark Topographic Spotlight Map</b></a> <sub><code>spotlight-map-flyover</code></sub><br/>
-      <sub>A freight train threads a gold rail between snow-dusted ridges, from one sea to the other.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/supply-chain-odyssey.webp" width="100%" alt="12-Country Supply Chain Tracker" /></a><br/>
-      <a href="styles/supply-chain-odyssey/STYLE.md"><b>12-Country Supply Chain Tracker</b></a> <sub><code>supply-chain-odyssey</code></sub><br/>
-      <sub>A flagship passes from drawing board to checkout while its twelve-country production ledger settles.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/billionaire-equity-pie.webp" width="100%" alt="Cap-Table Dilution From Seed to IPO" /></a><br/>
-      <a href="styles/billionaire-equity-pie/STYLE.md"><b>Cap-Table Dilution From Seed to IPO</b></a> <sub><code>billionaire-equity-pie</code></sub><br/>
-      <sub>An engraved equity wheel loses founder segments as a seed stake grows into a billion-dollar holding.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/subscription-trap-leak.webp" width="100%" alt="Death by 12 Subscriptions" /></a><br/>
-      <a href="styles/subscription-trap-leak/STYLE.md"><b>Death by 12 Subscriptions</b></a> <sub><code>subscription-trap-leak</code></sub><br/>
-      <sub>Twelve red handwheels bleed a cobalt reservoir onto a gallery floor, one subscription at a time.</sub>
+      <sub>A spotlight follows one gold container from a ship in Honolulu to a barge bound for Hilo.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Wendoverproductions">@Wendoverproductions</a> (4.92M)</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/empire-territory-timelapse.webp" width="100%" alt="Market Conquest Map Timelapse" /></a><br/>
       <a href="styles/empire-territory-timelapse/STYLE.md"><b>Market Conquest Map Timelapse</b></a> <sub><code>empire-territory-timelapse</code></sub><br/>
-      <sub>A parcel carrier spreads east by rail as a national volume-share dial advances through fourteen calendar years.</sub>
+      <sub>Follow a fictional parcel carrier from one Portland depot to six rail hubs and 74% of U.S. parcel volume.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@RealLifeLore">@RealLifeLore</a> (7.93M)</sub>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/battle-map-tactics.webp" width="100%" alt="Tactical Battle Maps" /></a><br/>
+      <a href="styles/battle-map-tactics/STYLE.md"><b>Tactical Battle Maps</b></a> <sub><code>battle-map-tactics</code></sub><br/>
+      <sub>Rank by rank, an army disappears inside a closing crescent on a sculpted parchment map.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@KingsandGenerals">@KingsandGenerals</a> (3.4M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/billion-dark-cinema.webp" width="100%" alt="Wealth in Chiaroscuro" /></a><br/>
+      <a href="styles/billion-dark-cinema/STYLE.md"><b>Wealth in Chiaroscuro</b></a> <sub><code>billion-dark-cinema</code></sub><br/>
+      <sub>A gold pawn advances, sand falls and a staircase climbs out of black marble.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@billioninspire">@billioninspire</a> (150K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/metro-line-growth.webp" width="100%" alt="Metro Line Growth" /></a><br/>
+      <a href="styles/metro-line-growth/STYLE.md"><b>Metro Line Growth</b></a> <sub><code>metro-line-growth</code></sub><br/>
+      <sub>Follow a waterfront railway across the river and out to the suburbs, one station at a time.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@MetroLiner">@MetroLiner</a> (69K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/ops-room-track.webp" width="100%" alt="Operations Room Unit Tracks" /></a><br/>
+      <a href="styles/ops-room-track/STYLE.md"><b>Operations Room Unit Tracks</b></a> <sub><code>ops-room-track</code></sub><br/>
+      <sub>Follow a fleet and an air wing past a moonlit coastline, one GMT fix at a time.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@TheOperationsRoom">@TheOperationsRoom</a> (1.45M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/military-toe-cards.webp" width="100%" alt="Military TO&amp;E Cards" /></a><br/>
+      <a href="styles/military-toe-cards/STYLE.md"><b>Military TO&amp;E Cards</b></a> <sub><code>military-toe-cards</code></sub><br/>
+      <sub>Follow one field ambulance from an empty slot on a team card to the platoon inventory.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@BattleOrder">@BattleOrder</a> (540K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/siege-fortress-diagram.webp" width="100%" alt="Siege Fortress Diagram" /></a><br/>
+      <a href="styles/siege-fortress-diagram/STYLE.md"><b>Siege Fortress Diagram</b></a> <sub><code>siege-fortress-diagram</code></sub><br/>
+      <sub>An engraved map of Candia tilts into relief as twenty-one years pass along the coast of Crete.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@SandRhomanHistory">@SandRhomanHistory</a> (528K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/naval-convoy-chart.webp" width="100%" alt="Naval Convoy Chart" /></a><br/>
+      <a href="styles/naval-convoy-chart/STYLE.md"><b>Naval Convoy Chart</b></a> <sub><code>naval-convoy-chart</code></sub><br/>
+      <sub>Follow a convoy from a banked aerial view to the pencil line on a wartime chart.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@HoH">@HoH</a> (367K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/polity-year-morph.webp" width="100%" alt="Year-by-Year Political Atlas" /></a><br/>
+      <a href="styles/polity-year-morph/STYLE.md"><b>Year-by-Year Political Atlas</b></a> <sub><code>polity-year-morph</code></sub><br/>
+      <sub>Follow a moving frontier one year at a time, from the whole continent down to a single strait.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@OllieBye">@OllieBye</a> (377K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/empire-rank-timeline.webp" width="100%" alt="Empire Rank Timeline" /></a><br/>
+      <a href="styles/empire-rank-timeline/STYLE.md"><b>Empire Rank Timeline</b></a> <sub><code>empire-rank-timeline</code></sub><br/>
+      <sub>Follow five empires across the map and watch each take its place by peak land area.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Cottereau1">@Cottereau1</a> (291K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/border-microcartography.webp" width="100%" alt="Border Microcartography" /></a><br/>
+      <a href="styles/border-microcartography/STYLE.md"><b>Border Microcartography</b></a> <sub><code>border-microcartography</code></sub><br/>
+      <sub>Follow a pin from a shaded world map into the twists of a single border.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@WonderWhy">@WonderWhy</a> (849K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/geo-puzzle-diagram.webp" width="100%" alt="Geography Puzzles" /></a><br/>
+      <a href="styles/geo-puzzle-diagram/STYLE.md"><b>Geography Puzzles</b></a> <sub><code>geo-puzzle-diagram</code></sub><br/>
+      <sub>Spot the difference between two maps, then follow a boat and a grain of silt to the answer.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@KhAnubis">@KhAnubis</a> (312K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/nation-animated-chronicle.webp" width="100%" alt="Nation Animated Chronicle" /></a><br/>
+      <a href="styles/nation-animated-chronicle/STYLE.md"><b>Nation Animated Chronicle</b></a> <sub><code>nation-animated-chronicle</code></sub><br/>
+      <sub>The courtiers reach across the table. On the map beneath their hands, a country disappears.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Suibhne">@Suibhne</a> (686K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/rise-fall-map-essay.webp" width="100%" alt="Bold Flat History Character &amp; Map" /></a><br/>
+      <a href="styles/rise-fall-map-essay/STYLE.md"><b>Bold Flat History Character &amp; Map</b></a> <sub><code>rise-fall-map-essay</code></sub><br/>
+      <sub>Two envoys agree on a price. A flag comes down and Alaska changes color.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@HistoryScope">@HistoryScope</a> (573K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/ancient-civ-mapboard.webp" width="100%" alt="Ancient Civilization Mapboard" /></a><br/>
+      <a href="styles/ancient-civ-mapboard/STYLE.md"><b>Ancient Civilization Mapboard</b></a> <sub><code>ancient-civ-mapboard</code></sub><br/>
+      <sub>Ink portraits give way to a parchment atlas of sea crossings, coastal cities and painted pottery.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@EpimetheusHistory">@EpimetheusHistory</a> (718K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/token-senate-diagram.webp" width="100%" alt="Senate Token Diagram" /></a><br/>
+      <a href="styles/token-senate-diagram/STYLE.md"><b>Senate Token Diagram</b></a> <sub><code>token-senate-diagram</code></sub><br/>
+      <sub>Follow a single square across the senate floor and watch a tied vote release three ships.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@HistoriaCivilis">@HistoriaCivilis</a> (1.09M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/flotilla-track-diagram.webp" width="100%" alt="Flotilla Track Diagram" /></a><br/>
+      <a href="styles/flotilla-track-diagram/STYLE.md"><b>Flotilla Track Diagram</b></a> <sub><code>flotilla-track-diagram</code></sub><br/>
+      <sub>Follow two white tracks across a midnight sea and watch the order of events reverse.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@historigraph">@historigraph</a> (530K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/finance-diorama-3d.webp" width="100%" alt="Stylized Finance History Diorama" /></a><br/>
+      <a href="styles/finance-diorama-3d/STYLE.md"><b>Stylized Finance History Diorama</b></a> <sub><code>finance-diorama-3d</code></sub><br/>
+      <sub>Follow a bank receipt from a moonlit deal to a boardroom reckoning in Bombay.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@DOK_io">@DOK_io</a> (10K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/polymatter-vector-econ.webp" width="100%" alt="PolyMatter Crisp Pastel Vector Economics" /></a><br/>
+      <a href="styles/polymatter-vector-econ/STYLE.md"><b>PolyMatter Crisp Pastel Vector Economics</b></a> <sub><code>polymatter-vector-econ</code></sub><br/>
+      <sub>Follow one bag of tortilla chips from a store roof to a doorstep and isolate the online markup.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@PolyMatter">@PolyMatter</a> (1.9M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/realdata-3d-columns.webp" width="100%" alt="3D Monument Data Column Showcase" /></a><br/>
+      <a href="styles/realdata-3d-columns/STYLE.md"><b>3D Monument Data Column Showcase</b></a> <sub><code>realdata-3d-columns</code></sub><br/>
+      <sub>Travel along a waterfront line of statues, then read their heights on flag-topped towers above the clouds.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@RealDatacomparison">@RealDatacomparison</a> (529K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/bazbattles-war-parchment.webp" width="100%" alt="BazBattles Illuminated Battle Map" /></a><br/>
+      <a href="styles/bazbattles-war-parchment/STYLE.md"><b>BazBattles Illuminated Battle Map</b></a> <sub><code>bazbattles-war-parchment</code></sub><br/>
+      <sub>Ivory portraits and gilded standards track two armies across a crimson relief map.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@BazBattles">@BazBattles</a> (724K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/eastory-frontline-map.webp" width="100%" alt="Eastory Animated Frontline War Map" /></a><br/>
+      <a href="styles/eastory-frontline-map/STYLE.md"><b>Eastory Animated Frontline War Map</b></a> <sub><code>eastory-frontline-map</code></sub><br/>
+      <sub>Follow a changing front day by day, from a continental atlas to individual counters on a relief map.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@eastory">@eastory</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/geohistory-map-chronicle.webp" width="100%" alt="GeoHistory Flat Borders &amp; Atlas Morph" /></a><br/>
+      <a href="styles/geohistory-map-chronicle/STYLE.md"><b>GeoHistory Flat Borders &amp; Atlas Morph</b></a> <sub><code>geohistory-map-chronicle</code></sub><br/>
+      <sub>Follow the line between two German states until it disappears from the map.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@GeoHistory">@GeoHistory</a> (1.04M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/oversimplified-history-stage.webp" width="100%" alt="OverSimplified Chibi Map Comedy" /></a><br/>
+      <a href="styles/oversimplified-history-stage/STYLE.md"><b>OverSimplified Chibi Map Comedy</b></a> <sub><code>oversimplified-history-stage</code></sub><br/>
+      <sub>Two armies cross Europe for one carrot. A horse settles the dispute.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@OverSimplified">@OverSimplified</a> (9.71M)</sub>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -674,61 +816,234 @@ Every template natively reframes camera, typography, and safe zones for both **`
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/blackhole-glsl.webp" width="100%" alt="Relativistic Black Hole" /></a><br/>
       <a href="styles/blackhole-glsl/STYLE.md"><b>Relativistic Black Hole</b></a> <sub><code>blackhole-glsl</code></sub><br/>
-      <sub>Real-time raymarched shader bending starlight across a Doppler-shifted accretion disk.</sub>
+      <sub>Fall feet first toward a black hole and follow the light from the far side of its disk.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@ScienceClicEN">@ScienceClicEN</a> (959K)</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/exploded-3d.webp" width="100%" alt="3D Silicon Teardown" /></a><br/>
-      <a href="styles/exploded-3d/STYLE.md"><b>3D Silicon Teardown</b></a> <sub><code>exploded-3d</code></sub><br/>
-      <sub>Five-layer metallic chip stack unstacking along the vertical axis with tracked component callouts.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/lidar-point-cloud.webp" width="100%" alt="LiDAR Canyon Survey" /></a><br/>
-      <a href="styles/lidar-point-cloud/STYLE.md"><b>LiDAR Canyon Survey</b></a> <sub><code>lidar-point-cloud</code></sub><br/>
-      <sub>Eighteen thousand 3D elevation points revealing a suspension bridge and terrain scan in darkness.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/kurzgesagt-cosmos.webp" width="100%" alt="Flat-Vector Cosmos" /></a><br/>
-      <a href="styles/kurzgesagt-cosmos/STYLE.md"><b>Flat-Vector Cosmos</b></a> <sub><code>kurzgesagt-cosmos</code></sub><br/>
-      <sub>Vibrant geometric planets, pill-cloud nebulae, explorer probes, and habitable-zone diagrams.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/exploded-3d.webp" width="100%" alt="3D Compute Node Cutaway" /></a><br/>
+      <a href="styles/exploded-3d/STYLE.md"><b>3D Compute Node Cutaway</b></a> <sub><code>exploded-3d</code></sub><br/>
+      <sub>Follow coolant through copper fins, then lift the cooler to trace data from stacked memory to silicon.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Animagraffs">@Animagraffs</a> (2.4M)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/bio-cellular-micro.webp" width="100%" alt="Confocal Cell Microscopy" /></a><br/>
-      <a href="styles/bio-cellular-micro/STYLE.md"><b>Confocal Cell Microscopy</b></a> <sub><code>bio-cellular-micro</code></sub><br/>
-      <sub>Bioluminescent wet-lab view of lipid membranes, nanoparticle docking, and helical strands.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/kurzgesagt-cosmos.webp" width="100%" alt="Kurzgesagt Bold Vector Cosmos" /></a><br/>
+      <a href="styles/kurzgesagt-cosmos/STYLE.md"><b>Kurzgesagt Bold Vector Cosmos</b></a> <sub><code>kurzgesagt-cosmos</code></sub><br/>
+      <sub>A seaside expedition follows a beam of white light through a crystal and into a sky full of color.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@kurzgesagt">@kurzgesagt</a> (25.9M)</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/engineering-blueprint.webp" width="100%" alt="Cyanotype CAD Cross-Section" /></a><br/>
-      <a href="styles/engineering-blueprint/STYLE.md"><b>Cyanotype CAD Cross-Section</b></a> <sub><code>engineering-blueprint</code></sub><br/>
-      <sub>Prussian-blue drafting sheet animating turbofan airflow vectors, planetary gears, and tolerances.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/bio-cellular-micro.webp" width="100%" alt="Clinical Anatomy &amp; Cellular Cutaways" /></a><br/>
+      <a href="styles/bio-cellular-micro/STYLE.md"><b>Clinical Anatomy &amp; Cellular Cutaways</b></a> <sub><code>bio-cellular-micro</code></sub><br/>
+      <sub>Travel from a glistening organ surface to the cells and ducts beneath it.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@nucleusmedicalmedia">@nucleusmedicalmedia</a> (6.91M)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/wealth-scale-skyscraper.webp" width="100%" alt="3D Million vs Billion Skyscraper Scale" /></a><br/>
       <a href="styles/wealth-scale-skyscraper/STYLE.md"><b>3D Million vs Billion Skyscraper Scale</b></a> <sub><code>wealth-scale-skyscraper</code></sub><br/>
-      <sub>A paper chart tears open onto a sunlit plaza. Four monuments put a million and a billion dollars on the same scale.</sub>
+      <sub>Stand beside a million-dollar cube, then watch a thousand of them rise above the city.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@MetaBallStudios">@MetaBallStudios</a> (1.98M)</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/submarine-depth-descent.webp" width="100%" alt="Deep Ocean Trench Descent" /></a><br/>
-      <a href="styles/submarine-depth-descent/STYLE.md"><b>Deep Ocean Trench Descent</b></a> <sub><code>submarine-depth-descent</code></sub><br/>
-      <sub>Descend through fading sunlight to the trench floor with a depth tape and a live hull-pressure dial.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/dopamine-brain-spike.webp" width="100%" alt="Dopamine and the Reward Pathway" /></a><br/>
+      <a href="styles/dopamine-brain-spike/STYLE.md"><b>Dopamine and the Reward Pathway</b></a> <sub><code>dopamine-brain-spike</code></sub><br/>
+      <sub>Follow dopamine across a synapse, then compare a sharp spike with a gradual rise.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Alilamedicalmedia">@Alilamedicalmedia</a> (1.6M)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/jet-flight-corridor.webp" width="100%" alt="No-Fly Zone Terrain Profile" /></a><br/>
-      <a href="styles/jet-flight-corridor/STYLE.md"><b>No-Fly Zone Terrain Profile</b></a> <sub><code>jet-flight-corridor</code></sub><br/>
-      <sub>An oblique relief map turns into a flight profile and traces a lower corridor around the ridge.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/clean-vector-explainer.webp" width="100%" alt="Clean Vector Explainer" /></a><br/>
+      <a href="styles/clean-vector-explainer/STYLE.md"><b>Clean Vector Explainer</b></a> <sub><code>clean-vector-explainer</code></sub><br/>
+      <sub>A tiny runner pushes a giant switch. Each morning, a colored signal traces the habit taking shape.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@simplyanimatedvisuals">@simplyanimatedvisuals</a> (120K)</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/dopamine-brain-spike.webp" width="100%" alt="Cheap Dopamine Spike & Baseline Crash" /></a><br/>
-      <a href="styles/dopamine-brain-spike/STYLE.md"><b>Cheap Dopamine Spike & Baseline Crash</b></a> <sub><code>dopamine-brain-spike</code></sub><br/>
-      <sub>Follow one luminous pulse from a synaptic cleft onto a two-trace reward model.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/motorsport-crash-replay.webp" width="100%" alt="Motorsport Crash Replay" /></a><br/>
+      <a href="styles/motorsport-crash-replay/STYLE.md"><b>Motorsport Crash Replay</b></a> <sub><code>motorsport-crash-replay</code></sub><br/>
+      <sub>Follow the draft into a banked chicane and freeze the instant two wheels touch.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@3dcrash">@3dcrash</a> (33K)</sub>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/heritage-architecture-walk.webp" width="100%" alt="Heritage Architecture Walk" /></a><br/>
+      <a href="styles/heritage-architecture-walk/STYLE.md"><b>Heritage Architecture Walk</b></a> <sub><code>heritage-architecture-walk</code></sub><br/>
+      <sub>Descend from tiled rooftops to a Roman forum, walk beneath its marble arches and watch the roof rise one truss at a time.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@historyin3d">@historyin3d</a> (110K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/amerra-medical-3d.webp" width="100%" alt="Amerra Clinical 3D Tissue Cutaway" /></a><br/>
+      <a href="styles/amerra-medical-3d/STYLE.md"><b>Amerra Clinical 3D Tissue Cutaway</b></a> <sub><code>amerra-medical-3d</code></sub><br/>
+      <sub>Follow a fine mist through a translucent nasal passage to the surface of the lining.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Amerra">@Amerra</a> (389K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/ancient-athens-3d.webp" width="100%" alt="Ancient Monument Full 3D Reconstruction" /></a><br/>
+      <a href="styles/ancient-athens-3d/STYLE.md"><b>Ancient Monument Full 3D Reconstruction</b></a> <sub><code>ancient-athens-3d</code></sub><br/>
+      <sub>Fly over a marble roof, look up into a painted pediment and cross the shaded hall toward daylight.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@AncientAthens3D">@AncientAthens3D</a> (28K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/astrum-space-odyssey.webp" width="100%" alt="Astrum Deep Space Planetary Visualizer" /></a><br/>
+      <a href="styles/astrum-space-odyssey/STYLE.md"><b>Astrum Deep Space Planetary Visualizer</b></a> <sub><code>astrum-space-odyssey</code></sub><br/>
+      <sub>Follow Voyager 1 past the cloud belts of Jupiter and the rings of Saturn into interstellar space.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@astrumspace">@astrumspace</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/cellular-bio-3d.webp" width="100%" alt="Bioluminescent Microscopic 3D Biology" /></a><br/>
+      <a href="styles/cellular-bio-3d/STYLE.md"><b>Bioluminescent Microscopic 3D Biology</b></a> <sub><code>cellular-bio-3d</code></sub><br/>
+      <sub>Travel from a capillary bed through a translucent cell to the rotating machinery of a mitochondrial membrane.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@corticalstudios">@corticalstudios</a> (119K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/crash-physics-3d.webp" width="100%" alt="3D Vehicle Trajectory &amp; Impact Physics" /></a><br/>
+      <a href="styles/crash-physics-3d/STYLE.md"><b>3D Vehicle Trajectory &amp; Impact Physics</b></a> <sub><code>crash-physics-3d</code></sub><br/>
+      <sub>Follow a yellow coupe into a tunnel and replay the instant a glancing blow turns its nose.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@need1228">@need1228</a> (20K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/evolution-agent-blobs.webp" width="100%" alt="Evolutionary Blob Agents" /></a><br/>
+      <a href="styles/evolution-agent-blobs/STYLE.md"><b>Evolutionary Blob Agents</b></a> <sub><code>evolution-agent-blobs</code></sub><br/>
+      <sub>Watch two blobs fight over lunch, then follow the cost of that fight across fifty generations.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@PrimerBlobs">@PrimerBlobs</a> (1.94M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/hoog-3d-monolith.webp" width="100%" alt="Hoog Stylized 3D Architectural Explainer" /></a><br/>
+      <a href="styles/hoog-3d-monolith/STYLE.md"><b>Hoog Stylized 3D Architectural Explainer</b></a> <sub><code>hoog-3d-monolith</code></sub><br/>
+      <sub>A cargo ship approaches a low bridge. Four counterweights sink as the road rises above the mast.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Hoog">@Hoog</a> (1.1M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/lesics-engineering-3d.webp" width="100%" alt="Lesics 3D Physics &amp; Machine Working" /></a><br/>
+      <a href="styles/lesics-engineering-3d/STYLE.md"><b>Lesics 3D Physics &amp; Machine Working</b></a> <sub><code>lesics-engineering-3d</code></sub><br/>
+      <sub>Slide a motor apart and follow the current from copper windings to a spinning fan.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Lesics">@Lesics</a> (6.5M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/science-scale-journeys.webp" width="100%" alt="Science Time 3D Tech &amp; Cosmic Scale" /></a><br/>
+      <a href="styles/science-scale-journeys/STYLE.md"><b>Science Time 3D Tech &amp; Cosmic Scale</b></a> <sub><code>science-scale-journeys</code></sub><br/>
+      <sub>Follow a silver research aircraft above the clouds, then pull back from a solar loop to the observable universe.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@ScienceTime24">@ScienceTime24</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/pharma-moa-whiteboard.webp" width="100%" alt="Pharmacology MOA Whiteboard" /></a><br/>
+      <a href="styles/pharma-moa-whiteboard/STYLE.md"><b>Pharmacology MOA Whiteboard</b></a> <sub><code>pharma-moa-whiteboard</code></sub><br/>
+      <sub>Follow the marker from a stomach cutaway to the receptor where famotidine acts.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@SpeedPharmacology">@SpeedPharmacology</a> (933K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/machine-cutaway-3d.webp" width="100%" alt="3D Machine Cutaway" /></a><br/>
+      <a href="styles/machine-cutaway-3d/STYLE.md"><b>3D Machine Cutaway</b></a> <sub><code>machine-cutaway-3d</code></sub><br/>
+      <sub>Follow a moving part from the whole machine into a working cross section and back.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@JaredOwen">@JaredOwen</a> (4.45M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/engineering-force-diagram.webp" width="100%" alt="Engineering Force Diagram" /></a><br/>
+      <a href="styles/engineering-force-diagram/STYLE.md"><b>Engineering Force Diagram</b></a> <sub><code>engineering-force-diagram</code></sub><br/>
+      <sub>Follow a streamline through a narrowing pipe as section cuts, pressure forces and equations explain the flow.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@TheEfficientEngineer">@TheEfficientEngineer</a> (1.52M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/civic-infra-exploded.webp" width="100%" alt="Civic Infrastructure Exploded" /></a><br/>
+      <a href="styles/civic-infra-exploded/STYLE.md"><b>Civic Infrastructure Exploded</b></a> <sub><code>civic-infra-exploded</code></sub><br/>
+      <sub>Lift a city street, peel back a submarine cable and follow a flash of light across the Atlantic.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@explodedworks">@explodedworks</a> (34K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/structural-load-sketch.webp" width="100%" alt="Structural Load Sketches" /></a><br/>
+      <a href="styles/structural-load-sketch/STYLE.md"><b>Structural Load Sketches</b></a> <sub><code>structural-load-sketch</code></sub><br/>
+      <sub>Trace a load through a concrete section with force arrows, bending diagrams and a rotating cutaway.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@StructuresExplained">@StructuresExplained</a> (46K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/industrial-flow-cutaway.webp" width="100%" alt="Industrial Flow Cutaway" /></a><br/>
+      <a href="styles/industrial-flow-cutaway/STYLE.md"><b>Industrial Flow Cutaway</b></a> <sub><code>industrial-flow-cutaway</code></sub><br/>
+      <sub>Follow a stream through a cutaway plant, from the feed pipe to a glass of separated product.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Jaescompany">@Jaescompany</a> (263K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/nautical-diagram-cutaway.webp" width="100%" alt="Nautical Engineering Cutaways" /></a><br/>
+      <a href="styles/nautical-diagram-cutaway/STYLE.md"><b>Nautical Engineering Cutaways</b></a> <sub><code>nautical-diagram-cutaway</code></sub><br/>
+      <sub>Follow a trimaran from overhead to the waterline and see how a small float can right a leaning ship.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@CasualNavigation">@CasualNavigation</a> (634K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/anatomy-orbit-tutorial.webp" width="100%" alt="3D Anatomy Orbit Tutorial" /></a><br/>
+      <a href="styles/anatomy-orbit-tutorial/STYLE.md"><b>3D Anatomy Orbit Tutorial</b></a> <sub><code>anatomy-orbit-tutorial</code></sub><br/>
+      <sub>Orbit a dissected shoulder and follow each golden muscle from the shoulder blade to the upper arm.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Anatomyzone">@Anatomyzone</a> (1.4M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/organ-physiology-anim.webp" width="100%" alt="Clean Clinical Anatomy &amp; Bloodflow" /></a><br/>
+      <a href="styles/organ-physiology-anim/STYLE.md"><b>Clean Clinical Anatomy &amp; Bloodflow</b></a> <sub><code>organ-physiology-anim</code></sub><br/>
+      <sub>Follow a red cell through a vessel, examine separated blood and watch a valve close in a leg vein.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@AniMedical-Animations">@AniMedical-Animations</a> (77K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/clinical-procedure-3d.webp" width="100%" alt="Clinical Procedures &amp; Childbirth in 3D" /></a><br/>
+      <a href="styles/clinical-procedure-3d/STYLE.md"><b>Clinical Procedures &amp; Childbirth in 3D</b></a> <sub><code>clinical-procedure-3d</code></sub><br/>
+      <sub>Follow a birth from the first incision to the last stitch with close surgical views and a four-stage timeline.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@RMHAnimations">@RMHAnimations</a> (110K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/cosmos-ambient-odyssey.webp" width="100%" alt="Ambient Cosmos Odyssey" /></a><br/>
+      <a href="styles/cosmos-ambient-odyssey/STYLE.md"><b>Ambient Cosmos Odyssey</b></a> <sub><code>cosmos-ambient-odyssey</code></sub><br/>
+      <sub>Drift through a spiral galaxy, follow filaments around a void and pull back to the horizon of visible space.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@SEA">@SEA</a> (783K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/speculative-ship-systems.webp" width="100%" alt="Speculative Ship Systems" /></a><br/>
+      <a href="styles/speculative-ship-systems/STYLE.md"><b>Speculative Ship Systems</b></a> <sub><code>speculative-ship-systems</code></sub><br/>
+      <sub>Orbit a starship, peel back its armor and follow a pulse from the core to the exhaust.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Spacedock">@Spacedock</a> (480K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/canon-ship-turntable.webp" width="100%" alt="Cinematic Ship Turntable" /></a><br/>
+      <a href="styles/canon-ship-turntable/STYLE.md"><b>Cinematic Ship Turntable</b></a> <sub><code>canon-ship-turntable</code></sub><br/>
+      <sub>Orbit a weathered cargo tug, duck beneath its hull and measure the gap that makes the whole design work.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@ECHenry">@ECHenry</a> (246K)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/globaldata-3d-scale.webp" width="100%" alt="Dark Studio 3D Scale Arena" /></a><br/>
+      <a href="styles/globaldata-3d-scale/STYLE.md"><b>Dark Studio 3D Scale Arena</b></a> <sub><code>globaldata-3d-scale</code></sub><br/>
+      <sub>Track a row of sculpted worlds from Hyperion to Ganymede, with their diameters suspended above the floor.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@globaldata1">@globaldata1</a> (804K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/nasa-cosmos-sim.webp" width="100%" alt="NASA Scientific Space 3D Simulation" /></a><br/>
+      <a href="styles/nasa-cosmos-sim/STYLE.md"><b>NASA Scientific Space 3D Simulation</b></a> <sub><code>nasa-cosmos-sim</code></sub><br/>
+      <sub>Follow light from an orbiting observatory to the warped image of a black hole’s disk.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@NASAGoddard">@NASAGoddard</a> (1.72M)</sub>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -747,75 +1062,68 @@ Every template natively reframes camera, typography, and safe zones for both **`
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/mit-chalkboard-pro.webp" width="100%" alt="University Chalkboard" /></a><br/>
-      <a href="styles/mit-chalkboard-pro/STYLE.md"><b>University Chalkboard</b></a> <sub><code>mit-chalkboard-pro</code></sub><br/>
-      <sub>Full-slate multi-color chalk derivations, hatched planetary geometry, and vector diagrams.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/rsa-whiteboard-story.webp" width="100%" alt="Four-Panel Sketchnote" /></a><br/>
-      <a href="styles/rsa-whiteboard-story/STYLE.md"><b>Four-Panel Sketchnote</b></a> <sub><code>rsa-whiteboard-story</code></sub><br/>
-      <sub>Hand-inked comic storyboard with marker washes, expressive figures, and connected mental models.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/mindmap-infinite-canvas.webp" width="100%" alt="Infinite-Canvas Graph" /></a><br/>
-      <a href="styles/mindmap-infinite-canvas/STYLE.md"><b>Infinite-Canvas Graph</b></a> <sub><code>mindmap-infinite-canvas</code></sub><br/>
-      <sub>Smooth camera tour across thirteen interconnected knowledge cards on a dark dot-grid canvas.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/book-3d-summary.webp" width="100%" alt="3D Hardcover Book Notes" /></a><br/>
-      <a href="styles/book-3d-summary/STYLE.md"><b>3D Hardcover Book Notes</b></a> <sub><code>book-3d-summary</code></sub><br/>
-      <sub>Gold-foil 3D cloth book swinging open in library light with live page highlights and chapter cards.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/koe-obsidian-essay.webp" width="100%" alt="Celestial Visual Essay" /></a><br/>
-      <a href="styles/koe-obsidian-essay/STYLE.md"><b>Celestial Visual Essay</b></a> <sub><code>koe-obsidian-essay</code></sub><br/>
-      <sub>Engraved astrolabe geometry, optical lens alignment, and a 63-branch fractal tree on obsidian.</sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/domino-chain-3d.webp" width="100%" alt="Exponential Domino Chain" /></a><br/>
       <a href="styles/domino-chain-3d/STYLE.md"><b>Exponential Domino Chain</b></a> <sub><code>domino-chain-3d</code></sub><br/>
-      <sub>A chain of 22 ivory dominoes carries a single push from the sand to the rooftops of a miniature city.</sub>
+      <sub>A steel ball tips a five-centimetre domino. The thirtieth towers over the park at 101 metres.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Dominoeffectsimulation">@Dominoeffectsimulation</a> (1.86M)</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/life-in-4000-weeks.webp" width="100%" alt="Your Life in 4,000 Weeks Grid" /></a><br/>
-      <a href="styles/life-in-4000-weeks/STYLE.md"><b>Your Life in 4,000 Weeks Grid</b></a> <sub><code>life-in-4000-weeks</code></sub><br/>
-      <sub>A gallery wave carries 4,000 paper tiles. Week 1,560 rises into the light.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/monk-mode-6months.webp" width="100%" alt="6-Month Monk Mode Protocol" /></a><br/>
-      <a href="styles/monk-mode-6months/STYLE.md"><b>6-Month Monk Mode Protocol</b></a> <sub><code>monk-mode-6months</code></sub><br/>
-      <sub>Twelve interruptions fold into three daily actions and leave a six-month trace.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/hormozi-value-equation.webp" width="100%" alt="The Grand Slam Value Equation" /></a><br/>
-      <a href="styles/hormozi-value-equation/STYLE.md"><b>The Grand Slam Value Equation</b></a> <sub><code>hormozi-value-equation</code></sub><br/>
-      <sub>Move four offer controls and watch the fraction resolve into a hundredfold value index.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/ikigai-four-circles.webp" width="100%" alt="Ikigai 4-Lens Harmonic Convergence" /></a><br/>
-      <a href="styles/ikigai-four-circles/STYLE.md"><b>Ikigai 4-Lens Harmonic Convergence</b></a> <sub><code>ikigai-four-circles</code></sub><br/>
-      <sub>Four optical lenses bring one neighborhood bike workshop into focus.</sub>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/pareto-80-20-lever.webp" width="100%" alt="The 80/20 Asymmetric Fulcrum" /></a><br/>
       <a href="styles/pareto-80-20-lever/STYLE.md"><b>The 80/20 Asymmetric Fulcrum</b></a> <sub><code>pareto-80-20-lever</code></sub><br/>
-      <sub>Four weights barely tip a short beam. One gold sphere lifts a basalt boulder.</sub>
+      <sub>Four iron weights, one gold ball. See how a small share of the work can drive most of the results.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@BetterThanYesterday">@BetterThanYesterday</a> (2.62M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/desktop-stickman-studio.webp" width="100%" alt="Desktop Stickman Studio" /></a><br/>
+      <a href="styles/desktop-stickman-studio/STYLE.md"><b>Desktop Stickman Studio</b></a> <sub><code>desktop-stickman-studio</code></sub><br/>
+      <sub>A stick figure steals the marquee tool and turns the tables on a very pushy cursor.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@alanbecker">@alanbecker</a> (30M)</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/habit-plateau-valley.webp" width="100%" alt="Valley of Disappointment Curve" /></a><br/>
-      <a href="styles/habit-plateau-valley/STYLE.md"><b>Valley of Disappointment Curve</b></a> <sub><code>habit-plateau-valley</code></sub><br/>
-      <sub>Watch a slow practice curve carve a valley beneath a straight-line forecast.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/mindset-minimal-ink.webp" width="100%" alt="Minimal Ink Mindset Essays" /></a><br/>
+      <a href="styles/mindset-minimal-ink/STYLE.md"><b>Minimal Ink Mindset Essays</b></a> <sub><code>mindset-minimal-ink</code></sub><br/>
+      <sub>A reader loses their place. A little red bell shows how to get it back.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@abettermind">@abettermind</a> (250K)</sub>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/stick-qa-history.webp" width="100%" alt="Stick-Figure History Q&amp;A" /></a><br/>
+      <a href="styles/stick-qa-history/STYLE.md"><b>Stick-Figure History Q&amp;A</b></a> <sub><code>stick-qa-history</code></sub><br/>
+      <sub>The Americans came for a port. France offered an entire territory.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@HistoryMatters">@HistoryMatters</a> (1.92M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/illustrated-civilization-story.webp" width="100%" alt="Dark-Grid Expressive Hand-Drawn History" /></a><br/>
+      <a href="styles/illustrated-civilization-story/STYLE.md"><b>Dark-Grid Expressive Hand-Drawn History</b></a> <sub><code>illustrated-civilization-story</code></sub><br/>
+      <sub>A raised eyebrow, a clay impression and a question the Indus Valley left us.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@OddCompass">@OddCompass</a> (412K)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/domain-knowledge-poster.webp" width="100%" alt="Domain Knowledge Poster" /></a><br/>
+      <a href="styles/domain-knowledge-poster/STYLE.md"><b>Domain Knowledge Poster</b></a> <sub><code>domain-knowledge-poster</code></sub><br/>
+      <sub>Follow a falling apple, a curved grid and a photon across one hand-lettered map of physics.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@DomainofScience">@DomainofScience</a> (1.67M)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/cgpgrey-stick-logic.webp" width="100%" alt="CGP Grey Monochrome Stick Logic" /></a><br/>
+      <a href="styles/cgpgrey-stick-logic/STYLE.md"><b>CGP Grey Monochrome Stick Logic</b></a> <sub><code>cgpgrey-stick-logic</code></sub><br/>
+      <sub>Nine pirates, three candidates and a single very important hat.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@CGPGrey">@CGPGrey</a> (6.7M)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/schooloflife-vintage-collage.webp" width="100%" alt="The School of Life Vintage Paper Collage" /></a><br/>
+      <a href="styles/schooloflife-vintage-collage/STYLE.md"><b>The School of Life Vintage Paper Collage</b></a> <sub><code>schooloflife-vintage-collage</code></sub><br/>
+      <sub>Six paper portraits, two quiet people and a record that keeps skipping.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@theschooloflifetv">@theschooloflifetv</a> (9.82M)</sub>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -839,18 +1147,6 @@ Every template natively reframes camera, typography, and safe zones for both **`
       <sub>Domain-warped liquid shader resolving from organic turbulence into coherent wave interference.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/papercraft-diorama.webp" width="100%" alt="Cut-Paper Stop Motion" /></a><br/>
-      <a href="styles/papercraft-diorama/STYLE.md"><b>Cut-Paper Stop Motion</b></a> <sub><code>papercraft-diorama</code></sub><br/>
-      <sub>Six layered construction-paper elevations with soft cast shadows and 12fps origami sailing.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/pixel-arcade-8bit.webp" width="100%" alt="16-Bit Pixel Quest" /></a><br/>
-      <a href="styles/pixel-arcade-8bit/STYLE.md"><b>16-Bit Pixel Quest</b></a> <sub><code>pixel-arcade-8bit</code></sub><br/>
-      <sub>Retro pixel-art side-scroller turning a technical bottleneck into an RPG boss encounter.</sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/swiss-kinetic.webp" width="100%" alt="Swiss Grid Typography" /></a><br/>
       <a href="styles/swiss-kinetic/STYLE.md"><b>Swiss Grid Typography</b></a> <sub><code>swiss-kinetic</code></sub><br/>
       <sub>Exposed modular grid rules, International Orange slabs, and counter-sliding grotesk bands.</sub>
@@ -863,33 +1159,23 @@ Every template natively reframes camera, typography, and safe zones for both **`
       <sub>High-contrast yellow and carbon frames with chamfered type, telemetry matrices, and RGB cuts.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/sports-telestrator.webp" width="100%" alt="Tactical Freeze-Frame" /></a><br/>
-      <a href="styles/sports-telestrator/STYLE.md"><b>Tactical Freeze-Frame</b></a> <sub><code>sports-telestrator</code></sub><br/>
-      <sub>Striped turf pitch pausing mid-play as telestrator arrows and space pockets illuminate the run.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/liquid-glass-manifesto.webp" width="100%" alt="Editorial Serif × Liquid Glass Manifesto" /></a><br/>
       <a href="styles/liquid-glass-manifesto/STYLE.md"><b>Editorial Serif × Liquid Glass Manifesto</b></a> <sub><code>liquid-glass-manifesto</code></sub><br/>
       <sub>Three turning optics bring a suspended pair of crimson and cobalt spheres into and out of focus.</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/vhs-analog-nostalgia.webp" width="100%" alt="90s Camcorder VHS Documentary" /></a><br/>
-      <a href="styles/vhs-analog-nostalgia/STYLE.md"><b>90s Camcorder VHS Documentary</b></a> <sub><code>vhs-analog-nostalgia</code></sub><br/>
-      <sub>A home tape follows one family desk from floppy disks to its last CRT glow.</sub>
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/mixed-media-zine.webp" width="100%" alt="Punk Halftone Zine & Cutout Collage" /></a><br/>
-      <a href="styles/mixed-media-zine/STYLE.md"><b>Punk Halftone Zine & Cutout Collage</b></a> <sub><code>mixed-media-zine</code></sub><br/>
-      <sub>A greyhound runs from a rough pencil proof to a two-ink poster pasted up before dawn.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/teded-editorial-cutout.webp" width="100%" alt="TED-Ed Rich Editorial Cutout Animation" /></a><br/>
+      <a href="styles/teded-editorial-cutout/STYLE.md"><b>TED-Ed Rich Editorial Cutout Animation</b></a> <sub><code>teded-editorial-cutout</code></sub><br/>
+      <sub>A breeze turns a dandelion's white filaments into a tiny traveler's parachute.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@TEDEd">@TEDEd</a> (21M)</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/neon-noir-timeline.webp" width="100%" alt="Cyber-Noir Rain & Spotlight Chronicle" /></a><br/>
-      <a href="styles/neon-noir-timeline/STYLE.md"><b>Cyber-Noir Rain & Spotlight Chronicle</b></a> <sub><code>neon-noir-timeline</code></sub><br/>
-      <sub>Five wet pieces of railway evidence reconstruct the final service to Platform Nine.</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=es"><img src="https://kaomei.github.io/explainer-video/cards/sports-telestrator.webp" width="100%" alt="Tactical Freeze-Frame" /></a><br/>
+      <a href="styles/sports-telestrator/STYLE.md"><b>Tactical Freeze-Frame</b></a> <sub><code>sports-telestrator</code></sub><br/>
+      <sub>A winger pulls a defender wide. Freeze the play, draw the passing lane and watch the move unfold.</sub><br/>
+      <sub>Inspired by <a href="https://www.youtube.com/@Tifo">@Tifo</a> (1.83M)</sub>
     </td>
   </tr>
 </table>
@@ -910,7 +1196,7 @@ Yes — MIT open-source with zero subscriptions. Every frame renders determinist
 <details open>
 <summary><b>How does it compare to AI video models (Sora/Runway) or Remotion/Manim?</b></summary>
 
-**AI video models** garble text, hallucinate numbers, and charge per retry. **Remotion & Manim** require building scenes from scratch. **`explainer-video`** equips your coding agent with 100 art-directed 3D & editorial worlds plus automated `readcheck` overlap QA — crisp typography, accurate data, and instant re-renders.
+**AI video models** garble text, hallucinate numbers, and charge per retry. **Remotion & Manim** require building scenes from scratch. **`explainer-video`** equips your coding agent with 132 art-directed 3D & editorial worlds plus automated `readcheck` overlap QA — crisp typography, accurate data, and instant re-renders.
 
 </details>
 
@@ -931,7 +1217,7 @@ No. You pick a style ID and describe the topic; your agent writes the scene para
 <details>
 <summary><b>Does every style support both 16:9 horizontal and 9:16 vertical?</b></summary>
 
-Yes — all 100 styles pass automated `16:9` (1920×1080) and `9:16` (1080×1920) bounding-box and collision checks rather than center-cropping.
+Yes. All 132 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The automated `readcheck` suite checks text bounds and collisions in both formats.
 
 </details>
 

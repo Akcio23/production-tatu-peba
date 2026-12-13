@@ -1,19 +1,22 @@
 {
   "id": "dopamine-brain-spike",
-  "order": 91,
+  "order": 90,
   "station": "06-science-3d",
   "stationTitleEn": "How Things Work & 3D Cutaways",
   "stationTitleZh": "万物原理与三维视觉奇观",
-  "titleEn": "Cheap Dopamine Spike & Baseline Crash",
-  "titleZh": "多巴胺暴涨与基线崩塌机制",
-  "taglineEn": "Follow one luminous pulse from a synaptic cleft onto a two-trace reward model.",
-  "taglineZh": "跟随一道神经脉冲穿过突触间隙，在同一坐标系里对照两种奖赏曲线。",
+  "titleEn": "Dopamine and the Reward Pathway",
+  "titleZh": "多巴胺与奖赏通路",
+  "taglineEn": "Follow dopamine across a synapse, then compare a sharp spike with a gradual rise.",
+  "taglineZh": "跟随多巴胺穿过突触间隙，再对照尖峰与缓升两条示意曲线。",
   "palette": [
-    "#0F1117",
-    "#1B1F2A",
-    "#F59E0B",
-    "#38BDF8",
-    "#F8FAFC"
+    "#000000",
+    "#081478",
+    "#244BFF",
+    "#FFF576",
+    "#48C474",
+    "#FFA36D",
+    "#81E6CA",
+    "#FFFFFF"
   ],
   "bgm": "editorial_pulse",
   "bestForEn": [
@@ -26,16 +29,41 @@
     "习惯心理学随笔",
     "定性信号对比"
   ],
-  "demoTitleEn": "After the spike",
-  "demoTitleZh": "尖峰之后",
+  "demoTitleEn": "Dopamine Reward Pathway",
+  "demoTitleZh": "多巴胺奖赏通路",
   "tech": [
-    "Faceted transmissive amber",
-    "Variable-length cable drum",
-    "Asymmetric pendulum recoil"
+    "Three.js perspective projection",
+    "Translucent synaptic cutaway",
+    "Depth-sorted vesicles and membrane proteins",
+    "Animated response curves"
   ],
-  "duration": 20,
+  "duration": 24,
   "supports": [
     "16:9",
     "9:16"
+  ],
+  "fps": 30,
+  "benchmarkChannel": {
+    "name": "Alila Medical Media",
+    "handle": "@Alilamedicalmedia",
+    "url": "https://www.youtube.com/@Alilamedicalmedia",
+    "subscribers": 1600000,
+    "subscribersDisplay": "1.6M",
+    "referenceVideo": "https://www.youtube.com/watch?v=6J73tzP2zFg",
+    "referenceTitle": "Neuroscience Basics: Dopamine Reward Pathway, Animation."
+  },
+  "darkHorses": [
+    {
+      "name": "Neuroscientifically Challenged",
+      "handle": "@neurochallenged",
+      "subscribers": 720000,
+      "subscriberSource": "yt-dlp channel/videos or ytsearch metadata",
+      "recentHitTitle": "2-Minute Neuroscience: Dopamine",
+      "recentHitUrl": "https://www.youtube.com/watch?v=Wa8_nLwQIpg",
+      "views": 1544775,
+      "whyCodeCanReplicate": "Short diagrammatic neuroscience cards—paths, labels, and simple motion are Canvas-native",
+      "faceless": true,
+      "checkedAt": "2026-12-12T14:30:00+08:00"
+    }
   ]
 }

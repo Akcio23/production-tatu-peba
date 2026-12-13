@@ -1,54 +1,85 @@
-# 14 · Three.js AI Superchip CAD Teardown (`exploded-3d`)
+# 34 · 3D Compute Node Cutaway (`exploded-3d`)
 
-## Visual DNA & Aesthetic Direction
-Built for **semiconductor keynotes, AI accelerator launches, hardware teardowns, and precision industrial engineering explainers**. Inspired by NVIDIA GTC and Apple Silicon hardware films, this style constructs a multi-material **5-layer Three.js PBR semiconductor assembly** that unstacks vertically along precision CAD alignment rails:
-1. **Layer 4 · CNC Copper Vapor Chamber**: Brushed `#F59E0B` copper lid machined with **14 vertical cooling fins** inside an anodized `#E2E8F0` retention frame.
-2. **Layer 3 · Dual Tensor Reticle Dies + 8 HBM3e Stacks**: Twin mirror-silicon dies etched with procedural lithography `CanvasTexture` arrays, flanked by **8 HBM3e 12-Hi memory cubes**.
-3. **Layer 2 · CoWoS Silicon Interposer**: Sub-millimeter micro-routed wafer bridging logic and memory at `3.2 TB/s`.
-4. **Layer 1 · Emerald Organic Substrate (`#10B981`)**: Multi-layer PCB package populated with 24 perimeter SMD ceramic capacitors.
-5. **Layer 0 · 144-Ball Gold BGA Matrix**: `12x12` `THREE.InstancedMesh` array of gleaming 24k gold solder spheres.
+**Inside an AI Superchip & Liquid-Cooled Compute Node**
 
-## Color Palette & Material Tokens
-| Role | Hex | Usage |
-| :--- | :--- | :--- |
-| Studio Obsidian | `#090D16` | Anodized keynote chamber & radial dark titanium floor |
-| CNC Copper & Gold | `#F59E0B` | 14 vapor-chamber fins, 144 BGA spheres, thermal glow |
-| Lithography Cyan | `#38BDF8` | Tensor core reticle circuits, CoWoS traces, CAD rails |
-| Substrate Emerald | `#10B981` | Multi-layer organic PCB package & power-efficiency pills |
-| Titanium Silver | `#E2E8F0` | Retention bolster frame, SMD caps, crisp keynote titles |
+24 seconds · 30 fps · 720 frames · `editorial_pulse`
 
-## 4-Act Short-Film Choreography (20 Seconds)
-1. **Act 0 · Sealed Superchip Keynote Reveal (`0.0s–5.0s`)**
-   - Sealed metallic package (`explode = 0`) rotates under studio rim lights, showcasing the machined 14-fin copper vapor chamber and titanium bolster frame.
-2. **Act 1 · 5-Layer Vertical Y-Axis Explosion (`5.0s–10.2s`)**
-   - Flash cut triggers a damped harmonic `spring` unstacking all 5 hardware layers across `y = -2.15` to `+2.15` along glowing cyan CAD guide rails.
-   - Five `three.project()` vector leader callouts label every single layer cleanly without collision.
-3. **Act 2 · HBM3e & Thermal Macro Orbit (`10.2s–15.2s`)**
-   - Camera dollies into the gap between the Dual Tensor/HBM3e die plane and the 14 copper fins, highlighting `3.2 TB/s` memory bandwidth and `1200W` thermal dissipation.
-4. **Act 3 · Precision Re-Assembly Snap & Lockup (`15.2s–20.0s`)**
-   - All 5 layers snap back into a sealed monolithic package (`spring` collapse + subtle camera micro-impact) beneath flagship benchmark badges.
+Why does a liquid-cooled node need fans? Start close enough to see both
+impellers turn. Follow the coolant under the shroud, then lift the cooling
+assembly to reveal the electronics beneath it. Finish with the complete
+assembly open so viewers can trace the heat path back to its source.
 
-## Dual-Aspect Rules (`16:9` Landscape & `9:16` Shorts)
-- **Landscape (`1920x1080`)**:
-  - Alternate the 5 exploded layer callouts across left (`safe.left + 210`) and right (`safe.right - 210`) columns so the central 3D hardware stack remains completely unobstructed.
-- **Portrait (`1080x1920`)**:
-  - Pull `camera.z` back by `+3.8` world units during Act 1 explosion so all 5 vertically expanded layers fit comfortably inside `1080x1920`.
-  - Stagger callout pills in five distinct vertical rows (`>= 180px` vertical separation) above `y = 1540`.
+The node is an illustrative hybrid design. Fin spacing, contact size, layer
+travel and flow speed are exaggerated for clarity. The two dies and eight
+HBM3e stacks describe this model. They imply no product specifications.
 
-## Audio & Sound Design Cues
-- **BGM**: `"editorial_pulse"` — driving, high-craft hardware engineering cadence.
-- **SFX Synchronization**:
-  - `0.30s` `"sub_hit"` + `1.15s` `"whoosh"` on sealed package reveal.
-  - `5.00s` `"shutter"` + `5.35s` `"whoosh"` as the 5 layers explode apart on Y-axis springs.
-  - `6.20s`, `6.80s` `"click"` on CAD callout locks; `10.20s` `"ping"` on `3.2 TB/s` bus highlight.
-  - `15.20s` `"impact"` + `16.40s` `"chime"` as the 5 layers snap shut into final lockup.
+## Four chapters
 
-## Production Anti-Patterns
-- **Never** fake an exploded view with flat 2D rectangles—every layer must have real 3D thickness, bevel/fin geometry, and PBR metallic specular response.
-- **Never** create 144 separate `Mesh` draw calls for the BGA matrix; batch them cleanly with `THREE.InstancedMesh`.
-- **Never** let the 5 exploded layer callouts overlap on `16:9` or `9:16`; stagger callouts into alternating left/right columns with dedicated vertical bands (`>= 165px` on `16:9`, `>= 265px` on `9:16`).
-- **Never** paint an opaque 2D background over `stage.ctx`; keep `stage.wrapper.style.background` driving the studio chamber gradient behind WebGL.
+| Seconds | Camera and mechanical action | What to read |
+| --- | --- | --- |
+| 0–3.7 | Move from a three-quarter view toward the front of the assembled node. Keep the impellers turning under the title. | The twin air inlets and the separate liquid connections |
+| 3.7–8 | Crane up and section the cover past both rotors. | Follow the blue supply through three passes in the copper to the orange return. |
+| 8–18.5 | Retract the guides and raise the fan deck, cooler and package layers in sequence. Begin moving in as the outer layers dissolve. Lift the silicon again to reveal the interposer. | Air flows around the cooler to the power stages. At 13 s the focus shifts to the eight memory stacks. Follow the mint pulses down to the interposer and back to the logic pads. |
+| 18.5–24 | Pull back along the same camera path as the assembly reappears. Slice the front fascia and package at different depths, keeping the rotors intact. Settle the camera by 22.92 s. | Heat travels up from the dies. The vapor chamber label gives way to the copper fins at 21.31 s. Keep the microvias, dies and shroud labeled through the last frame. |
 
-## Verification Checklist
-- All 5 distinct hardware layers (`14-Fin Copper`, `Dual Tensor + 8x HBM3e`, `CoWoS Interposer`, `Emerald PCB`, `144-Ball Gold BGA`) unstack and snap back deterministically.
-- `three.project()` vector leader lines track 3D layer anchors smoothly across both `16:9` and `9:16`.
+## Model and finishes
+
+Use Y for separation and positive Z for the front. Keep all tier-local dimensions
+in their assembled positions. Animate the groups from a shared zero datum.
+The board stays on the plinth during the wide shots.
+
+- Give the anodized aluminum shell two through bores. Use the bore chord at
+  the current cut depth to close the exposed metal without bridging either opening.
+  Each rotor carries 21 curved airfoils, a stepped hub and an index mark.
+  Leave the seven stationary supports visible through the blades.
+- Keep the vapor chamber below the liquid channels. Four banks of copper fins
+  flank a continuous spline with hex unions and compression bands at the ends.
+- Place two patterned logic dies between two rows of four layered memory stacks.
+  Draw the die masks, interposer routing and board artwork once with seeded canvas
+  textures. Instance the repeated parts, including the 31 × 15 gold via field.
+- Use a warm key, a low cool rim and a soft front fill with the procedural
+  environment and ACES tone mapping. Keep the highlight off the broad brushed
+  face of the shroud. Soften the board reflection and darken the contact area
+  directly beneath the PCB on the plinth.
+
+| Finish or signal | Color | Reading cue |
+| --- | --- | --- |
+| Studio sweep | `#101C29` | A soft pool of light separates the silhouette from the background. |
+| Aluminum | `#C7D4DE` | The outer shell and the thin edge of the openings catch the rim light. |
+| Machined copper | `#E58649` | Bright tips separate individual fins from the darker channels. |
+| Coolant | `#42D7FF` to `#FF9957` | Pulses advance along the tube from the inlet to the return. |
+| Air | `#9BD6FE` | Three translucent paths per side link the blowers to the power stages. |
+| Tensor data | `#63F5BD` | The near traces descend onto the interposer and turn up to the GPU pads. |
+| Gold | `#FFC266` | Contacts repeat along the package edge and below the interposer. |
+
+## Camera and annotation rules
+
+Use the local Three.js import map and the stage, motion and physical-world
+runtime modules. All camera, cutter, rotor and shader parameters derive from
+the requested time. Recompute the camera projection before drawing leaders.
+Project a point on each moving part through its world matrix and the active
+camera. Keep text registered with `st.drawText`. Use the same projection for
+both layers of the dissolve so the dies stay aligned throughout the move.
+
+- **1920 × 1080** uses a 21° vertical field of view, widening to 24° for the
+  package insert. Put component names in opposing side columns. Reserve the
+  lower safe margin for one explanatory sentence.
+- **1080 × 1920** uses 36° and 39° respectively. Extend the wide-shot lift
+  distances by 1.66× and move the labels to paired rows above and below the
+  hardware. Frame the package diagonally at up to 48° yaw and 63° elevation.
+  Route the long leaders around the outside of the stack. Break captions at
+  phrase boundaries and reserve the bottom of the safe area for both lines.
+- Use `?nocap=1` to suppress only the narration captions. Keep the physical
+  labels and the opening title. The cue sheet supplies timed text and narration
+  metadata. Align it again if a recorded voice track replaces these cues.
+
+## Review
+
+Inspect the two apertures at 0 s, the open fluid channel at 6 s, the separated
+tiers at 11.5 s, the exposed memory routes at 17 s and the cut faces at 23.5 s.
+Check both aspects for label clearance, closed metal edges, legible pulse
+direction and a steady final camera. Seek backward to the same frames to check
+repeatability.
+
+The host browser checks are `node core/render/readcheck.mjs exploded-3d --aspect both`
+and `npm test`. The latter also exercises the full style catalog.

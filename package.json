@@ -1,7 +1,7 @@
 {
   "name": "explainer-video",
   "version": "4.0.0",
-  "description": "Code-driven motion graphics & explainer video engine for faceless YouTube creators & AI coding agents — 100 deterministic templates across 8 creator & developer categories in Three.js, WebGL, Canvas & CSS3 (16:9 & 9:16, MIT).",
+  "description": "Replicate 100+ iconic YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education) and explore developer 3D launch styles in pure Three.js/Canvas code ($0 AI generation cost).",
   "type": "module",
   "bin": {
     "explainer-video": "./bin/cli.mjs"
@@ -25,6 +25,10 @@
     "claude-code",
     "codex",
     "faceless-youtube",
+    "youtube-animation",
+    "3d-explainer",
+    "vox-style",
+    "kurzgesagt-style",
     "kinetic-typography",
     "code-animation",
     "threejs",

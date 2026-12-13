@@ -1,56 +1,39 @@
-# 29 · Emerald & Gold Cashflow Flywheel (`wealth-compounding`)
+# 30 · The Compounding Machine
 
-## Visual DNA & Private-Wealth Craft
-Inspired by Swiss private-banking guilloché engraving and modern wealth-engineering essays,
-`wealth-compounding` visualizes capital allocation as physical fluid mechanics and horological
-momentum. Lush deep emerald velvet (`#051B14`) frames luminous liquid-gold (`#FBBF24`) Sankey
-cashflow conduits, a turbine-like compounding flywheel recirculating dividend droplets, an
-exponential crossover chart, and a gilded four-pillar asset vault.
+The opening asks how wealth builds. One paycheck splits in two, and the camera follows the smaller share for forty years. Every number in the film belongs to that deposit.
 
-## Assigned Palette & Surface Materiality
-- **Deep Emerald Velvet (`#051B14`)**:
-  Primary private-vault backdrop layered with subtle golden dot-grid texture and warm radial aura.
-- **Liquid Gold (`#FBBF24`)**:
-  Primary income conduits, recirculating dividend droplets, crossover starburst, and column capitals.
-- **Yield Emerald (`#34D399`)**:
-  Invested capital Sankey pipe, accelerating flywheel blades, passive yield curve, and vault pillars.
-- **Vault Forest (`#065F46`)**:
-  Card fills, frosted glass rims, structural column bodies, and subtle grid hairlines.
-- **Crisp Ivory (`#F8FAFC`)**:
-  High-legibility editorial headlines, net-worth readouts, and living-expense baselines.
+The visual reference is the supplied **How Money Works** thumbnail. Its most important details are the strip of engraved eyes, the exposed paper fibres on both sides of the tear, and the thick black shadow beneath the white letters. The vault mechanism, ledger animation and coin choreography interpret the supplied motion brief. Channel figures and source timestamps are preserved in `style.json` under `benchmarkChannel` and `darkHorses`.
 
-## Typography & Audio Direction
-- **Wealth Display**: `Georgia, "Times New Roman", serif` (`weight: 700–900`) for enduring authority.
-- **Capital Telemetry**: `Inter, "SF Pro Display", sans-serif` & `ui-monospace` (`weight: 700–800`).
-- **Caption Preset**: `"glass_spatial"` tinted with deep emerald frosted glass and a liquid-gold rim.
-- **Cut Transition**: `"flash"` warm golden flash cut across `[5.0, 10.0, 15.0]`.
-- **Audio Bed & Foley**:
-  `"bento_warm"` BGM paired with `"whoosh"`, `"pop"`, `"ping"`, `"riser"`, `"impact"`, and `"chime"`.
+## Composition and finish
 
-## 4-Act Short Film Choreography (20 Seconds)
-1. **Act 0 · Liquid-Gold Bezier Sankey Cashflow Split (`0.0s–5.0s`)**
-   - A luminous `$10,000/mo` golden inflow conduit splits across variable-width Bezier Sankey pipes
-     into `35% INVESTED CAPITAL` (bright emerald/gold stream) vs `65% CONSUMPTION LEAK` (fading drain).
-2. **Act 1 · Accelerating Emerald & Gold Compounding Flywheel (`5.0s–10.0s`)**
-   - Horological 16-blade flywheel spins faster across `Year 1 -> Year 10 -> Year 25` (`$4.82M`) while
-     golden yield droplets arc through an overhead feedback loop back into principal.
-3. **Act 2 · Financial Escape Velocity Crossover (`10.0s–15.0s`)**
-   - Exponential Passive Monthly Yield curve climbs past the flat `$6,200/mo` Living Expense line,
-     igniting a golden starburst at the exact intersection (`FINANCIAL ESCAPE VELOCITY`).
-4. **Act 3 · 4-Pillar Sovereign Allocation Vault (`15.0s–20.0s`)**
-   - Four gold-capped emerald architectural columns (`45% Index Core`, `25% Real Assets`,
-     `20% T-Bills`, `10% Growth`) rise in spring-staggered formation beneath the closing thesis.
+- **Cover stock** uses dyed green paper (`#395E3D`) with short fibres, coarse mottling and fine grain. The opening fills the active picture. The black bands around the source preview stay outside the crop.
+- **Money detail** comes from the supplied `thumb1.jpg`, embedded in the HTML for offline playback. Only the central banknote band is sampled. Two independent ragged edges, a pale paper core and contact shadows sit above the sliding engraving. Keep both eyes visible in portrait.
+- **Headlines** use hand-drawn, condensed capital outlines with a 44-unit cap height. Warm white ink (`#FFFDF7`), a dark keyline and a soft offset shadow preserve the thumbnail's contrast. Change the words with the `print` helper. Add any missing glyphs to the outline table. The helper scales the whole line uniformly and registers its bounds in `st.frameTexts`.
+- **Vault shots** deepen the stock to `#051B14`. Reeded gold (`#F6C15A`) follows the invested share. Desaturated green (`#86BBA0`) carries spending. Guilloché lines echo the engraving around the seal and the flywheel.
+- **Lighting** combines a warm moving key, cool rim, brass bounce, environment reflections, soft shadows and ACES filmic mapping. An oblique camera move reveals the depth between the outer case, bolts, spokes and raised dollar sign. The comparison shot uses an orthographic camera so equal values have equal heights.
 
-## Dual-Aspect Layout Rules (`16:9` & `9:16`)
-- **Landscape (`1920×1080`)**:
-  Left-to-right Bezier Sankey conduits in Act 0; flywheel left + milestone readout right in Act 1;
-  wide crossover chart in Act 2; 4-column vault above `y = 930` in Act 3.
-- **Portrait (`1080×1920`)**:
-  Top-to-bottom vertical Bezier Sankey split in Act 0; centered flywheel above milestone cards in
-  Act 1; tall crossover chart in Act 2; 4-column vault cleanly spaced above `y = 1600` in Act 3.
-- Keep stacked text separated by `>= 1.55×` font size and pass explicit `maxWidth` to `stage.drawText`.
+## Edit plan · 24 seconds at 30 fps
 
-## Anti-Patterns (Strict Prohibitions)
-- **NEVER** fall back to `#070a12` tech blue—strictly preserve `#051B14` emerald velvet & `#FBBF24` gold.
-- **NEVER** call `stage.drawCaptions` or `stage.drawChapterRail`.
-- **NEVER** use `Math.random()` or `Date.now()`—all fluid droplets must be pure functions of `t`.
+| Time (s) | Picture and motion | Reading order |
+| --- | --- | --- |
+| 0–3.2 | The tear opens onto the bill. The paper and engraving move independently. | HOW TO ACTUALLY / BUILD WEALTH |
+| 3.2–7.2 | Two ribbons unwind from a brass seal. Widths follow an 80/20 split. | One $1,000 paycheck pays for $800 of spending and a $200 deposit. |
+| 7.2–11.6 | Cut to the vault. The handle accelerates against three returning arrows. | At an assumed 8% annual rate, $200 earns $16 in year one and $17.28 in year two. |
+| 11.6–16.2 | Cut to a torn ledger. The green trace plots cumulative interest. A red pencil circles the first annual point above the dashed principal line. | Year 10 brings cumulative interest to about $232. |
+| 16.2–20.8 | Four stacks rise in decade order as the camera lowers and the key light crosses their edges. | Balances at years 10, 20, 30 and 40 round to $432, $932, $2,013 and $4,345. |
+| 20.8–24 | Match back to a closer crop of the same eyes. Hold the result and its assumptions through the last frame. | $200 becomes about $4,345 in 40 years at 8% a year. |
+
+The example assumes annual compounding with all interest retained, no fees, taxes or subsequent deposits. It illustrates arithmetic under a constant hypothetical rate. Use `balance(n) = 200 × 1.08ⁿ` before rounding. The ledger subtracts the original $200. The stacks show total balances. At year nine, cumulative interest is still $199.80.
+
+The audio bed is `docu_drone`. Paper flips introduce the banknote and ledger. The vault locks on impact, clicks count annual credits, and the pencil stamp lands at the crossover. Events and narration copy live in stage metadata.
+
+## Native framing and review
+
+| Frame | Composition |
+| --- | --- |
+| 1920 × 1080 | Keep type within x 96–1824 and y 72–988. Use two long cover lines, a left-to-right fork, a left-hand vault with the balance to its right and four equally spaced stacks. |
+| 1080 × 1920 | Keep type within x 72–1008 and y 140–1700. Divide the opening into four short lines. Run the fork vertically, center the vault above its readout, deepen the ledger and raise the stacks above the lower safe margin. |
+
+Use `st.isPortrait` and `st.safe` at each seek. The time passed to each shot is the stage time minus its cut point. Fixed seeds control paper grain. Moving parts, light positions and camera angles derive from time. The local Three.js import map and runtime modules are the only code dependencies.
+
+Useful stills for host review are **1.6, 5.5, 10.5, 15.4, 19.9 and 22.5 seconds**. Check the eye crop, ribbon joins, wheel highlights, circled data point, tallest stack and final amount in that order. The renderer needs WebGL 2. Review both aspect ratios with capture mode enabled.

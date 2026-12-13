@@ -3,12 +3,13 @@
  * explainer-video · tests/run-all-tests.mjs
  * Comprehensive Automated Verification Suite:
  * 1. Core deterministic math, springs & PRNG unit tests.
- * 2. Full 100-style schema, determinism guard (zero Math.random / Date.now), and file completeness checks.
+ * 2. Full 132-style schema, determinism guard (zero Math.random / Date.now), and file completeness checks.
  * 3. MCP Server (`mcp/server.mjs`) JSON-RPC stdio protocol & SEP-1865 `ui://` resource checks.
  * 4. Plugin manifests validation (`.antigravity-plugin/plugin.json`, `plugin.json`, `.claude-plugin`, `.cursor-plugin`).
  * 5. Procedural audio SFX, offline TTS fallback, and -14 LUFS loudness mixer tests.
- * 6. Dual-aspect (`16:9` & `9:16`) headless browser Readcheck QA across all 100 styles!
+ * 6. Dual-aspect (`16:9` & `9:16`) headless browser Readcheck QA across all 132 styles!
  * 7. Gallery & README broken-link / missing-asset verification.
+ * 8. Repo-to-video CLI, custom payload and launch trailer verification.
  */
 
 import assert from "node:assert/strict";
@@ -23,6 +24,7 @@ import { clamp, lerp, spring, createRng, noise2D, Easing } from "../core/runtime
 import { launchHeadlessBrowser } from "../core/render/browser.mjs";
 import { runReadcheck } from "../core/render/readcheck.mjs";
 import { loadAllStyles } from "../scripts/build-catalog.mjs";
+import { LOCALES, SITE_PACKS, README_PACKS } from "../scripts/i18n-packs.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "..");
@@ -34,7 +36,7 @@ function pass(label) {
 }
 
 async function testCoreMotion() {
-  console.log("\n[1/7] Core Motion & Determinism Unit Tests");
+  console.log("\n[1/8] Core Motion & Determinism Unit Tests");
   assert.equal(clamp(1.5, 0, 1), 1);
   assert.equal(lerp(10, 20, 0.5), 15);
   assert.ok(Math.abs(spring(4.0) - 1.0) < 0.002, "Spring should settle to 1.0");
@@ -51,11 +53,14 @@ async function testCoreMotion() {
 }
 
 async function testStylesCatalogAndDeterminism() {
-  console.log("\n[2/7] Styles Catalog Schema & Static Determinism Audit");
+  console.log("\n[2/8] Styles Catalog Schema & Static Determinism Audit");
   const styles = loadAllStyles();
-  assert.equal(styles.length, 100, `Expected 100 styles, found ${styles.length}`);
+  assert.equal(styles.length, 132, `Expected 132 styles, found ${styles.length}`);
+  const benchmarks = styles.filter((s) => s.benchmarkChannel);
+  assert.equal(benchmarks.length, 100, "Expected 100 YouTube benchmarks");
 
   const seenIds = new Set();
+  const handles = new Set();
   const stations = new Set();
   for (const s of styles) {
     assert.ok(s.id && !seenIds.has(s.id), `Duplicate or missing style id: ${s.id}`);
@@ -64,6 +69,13 @@ async function testStylesCatalogAndDeterminism() {
     assert.ok(s.titleEn && s.titleZh, `Missing bilingual titles in ${s.id}`);
     assert.ok(Array.isArray(s.palette) && s.palette.length >= 3, `Palette too short in ${s.id}`);
     assert.deepEqual(s.supports, ["16:9", "9:16"], `Style ${s.id} must declare 16:9 and 9:16 support`);
+    if (s.benchmarkChannel) {
+      const { name, handle, url, referenceVideo } = s.benchmarkChannel;
+      assert.ok(name && /^@[^@\s]+$/.test(handle), `Invalid channel attribution for ${s.id}`);
+      handles.add(handle.toLowerCase());
+      assert.equal(url, `https://www.youtube.com/${handle}`, `Invalid channel URL for ${s.id}`);
+      if (referenceVideo) assert.match(referenceVideo, /^https:\/\/www\.youtube\.com\//);
+    }
 
     const styleMd = path.join(REPO_ROOT, "styles", s.id, "STYLE.md");
     const demoHtml = path.join(REPO_ROOT, "styles", s.id, "demo/index.html");
@@ -74,13 +86,14 @@ async function testStylesCatalogAndDeterminism() {
     assert.ok(!/Math\.random\s*\(/.test(htmlSrc), `Forbidden Math.random() found in ${s.id}/demo/index.html`);
     assert.ok(!/Date\.now\s*\(/.test(htmlSrc), `Forbidden Date.now() found in ${s.id}/demo/index.html`);
   }
+  assert.equal(handles.size, 100, "Expected 100 distinct YouTube channel handles");
   assert.equal(stations.size, 8, `Expected 8 scenario stations, found ${stations.size}`);
   pass(`Verified ${styles.length} styles across ${stations.size} stations (zero Math.random/Date.now violations)`);
   return styles;
 }
 
 async function testMcpServer() {
-  console.log("\n[3/7] Antigravity MCP Server & Studio UI Resource Handshake");
+  console.log("\n[3/8] Antigravity MCP Server & Studio UI Resource Handshake");
   const proc = spawn("node", [path.join(REPO_ROOT, "mcp/server.mjs")], {
     stdio: ["pipe", "pipe", "pipe"],
   });
@@ -118,7 +131,8 @@ async function testMcpServer() {
       method: "tools/call",
       params: { name: "open_explainer_studio", arguments: {} },
     });
-    assert.ok(toolCall.result.structuredContent.allStyles.length >= 30);
+    assert.equal(toolCall.result.structuredContent.allStyles.length, 132);
+    assert.equal(toolCall.result.structuredContent.stations.length, 8);
 
     const specCall = await sendAndRecv({
       jsonrpc: "2.0",
@@ -135,7 +149,7 @@ async function testMcpServer() {
 }
 
 async function testPluginManifests() {
-  console.log("\n[4/7] Antigravity, Claude Code & Cursor Plugin Manifest Checks");
+  console.log("\n[4/8] Antigravity, Claude Code & Cursor Plugin Manifest Checks");
   const allowedTopFields = new Set([
     "name",
     "description",
@@ -168,7 +182,7 @@ async function testPluginManifests() {
 }
 
 async function testAudioPipeline() {
-  console.log("\n[5/7] Procedural Foley, Offline TTS & -14 LUFS Audio Mixer Checks");
+  console.log("\n[5/8] Procedural Foley, Offline TTS & -14 LUFS Audio Mixer Checks");
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "explainer-audio-test-"));
   try {
     const sfxWav = path.join(tmp, "stamp.wav");
@@ -221,7 +235,7 @@ async function testAudioPipeline() {
 }
 
 async function testAllStylesReadcheck(styles) {
-  console.log(`\n[6/7] Dual-Aspect (16:9 & 9:16) Headless Readcheck QA Across All ${styles.length} Styles`);
+  console.log(`\n[6/8] Dual-Aspect (16:9 & 9:16) Headless Readcheck QA Across All ${styles.length} Styles`);
   const browser = await launchHeadlessBrowser();
   const failures = [];
   try {
@@ -246,8 +260,19 @@ async function testAllStylesReadcheck(styles) {
   pass(`All ${styles.length} styles passed 16:9 & 9:16 boundary, collision, and motion QA`);
 }
 
-async function testDocsAndReadmes() {
+async function testDocsAndReadmes(styles) {
   console.log("\n[7/8] 9-Language Gallery, SEO Assets & 10-File README Integrity Checks");
+  const styleIds = new Set(styles.map((s) => s.id));
+  assert.equal(LOCALES.length, 9);
+  for (const { code } of LOCALES) {
+    const site = SITE_PACKS[code];
+    for (const text of [site.pill, site.h1, site.search, README_PACKS[code].studioLead]) {
+      assert.ok(text.includes("100+"), `Missing 100+ branding in ${code}: ${text}`);
+    }
+    for (const id of Object.keys(site.showcase)) {
+      assert.ok(id === "trailer" || styleIds.has(id), `Missing showcase style in ${code}: ${id}`);
+    }
+  }
   const readmeFiles = [
     "README.md",
     "README.en.md",
@@ -263,7 +288,10 @@ async function testDocsAndReadmes() {
   const requiredDocs = [
     ...readmeFiles,
     "styles/INDEX.md",
+    "skills/explainer-video/references/style-catalog.md",
     "docs/index.html",
+    "docs/styles-data.js",
+    ...styles.map((s) => `docs/demos/${s.id}/index.html`),
     "docs/og-cover.png",
     "docs/readme/trailer-hero.webp",
     "docs/sitemap.xml",
@@ -295,6 +323,24 @@ async function testDocsAndReadmes() {
     const content = fs.readFileSync(path.join(REPO_ROOT, readmeName), "utf-8");
     assert.ok(!content.includes("#gh-dark-mode-only"), `${readmeName} must use <picture> instead of HTML #gh-dark-mode-only`);
     assert.ok(content.includes("npx github:kaomei/explainer-video"), `${readmeName} must use working npx github:kaomei/explainer-video command`);
+    const zh = readmeName === "README.zh-CN.md";
+    const cells = new Map();
+    for (const [, cell] of content.matchAll(/<td [^>]*>([\s\S]*?)<\/td>/g)) {
+      const id = cell.match(/<code>([^<]+)<\/code>/)?.[1];
+      if (id) cells.set(id, cell);
+    }
+    assert.equal(cells.size, styles.length, `Incomplete catalog in ${readmeName}`);
+    for (const { id, benchmarkChannel: channel } of styles) {
+      const cell = cells.get(id);
+      assert.ok(cell, `Missing ${id} in ${readmeName}`);
+      if (!channel) continue;
+      const link = `<a href="${channel.url}">${channel.handle}</a>`;
+      const subs = channel.subscribersDisplay;
+      const credit = zh
+        ? `视觉对标 ${link}${subs ? `（${subs} 订阅）` : ""}`
+        : `Inspired by ${link}${subs ? ` (${subs})` : ""}`;
+      assert.ok(cell.includes(credit), `Missing benchmark credit for ${id} in ${readmeName}`);
+    }
     const srcMatches = [...content.matchAll(/(?:src|srcset)="([^"#]+)(?:#[^"]*)?"/g)];
     assert.ok(srcMatches.length >= 40, `Expected rich visual assets in ${readmeName}`);
     for (const m of srcMatches) {
@@ -314,6 +360,7 @@ async function testDocsAndReadmes() {
   const trailerWebpSize = fs.statSync(path.join(REPO_ROOT, "docs/readme/trailer-hero.webp")).size;
   assert.ok(trailerWebpSize > 500_000 && trailerWebpSize < 5_000_000, `trailer-hero.webp must stay under 5MB Camo limit (got ${trailerWebpSize})`);
   const galleryHtml = fs.readFileSync(path.join(REPO_ROOT, "docs/index.html"), "utf-8");
+  assert.match(galleryHtml, /<title>[^<]*100\+ YouTube 3D & Animation Styles/);
   const inlineScripts = [...galleryHtml.matchAll(/<script>([\s\S]*?)<\/script>/g)];
   assert.ok(inlineScripts.length >= 1, "Expected inline script in docs/index.html");
   for (const sm of inlineScripts) {
@@ -323,9 +370,10 @@ async function testDocsAndReadmes() {
 }
 
 async function testRepoCliAndTrailer() {
-  console.log("\n[8/8] Instant Repo-to-Video CLI & Official 22s Sizzle Trailer Checks");
+  console.log("\n[8/8] Instant Repo-to-Video CLI & Official Sizzle Trailer Checks");
   const listOut = execFileSync(process.execPath, [path.join(REPO_ROOT, "bin/cli.mjs"), "list"], { encoding: "utf-8" });
-  assert.ok(listOut.includes("100 Deterministic Templates"), "CLI list should report 100 templates");
+  assert.ok(listOut.includes("132 Deterministic Templates"), "CLI list should report 132 templates");
+  assert.ok(listOut.includes("100+ YouTube 3D & animation styles"), "CLI list should include YouTube styles");
 
   const { inspectLocalRepository, encodePayloadBase64Url } = await import("../core/repo-ingest.mjs");
   const payload = inspectLocalRepository(REPO_ROOT);
@@ -342,11 +390,11 @@ async function testRepoCliAndTrailer() {
   assert.ok(qa.passed, "Custom repo payload in macbook-3d-showcase must pass dual-aspect readcheck");
 
   const trailerQa = await runReadcheck({ target: path.join(REPO_ROOT, "trailer/index.html"), aspects: ["16:9", "9:16"], samples: 6 });
-  assert.ok(trailerQa.passed, "Standalone 40s trailer/index.html must pass dual-aspect readcheck");
+  assert.ok(trailerQa.passed, "Standalone trailer/index.html must pass dual-aspect readcheck");
 
   const abs16 = path.join(REPO_ROOT, "out/showcase/launch-trailer-16x9.mp4");
   assert.ok(fs.existsSync(abs16) && fs.statSync(abs16).size > 500_000, "Expected rendered trailer MP4: out/showcase/launch-trailer-16x9.mp4");
-  pass("npx repo-to-video CLI, custom payload QA, and 22s 16:9 master sizzle trailer verified");
+  pass("npx repo-to-video CLI, custom payload QA, and 16:9 master sizzle trailer verified");
 }
 
 async function main() {
@@ -356,7 +404,7 @@ async function main() {
   await testPluginManifests();
   await testAudioPipeline();
   await testAllStylesReadcheck(styles);
-  await testDocsAndReadmes();
+  await testDocsAndReadmes(styles);
   await testRepoCliAndTrailer();
   console.log(`\n🎉 ALL ${passedCount}/8 TEST SUITES PASSED CLEANLY!`);
 }

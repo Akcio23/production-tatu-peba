@@ -3,40 +3,55 @@
   "station": "04-documentary",
   "stationTitleEn": "Investigations, Scams & True Crime",
   "stationTitleZh": "起底调查、塌房与真实悬案",
-  "order": 23,
-  "titleEn": "35mm Rise & Fall Chronicle",
-  "titleZh": "35mm 胶片商业编年史",
-  "taglineEn": "Film-perforated documentary timeline tracing a valuation ascent, market fracture, and post-mortem.",
-  "taglineZh": "带胶片齿孔与暖色漏光的纪实时间轴，复盘企业估值登顶与转折始末。",
+  "order": 40,
+  "titleEn": "ColdFusion Dark Tech Documentary",
+  "titleZh": "ColdFusion 暗黑科技与商业纪实",
+  "taglineEn": "Follow a graphics chip from a flight simulator to the racks of an AI data center.",
+  "taglineZh": "跟着一枚图形芯片，从飞行模拟器走进 AI 数据中心。",
   "palette": [
-    "#F5EDE0",
-    "#DFC9A6",
-    "#D4AF37",
-    "#C2410C",
-    "#1C1917"
+    "#07111E",
+    "#343438",
+    "#CDCDCE",
+    "#FEFEFE",
+    "#83BDD1",
+    "#FFC728",
+    "#C50035",
+    "#62330D"
   ],
   "bgm": "docu_drone",
   "bestForEn": [
-    "Corporate rise-and-fall investigative documentaries",
-    "Financial crisis, fraud & bubble retrospectives",
-    "Founder history & business empire case studies"
+    "Technology histories",
+    "Semiconductor supply chains",
+    "Business documentaries"
   ],
   "bestForZh": [
-    "商业帝国兴衰与巨头复盘纪录片",
-    "金融危机、泡沫破灭与财务暴雷深度调查",
-    "商业史人物传记与经典败局拆解"
+    "科技发展史",
+    "半导体产业链",
+    "商业纪实"
   ],
-  "demoTitleEn": "Anatomy of a $340B Corporate Empire Collapse",
-  "demoTitleZh": "3400 亿美元商业帝国从狂热巅峰到瞬间崩塌全纪实",
-  "duration": 20,
+  "demoTitleEn": "NVIDIA | From Games to AI",
+  "demoTitleZh": "英伟达｜从游戏到人工智能",
+  "duration": 24,
+  "fps": 30,
   "supports": [
     "16:9",
     "9:16"
   ],
   "tech": [
-    "Cantilevered ivory courses",
-    "Brushed brass facade fins",
-    "Interlocking fracture geometry",
-    "Low desert sun and long shadows"
-  ]
+    "Three.js projection and Canvas 2D compositing",
+    "Layered macro focus and seeded grain",
+    "Animated CRT flight simulator",
+    "Chalk trusses and parallel signal paths",
+    "Illustrated photographic plate and frosted glass"
+  ],
+  "benchmarkChannel": {
+    "name": "ColdFusion",
+    "handle": "@ColdFusion",
+    "url": "https://www.youtube.com/@ColdFusion",
+    "subscribers": 4900000,
+    "subscribersDisplay": "4.9M",
+    "referenceVideo": "https://www.youtube.com/watch?v=PptRrzYY61w",
+    "referenceTitle": "The NVIDIA Scandal Goes Deeper than You Think"
+  },
+  "darkHorses": []
 }

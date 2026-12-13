@@ -3,7 +3,7 @@
   "station": "03-ai-tech",
   "stationTitleEn": "AI Workflows & Tech Reviews",
   "stationTitleZh": "AI 工作流与科技横评",
-  "order": 16,
+  "order": 23,
   "titleEn": "Code Diff & Flamegraph",
   "titleZh": "代码重构与性能火焰图",
   "taglineEn": "Clean dark-mode editor showing a live algorithmic refactor alongside a collapsing latency flamegraph.",

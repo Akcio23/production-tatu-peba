@@ -4,11 +4,11 @@
 
 # Explainer Video
 
-**完全由代码书写的动态影像与三维物理世界。**
+**用纯代码 1:1 复刻 100+ 爆款 YouTube 3D 与动画频道画风（$0 生图账单）。**
 
-内置 100 款 `Three.js`、`WebGL` 与 `Canvas` 确定性视觉模板，适配 **Claude Code**、**Codex**、**Google Antigravity** 与 **Cursor** —— 本地直出 `-14 LUFS` 混音 1080p 成片，`$0` 生图/生视频 API 账单。
+涵盖 Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education 等频道画风。共 **132 款确定性模板**，含 **32 款开发者 3D 产品发布、命令行演示与 Shorts 模板**。基于 `Three.js`、`WebGL` 和 `Canvas`，可用 **Claude Code**、**Codex**、**Google Antigravity** 或 **Cursor** 在本地导出 1080p 视频。
 
-[**60fps 在线审片室 ↗**](https://kaomei.github.io/explainer-video/?lang=zh-CN) · [快速上手](#quick-start) · [100 款风格](#styles) · [常见问题](#faq) · [社区](#community) · [MIT](LICENSE)
+[**60fps 在线审片室 ↗**](https://kaomei.github.io/explainer-video/?lang=zh-CN) · [快速上手](#quick-start) · [132 款风格](#styles) · [常见问题](#faq) · [社区](#community) · [MIT](LICENSE)
 
 <br/>
 
@@ -16,7 +16,7 @@
   <img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" />
 </a>
 <br/>
-<sub><a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><b>▶ 点此打开在线 60fps 审片室，观看带 128 BPM 原声的 24s 完整版宣传片 ↗</b></a></sub>
+<sub><a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><b>▶ 点此打开在线 60fps 审片室，观看带原声配乐的 40s 完整版宣传片 ↗</b></a></sub>
 
 </div>
 
@@ -88,73 +88,63 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/wealth-scale-skyscraper.webp" width="100%" alt="百万与十亿美元的三维尺度" /></a><br/>
       <a href="styles/wealth-scale-skyscraper/STYLE.md"><b>百万与十亿美元的三维尺度</b></a> <sub><code>wealth-scale-skyscraper</code></sub><br/>
-      <sub>纸页裂开后，镜头从广场上的百万美元金块一路升至穿云的十亿美元高塔。</sub>
+      <sub>从一块代表百万美元的金色立方体出发，看一千块如何叠成高楼。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@MetaBallStudios">@MetaBallStudios</a>（1.98M 订阅）</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/domino-chain-3d.webp" width="100%" alt="三维多米诺复利连锁" /></a><br/>
       <a href="styles/domino-chain-3d/STYLE.md"><b>三维多米诺复利连锁</b></a> <sub><code>domino-chain-3d</code></sub><br/>
-      <sub>二十二块象牙色石骨牌依次倾倒，一次轻推从沙地传到微缩城市上空。</sub>
+      <sub>钢珠撞倒五厘米高的第一块骨牌，连锁反应一路传到公园里高达一百零一米的第三十块。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Dominoeffectsimulation">@Dominoeffectsimulation</a>（1.86M 订阅）</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/subscription-trap-leak.webp" width="100%" alt="隐形订阅漏斗账单拆解" /></a><br/>
-      <a href="styles/subscription-trap-leak/STYLE.md"><b>隐形订阅漏斗账单拆解</b></a> <sub><code>subscription-trap-leak</code></sub><br/>
-      <sub>十二个红色阀轮逐一开启，钴蓝色液体流出玻璃罐，在展厅地面留下十二处积水。</sub>
-    </td>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/pareto-80-20-lever.webp" width="100%" alt="二八定律非对称杠杆模型" /></a><br/>
       <a href="styles/pareto-80-20-lever/STYLE.md"><b>二八定律非对称杠杆模型</b></a> <sub><code>pareto-80-20-lever</code></sub><br/>
-      <sub>四枚灰砝码压不动短杆，一颗金球沿长臂滚动，将玄武岩巨石托起。</sub>
+      <sub>四枚铁砝码，一颗金球。用长臂杠杆演示为什么少数任务能带来大部分成果。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@BetterThanYesterday">@BetterThanYesterday</a>（2.62M 订阅）</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/hidden-monopoly-iceberg.webp" width="100%" alt="商业巨头水下暴利冰山" /></a><br/>
-      <a href="styles/hidden-monopoly-iceberg/STYLE.md"><b>商业巨头水下暴利冰山</b></a> <sub><code>hidden-monopoly-iceberg</code></sub><br/>
-      <sub>从夕阳下的纸折汉堡摊潜入海底，冰晶深处藏着庞大的地产生意。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/life-in-4000-weeks.webp" width="100%" alt="人生只有 4000 周视觉冲击格" /></a><br/>
-      <a href="styles/life-in-4000-weeks/STYLE.md"><b>人生只有 4000 周视觉冲击格</b></a> <sub><code>life-in-4000-weeks</code></sub><br/>
-      <sub>四千块纸砖卷起一道浪，第 1560 周从纸面升起，落下一道金色方块的影子。</sub>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/fern-3d-crime-room.webp" width="100%" alt="Fern 风三维案件空间还原" /></a><br/>
       <a href="styles/fern-3d-crime-room/STYLE.md"><b>Fern 风三维案件空间还原</b></a> <sub><code>fern-3d-crime-room</code></sub><br/>
-      <sub>摄像头扫过石膏金库模型，门槛上的红色光束记录下监控盲区里的一次穿行。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/spotlight-map-flyover.webp" width="100%" alt="聚光灯暗黑地缘故事地图" /></a><br/>
-      <a href="styles/spotlight-map-flyover/STYLE.md"><b>聚光灯暗黑地缘故事地图</b></a> <sub><code>spotlight-map-flyover</code></sub><br/>
-      <sub>货列沿金色轨道穿过覆雪山脊之间的隘口，连通两片海。</sub>
+      <sub>钢门开启，镜头跟随人影走过金库走廊。七秒后，俯视蓝图显出完整路径。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@fern-tv">@fern-tv</a>（5.77M 订阅）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/spotlight-map-flyover.webp" width="100%" alt="聚光灯暗黑地缘故事地图" /></a><br/>
+      <a href="styles/spotlight-map-flyover/STYLE.md"><b>聚光灯暗黑地缘故事地图</b></a> <sub><code>spotlight-map-flyover</code></sub><br/>
+      <sub>从远洋货轮到岛际驳船，一束光追踪集装箱在夏威夷的旅程。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Wendoverproductions">@Wendoverproductions</a>（4.92M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/sunnyv2-rise-fall.webp" width="100%" alt="网红塌房与掉粉纪实" /></a><br/>
       <a href="styles/sunnyv2-rise-fall/STYLE.md"><b>网红塌房与掉粉纪实</b></a> <sub><code>sunnyv2-rise-fall</code></sub><br/>
-      <sub>订阅数登顶的一刻，拉丝金质创作者奖碑从内部裂成八块。</sub>
+      <sub>一名滑板创作者用了四年积累观众，却在三分钟内失去 420 万订阅者。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@SunnyV2">@SunnyV2</a>（4.4M 订阅）</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/ai-automation-pipeline.webp" width="100%" alt="全自动 AI 工作流引擎" /></a><br/>
       <a href="styles/ai-automation-pipeline/STYLE.md"><b>全自动 AI 工作流引擎</b></a> <sub><code>ai-automation-pipeline</code></sub><br/>
       <sub>石墨色弹珠穿过三道黄铜环与玻璃棱镜，化为一串金珠，带动飞轮。</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/liquid-glass-manifesto.webp" width="100%" alt="液态毛玻璃与衬线宣言大片" /></a><br/>
       <a href="styles/liquid-glass-manifesto/STYLE.md"><b>液态毛玻璃与衬线宣言大片</b></a> <sub><code>liquid-glass-manifesto</code></sub><br/>
       <sub>三枚旋转的光学镜片映照悬挂的绯红与钴蓝双球，时而相合，时而分离。</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/macbook-3d-showcase.webp" width="100%" alt="3D 笔记本实机揭幕" /></a><br/>
       <a href="styles/macbook-3d-showcase/STYLE.md"><b>3D 笔记本实机揭幕</b></a> <sub><code>macbook-3d-showcase</code></sub><br/>
       <sub>瓷面展台上的笔记本缓缓开盖，镜头掠过实时蓝色屏幕，带出仓库名称与安装命令。</sub>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -162,9 +152,9 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
 
 <a id="styles"></a>
 
-## 完整目录 — 8 大系列共 100 款纯代码风格
+## 完整目录 — 8 大系列共 132 款纯代码风格
 
-全部 100 款模板均针对 **`16:9` 横屏** 与 **`9:16` 竖屏** 独立重构镜头机位与字幕安全区。
+全部 132 款模板均针对 **`16:9` 横屏** 与 **`9:16` 竖屏** 独立重构镜头机位与字幕安全区。
 
 **01** [产品发布与独立开发](#01-product-launch) · **02** [爆款短片与盘点钩子](#02-viral-shorts) · **03** [AI 工作流与科技横评](#03-ai-tech) · **04** [大案起底与深度调查](#04-documentary) · **05** [商业拆解与全球地图](#05-finance-maps) · **06** [三维奇观与硬核科普](#06-science-3d) · **07** [认知心理与精装拆书](#07-courses-books) · **08** [先锋视觉与电影质感](#08-creative-brand)
 
@@ -272,75 +262,62 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/bar-chart-race.webp" width="100%" alt="年代演进动态排行" /></a><br/>
-      <a href="styles/bar-chart-race/STYLE.md"><b>年代演进动态排行</b></a> <sub><code>bar-chart-race</code></sub><br/>
-      <sub>财经报刊质感的跨年份排名追逐动画，带弹簧换位物理与超车节点标记。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/tier-list-arena.webp" width="100%" alt="五级象限评级看板" /></a><br/>
-      <a href="styles/tier-list-arena/STYLE.md"><b>五级象限评级看板</b></a> <sub><code>tier-list-arena</code></sub><br/>
-      <sub>清晰的 S 至 D 五级横向梯队看板，支持选项落位动画与压轴定格。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/versus-head2head.webp" width="100%" alt="斜切分屏对比评测" /></a><br/>
-      <a href="styles/versus-head2head/STYLE.md"><b>斜切分屏对比评测</b></a> <sub><code>versus-head2head</code></sub><br/>
-      <sub>斜向分屏呈现双方案多维度指标拉锯、五维雷达轮廓与综合结论。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/hook-myth-buster.webp" width="100%" alt="误区与实证对比短片" /></a><br/>
-      <a href="styles/hook-myth-buster/STYLE.md"><b>误区与实证对比短片</b></a> <sub><code>hook-myth-buster</code></sub><br/>
-      <sub>从常见认知误区切入，斜向揭开真实对照数据曲线与三条核心结论。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/year-wrapped-recap.webp" width="100%" alt="年度盘点几何画报" /></a><br/>
       <a href="styles/year-wrapped-recap/STYLE.md"><b>年度盘点几何画报</b></a> <sub><code>year-wrapped-recap</code></sub><br/>
       <sub>高饱和几何色带、滚动里程碑计数器、年度榜单与总结卡片。</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/reddit-story-reel.webp" width="100%" alt="神帖故事沉浸朗读卡" /></a><br/>
-      <a href="styles/reddit-story-reel/STYLE.md"><b>神帖故事沉浸朗读卡</b></a> <sub><code>reddit-story-reel</code></sub><br/>
-      <sub>穿过霓虹隧道，听一盘旧磁带揭开深夜神帖的谜底。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/satire-punch-explainer.webp" width="100%" alt="高能吐槽硬核科普" /></a><br/>
+      <a href="styles/satire-punch-explainer/STYLE.md"><b>高能吐槽硬核科普</b></a> <sub><code>satire-punch-explainer</code></sub><br/>
+      <sub>火柴人自作聪明动了一个开关，手写大字和倒下的骨牌接连揭晓后果。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@theangryexplainer">@theangryexplainer</a>（350K 订阅）</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/top10-countdown-vault.webp" width="100%" alt="高燃 Top 10 倒计时盘点" /></a><br/>
-      <a href="styles/top10-countdown-vault/STYLE.md"><b>高燃 Top 10 倒计时盘点</b></a> <sub><code>top10-countdown-vault</code></sub><br/>
-      <sub>金属滚筒逐档揭晓纸飞机试飞榜，滑翔轨迹直指冠军。</sub>
-    </td>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/quiz-countdown-hook.webp" width="100%" alt="5 秒倒计时互动竞猜短片" /></a><br/>
       <a href="styles/quiz-countdown-hook/STYLE.md"><b>5 秒倒计时互动竞猜短片</b></a> <sub><code>quiz-countdown-hook</code></sub><br/>
       <sub>三次对折，打一个孔。给你五秒猜展开后的图案。</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/receipt-expose-scroll.webp" width="100%" alt="长账单逐项暴击揭秘" /></a><br/>
       <a href="styles/receipt-expose-scroll/STYLE.md"><b>长账单逐项暴击揭秘</b></a> <sub><code>receipt-expose-scroll</code></sub><br/>
       <sub>从小木屋报价一路追到账单底部，逐笔圈出加收费用。</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/day30-challenge-tracker.webp" width="100%" alt="30 天副业挑战实测榜" /></a><br/>
       <a href="styles/day30-challenge-tracker/STYLE.md"><b>30 天副业挑战实测榜</b></a> <sub><code>day30-challenge-tracker</code></sub><br/>
       <sub>看版画工作室逐日盖章，把每次开单和零单都记进挑战日历。</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/quote-highlighter-reel.webp" width="100%" alt="精装金句荧光笔划线短片" /></a><br/>
       <a href="styles/quote-highlighter-reel/STYLE.md"><b>精装金句荧光笔划线短片</b></a> <sub><code>quote-highlighter-reel</code></sub><br/>
       <sub>精装书在桌面摊开，双色笔迹把一句原创短诗留给下一位读者。</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/viral-retention-hook.webp" width="100%" alt="黄金 3 秒完播钩子解剖" /></a><br/>
       <a href="styles/viral-retention-hook/STYLE.md"><b>黄金 3 秒完播钩子解剖</b></a> <sub><code>viral-retention-hook</code></sub><br/>
       <sub>水滴倒跳回滴管，反常的一帧抛出问题，牵引观众看到揭晓。</sub>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/casually-minimal-doodle.webp" width="100%" alt="极简涂鸦线稿与冷幽默科普卡" /></a><br/>
+      <a href="styles/casually-minimal-doodle/STYLE.md"><b>极简涂鸦线稿与冷幽默科普卡</b></a> <sub><code>casually-minimal-doodle</code></sub><br/>
+      <sub>歪歪扭扭的黑线、尴尬的对视，最后让图表说出笑点。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@CasuallyExplained">@CasuallyExplained</a>（4.1M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/infographics-flat-motion.webp" width="100%" alt="高饱和粗线条矢量科普动画剧场" /></a><br/>
+      <a href="styles/infographics-flat-motion/STYLE.md"><b>高饱和粗线条矢量科普动画剧场</b></a> <sub><code>infographics-flat-motion</code></sub><br/>
+      <sub>跟着经纪人手中的四美元息票，从银行门前走进交易市场和教室。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@TheInfographicsShow">@TheInfographicsShow</a>（15.5M 订阅）</sub>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -371,26 +348,57 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/llm-transformer-3d.webp" width="100%" alt="三维注意力张量透视" /></a><br/>
-      <a href="styles/llm-transformer-3d/STYLE.md"><b>三维注意力张量透视</b></a> <sub><code>llm-transformer-3d</code></sub><br/>
-      <sub>半透明三维网络层中呈现词元向量、多头注意力连线与输出概率分布。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/system-arch-iso.webp" width="100%" alt="等距云原生架构图解" /></a><br/>
-      <a href="styles/system-arch-iso/STYLE.md"><b>等距云原生架构图解</b></a> <sub><code>system-arch-iso</code></sub><br/>
-      <sub>浅灰工程网格上的 2.5D 服务拓扑，动态追踪边缘缓存与数据库流量洪峰。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/cli-terminal-launch.webp" width="100%" alt="毛玻璃终端工具演示" /></a><br/>
       <a href="styles/cli-terminal-launch/STYLE.md"><b>毛玻璃终端工具演示</b></a> <sub><code>cli-terminal-launch</code></sub><br/>
       <sub>极光桌面上的半透明现代终端，演示一行命令并行构建与实时预览联动。</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/ai-benchmark-arena.webp" width="100%" alt="模型性能与成本前沿图" /></a><br/>
-      <a href="styles/ai-benchmark-arena/STYLE.md"><b>模型性能与成本前沿图</b></a> <sub><code>ai-benchmark-arena</code></sub><br/>
-      <sub>在对数坐标系下动态呈现多模型能力与推理成本的帕累托前沿演进。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/llm-transformer-3d.webp" width="100%" alt="走进大语言模型" /></a><br/>
+      <a href="styles/llm-transformer-3d/STYLE.md"><b>走进大语言模型</b></a> <sub><code>llm-transformer-3d</code></sub><br/>
+      <sub>跟随四个词元穿过层层矩阵，看上下文如何影响下一个词的预测。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@3blue1brown">@3blue1brown</a>（8.83M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/system-arch-iso.webp" width="100%" alt="等距云原生架构图解" /></a><br/>
+      <a href="styles/system-arch-iso/STYLE.md"><b>等距云原生架构图解</b></a> <sub><code>system-arch-iso</code></sub><br/>
+      <sub>在白底等距架构图上，跟随一次用户资料请求穿过服务器池、Redis 和 PostgreSQL。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@ByteByteGo">@ByteByteGo</a>（1.44M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/algorithm-manim-canvas.webp" width="100%" alt="算法形态渐变画布" /></a><br/>
+      <a href="styles/algorithm-manim-canvas/STYLE.md"><b>算法形态渐变画布</b></a> <sub><code>algorithm-manim-canvas</code></sub><br/>
+      <sub>两道搜索波穿过紫色河谷，沿不同的探索轨迹找到同一条最短路径。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Reducible">@Reducible</a>（338K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/intuitive-3d-physics.webp" width="100%" alt="直观三维物理演示" /></a><br/>
+      <a href="styles/intuitive-3d-physics/STYLE.md"><b>直观三维物理演示</b></a> <sub><code>intuitive-3d-physics</code></sub><br/>
+      <sub>沿着红色箭头追踪金色回路中的电流，再进入晶体管内部，观察电子怎样形成导电沟道。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@EugeneKhutoryansky">@EugeneKhutoryansky</a>（1.04M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/kinetic-data-poster.webp" width="100%" alt="动能数据海报" /></a><br/>
+      <a href="styles/kinetic-data-poster/STYLE.md"><b>动能数据海报</b></a> <sub><code>kinetic-data-poster</code></sub><br/>
+      <sub>一辆红色电动轿车驶出工厂，带出季度排名、车型占比和全球交付节奏。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@visualcap">@visualcap</a>（95K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/stat-chart-race.webp" width="100%" alt="统计赛跑图" /></a><br/>
+      <a href="styles/stat-chart-race/STYLE.md"><b>统计赛跑图</b></a> <sub><code>stat-chart-race</code></sub><br/>
+      <sub>十条彩色横柱随年份交替领先，展现千年间的排名变化。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@DataIsBeautifulOfficial">@DataIsBeautifulOfficial</a>（1.41M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/ai-risk-creature-fable.webp" width="100%" alt="AI风险生物寓言动画" /></a><br/>
+      <a href="styles/ai-risk-creature-fable/STYLE.md"><b>AI风险生物寓言动画</b></a> <sub><code>ai-risk-creature-fable</code></sub><br/>
+      <sub>独眼守卫把本该保护的兔子全锁了起来，还因此拿了勋章。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@RationalAnimations">@RationalAnimations</a>（506K 订阅）</sub>
     </td>
   </tr>
   <tr>
@@ -435,7 +443,12 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
       <a href="styles/tool-stack-blueprint/STYLE.md"><b>一人团队黄金工具栈蓝图</b></a> <sub><code>tool-stack-blueprint</code></sub><br/>
       <sub>四层等距玻璃板逐层展开，让一个想法穿过一人工作室的整条生产线。</sub>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/branch-hardware-3d.webp" width="100%" alt="Branch 级芯片与计算机 3D 剖视" /></a><br/>
+      <a href="styles/branch-hardware-3d/STYLE.md"><b>Branch 级芯片与计算机 3D 剖视</b></a> <sub><code>branch-hardware-3d</code></sub><br/>
+      <sub>从主板供电区推向芯片内部，看晶体管的导电沟道如何形成。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@BranchEducation">@BranchEducation</a>（2.78M 订阅）</sub>
+    </td>
   </tr>
 </table>
 
@@ -454,95 +467,101 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/vox-halftone.webp" width="100%" alt="暖纸剪报与荧光批注" /></a><br/>
-      <a href="styles/vox-halftone/STYLE.md"><b>暖纸剪报与荧光批注</b></a> <sub><code>vox-halftone</code></sub><br/>
-      <sub>网点报刊纸肌理、撕边票据拼贴、黄色马克笔划重点与剖面图解。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/coldfusion-empire.webp" width="100%" alt="ColdFusion 暗黑科技与商业纪实" /></a><br/>
+      <a href="styles/coldfusion-empire/STYLE.md"><b>ColdFusion 暗黑科技与商业纪实</b></a> <sub><code>coldfusion-empire</code></sub><br/>
+      <sub>跟着一枚图形芯片，从飞行模拟器走进 AI 数据中心。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@ColdFusion">@ColdFusion</a>（4.9M 订阅）</sub>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/vox-halftone.webp" width="100%" alt="Vox 深度新闻地形图与批注画风" /></a><br/>
+      <a href="styles/vox-halftone/STYLE.md"><b>Vox 深度新闻地形图与批注画风</b></a> <sub><code>vox-halftone</code></sub><br/>
+      <sub>从卫星地形图推近温哥华海岸，拆解细高塔楼如何与街道衔接。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Vox">@Vox</a>（12.7M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/magnates-corkboard.webp" width="100%" alt="调查档案软木板" /></a><br/>
       <a href="styles/magnates-corkboard/STYLE.md"><b>调查档案软木板</b></a> <sub><code>magnates-corkboard</code></sub><br/>
-      <sub>暖色追光扫过图钉固定的宝丽来照片、资金账单、磁带声纹与红线脉络。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/coldfusion-empire.webp" width="100%" alt="35mm 胶片商业编年史" /></a><br/>
-      <a href="styles/coldfusion-empire/STYLE.md"><b>35mm 胶片商业编年史</b></a> <sub><code>coldfusion-empire</code></sub><br/>
-      <sub>带胶片齿孔与暖色漏光的纪实时间轴，复盘企业估值登顶与转折始末。</sub>
+      <sub>钨丝灯扫过软木证据墙，沿着绷紧的红线，从共用信箱追到午夜汇款单。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@MagnatesMedia">@MagnatesMedia</a>（1.86M 订阅）</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/headline-microfiche.webp" width="100%" alt="历史报刊与光学放大镜" /></a><br/>
-      <a href="styles/headline-microfiche/STYLE.md"><b>历史报刊与光学放大镜</b></a> <sub><code>headline-microfiche</code></sub><br/>
-      <sub>复古报刊剪影铺陈桌面，滑过带折射高光的放大镜聚焦历史细节。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/declassified-redacted.webp" width="100%" alt="解密卷宗与紫外显影" /></a><br/>
-      <a href="styles/declassified-redacted/STYLE.md"><b>解密卷宗与紫外显影</b></a> <sub><code>declassified-redacted</code></sub><br/>
-      <sub>牛皮纸档案袋展开涂黑电文，随紫外扫描光束逐行显影隐藏数据。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/split-timeline-heist.webp" width="100%" alt="三屏同步倒计时复盘" /></a><br/>
-      <a href="styles/split-timeline-heist/STYLE.md"><b>三屏同步倒计时复盘</b></a> <sub><code>split-timeline-heist</code></sub><br/>
-      <sub>雷达轨迹、通讯声谱与核心指标三画面毫秒级同步推进，复盘关键时刻。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/split-timeline-heist.webp" width="100%" alt="双线同步逃脱复盘" /></a><br/>
+      <a href="styles/split-timeline-heist/STYLE.md"><b>双线同步逃脱复盘</b></a> <sub><code>split-timeline-heist</code></sub><br/>
+      <sub>窗边的人与街上的车共用一个倒计时，两条时间线在车顶交汇。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@primalspace">@primalspace</a>（1.95M 订阅）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/sunnyv2-rise-fall.webp" width="100%" alt="网红塌房与掉粉纪实" /></a><br/>
       <a href="styles/sunnyv2-rise-fall/STYLE.md"><b>网红塌房与掉粉纪实</b></a> <sub><code>sunnyv2-rise-fall</code></sub><br/>
-      <sub>订阅数登顶的一刻，拉丝金质创作者奖碑从内部裂成八块。</sub>
+      <sub>一名滑板创作者用了四年积累观众，却在三分钟内失去 420 万订阅者。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@SunnyV2">@SunnyV2</a>（4.4M 订阅）</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/coffeezilla-wallet-trace.webp" width="100%" alt="链上骗局资金追踪" /></a><br/>
-      <a href="styles/coffeezilla-wallet-trace/STYLE.md"><b>链上骗局资金追踪</b></a> <sub><code>coffeezilla-wallet-trace</code></sub><br/>
-      <sub>沿资金池的三条混币分支追查一张码头发票。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/voice-tape-wiretap.webp" width="100%" alt="泄露录音与声波实锤" /></a><br/>
-      <a href="styles/voice-tape-wiretap/STYLE.md"><b>泄露录音与声波实锤</b></a> <sub><code>voice-tape-wiretap</code></sub><br/>
-      <sub>双盘磁带、双声道荧光波形和蜡笔剪接标记，一起还原录音中的六个词。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/courtroom-exhibit-desk.webp" width="100%" alt="庭审铁证档案台" /></a><br/>
-      <a href="styles/courtroom-exhibit-desk/STYLE.md"><b>庭审铁证档案台</b></a> <sub><code>courtroom-exhibit-desk</code></sub><br/>
-      <sub>钨丝台灯依次照亮三份物证，从签署令追查汇款时间，直至裁决。</sub>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/aviation-blackbox-radar.webp" width="100%" alt="航班雷达与黑匣子复盘" /></a><br/>
       <a href="styles/aviation-blackbox-radar/STYLE.md"><b>航班雷达与黑匣子复盘</b></a> <sub><code>aviation-blackbox-radar</code></sub><br/>
-      <sub>雷达回波消失后，飞行记录器的两个通道仍在写入数据。</sub>
+      <sub>721 航班从雷达上消失后，黑匣子又记录了 36 秒。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@MiniAirCrashInvestigation">@MiniAirCrashInvestigation</a>（238K 订阅）</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/fern-3d-crime-room.webp" width="100%" alt="Fern 风三维案件空间还原" /></a><br/>
       <a href="styles/fern-3d-crime-room/STYLE.md"><b>Fern 风三维案件空间还原</b></a> <sub><code>fern-3d-crime-room</code></sub><br/>
-      <sub>摄像头扫过石膏金库模型，门槛上的红色光束记录下监控盲区里的一次穿行。</sub>
+      <sub>钢门开启，镜头跟随人影走过金库走廊。七秒后，俯视蓝图显出完整路径。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@fern-tv">@fern-tv</a>（5.77M 订阅）</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/ponzi-pyramid-collapse.webp" width="100%" alt="三维庞氏金字塔崩塌" /></a><br/>
       <a href="styles/ponzi-pyramid-collapse/STYLE.md"><b>三维庞氏金字塔崩塌</b></a> <sub><code>ponzi-pyramid-collapse</code></sub><br/>
-      <sub>跟随一笔入金穿过五层玻璃，看见底层停摆如何引发崩塌。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/darkweb-chat-breach.webp" width="100%" alt="黑客潜入与加密聊天记录曝光" /></a><br/>
-      <a href="styles/darkweb-chat-breach/STYLE.md"><b>黑客潜入与加密聊天记录曝光</b></a> <sub><code>darkweb-chat-breach</code></sub><br/>
-      <sub>从加密记录、三跳中继到泄露总量，逐步重建一份虚构的取证档案。</sub>
+      <sub>跟随一笔 100 美元的存款，看资金如何流向塔顶，又如何在断流时引发崩塌。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Explains101">@Explains101</a>（354K 订阅）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/corporate-fraud-ledger.webp" width="100%" alt="财务造假透视扫描档案" /></a><br/>
-      <a href="styles/corporate-fraud-ledger/STYLE.md"><b>财务造假透视扫描档案</b></a> <sub><code>corporate-fraud-ledger</code></sub><br/>
-      <sub>把光鲜的年报放上透视台，读出第二层账页中的隐性债务。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/dayone-docu-essay.webp" width="100%" alt="冷灰线条与单点猩红视觉随笔" /></a><br/>
+      <a href="styles/dayone-docu-essay/STYLE.md"><b>冷灰线条与单点猩红视觉随笔</b></a> <sub><code>dayone-docu-essay</code></sub><br/>
+      <sub>影子说，再看一分钟。床头的闹钟记下了代价。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@dayonefilmsofficial">@dayonefilmsofficial</a>（200K 订阅）</sub>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/aviation-design-chronicle.webp" width="100%" alt="航空器设计编年史（电影感 CGI）" /></a><br/>
+      <a href="styles/aviation-design-chronicle/STYLE.md"><b>航空器设计编年史（电影感 CGI）</b></a> <sub><code>aviation-design-chronicle</code></sub><br/>
+      <sub>环绕极地客机，剖开银色机身，再从航线图看懂机翼为何加长。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@MustardChannel">@MustardChannel</a>（2.4M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/kento-bento-blueprint.webp" width="100%" alt="Kento Bento 纸艺卡通案件故事板" /></a><br/>
+      <a href="styles/kento-bento-blueprint/STYLE.md"><b>Kento Bento 纸艺卡通案件故事板</b></a> <sub><code>kento-bento-blueprint</code></sub><br/>
+      <sub>一根断绳、三名嫌疑人、两张照片，串起剧场面具失窃案。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@KentoBento">@KentoBento</a>（1.3M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/lemmino-noir-dossier.webp" width="100%" alt="LEMMiNO 极简暗黑空间档案片" /></a><br/>
+      <a href="styles/lemmino-noir-dossier/STYLE.md"><b>LEMMiNO 极简暗黑空间档案片</b></a> <sub><code>lemmino-noir-dossier</code></sub><br/>
+      <sub>从一幅黑白版画走进红色楼梯平台，追溯两次目击之间的七十五分钟。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@LEMMiNO">@LEMMiNO</a>（5.8M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/epichistory-3d-campaign.webp" width="100%" alt="史诗历史戏剧化三维战役画卷" /></a><br/>
+      <a href="styles/epichistory-3d-campaign/STYLE.md"><b>史诗历史戏剧化三维战役画卷</b></a> <sub><code>epichistory-3d-campaign</code></sub><br/>
+      <sub>风暴暂歇，统帅挥手发令。镜头切入手绘海图，追随舰队穿越海峡。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@EpichistoryTv">@EpichistoryTv</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/macmave-3d-mystery.webp" width="100%" alt="电影级暗夜三维悬疑场景叙事" /></a><br/>
+      <a href="styles/macmave-3d-mystery/STYLE.md"><b>电影级暗夜三维悬疑场景叙事</b></a> <sub><code>macmave-3d-mystery</code></sub><br/>
+      <sub>搜救直升机侧倾飞过山湖，另一道光却悬停在水面上方。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@MacMaveStudios">@MacMaveStudios</a>（173K 订阅）</sub>
+    </td>
   </tr>
 </table>
 
@@ -561,99 +580,222 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/bloomberg-quant.webp" width="100%" alt="多屏量化行情终端" /></a><br/>
-      <a href="styles/bloomberg-quant/STYLE.md"><b>多屏量化行情终端</b></a> <sub><code>bloomberg-quant</code></sub><br/>
-      <sub>四象限金融终端布局，同屏联动 K 线形态、买卖盘深度墙与风险指标。</sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/3d-globe-network.webp" width="100%" alt="三维地球光缆与航路" /></a><br/>
       <a href="styles/3d-globe-network/STYLE.md"><b>三维地球光缆与航路</b></a> <sub><code>3d-globe-network</code></sub><br/>
-      <sub>深空三维地球仪，动态描绘跨洋海底光缆脉冲、低轨环带与城市时延。</sub>
+      <sub>跟随信号跨越大西洋，剖开铠装海缆，再升至近地轨道。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@neoexplains">@neoexplains</a>（3.05M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/geopolitics-chokepoint.webp" width="100%" alt="海峡航运立体图谱" /></a><br/>
+      <a href="styles/geopolitics-chokepoint/STYLE.md"><b>海峡航运立体图谱</b></a> <sub><code>geopolitics-chokepoint</code></sub><br/>
+      <sub>从纸质地球仪俯冲至油轮航道，量出海峡最窄处，追踪石油东运路线。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@johnnyharris">@johnnyharris</a>（6.4M 订阅）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/geopolitics-chokepoint.webp" width="100%" alt="海峡等深线与航道图谱" /></a><br/>
-      <a href="styles/geopolitics-chokepoint/STYLE.md"><b>海峡等深线与航道图谱</b></a> <sub><code>geopolitics-chokepoint</code></sub><br/>
-      <sub>精细等深线海图叠加声呐扫描、油轮编队轨迹与大宗商品波动曲线。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/wealth-compounding.webp" width="100%" alt="桑基现金流与复利飞轮" /></a><br/>
-      <a href="styles/wealth-compounding/STYLE.md"><b>桑基现金流与复利飞轮</b></a> <sub><code>wealth-compounding</code></sub><br/>
-      <sub>深翠画布上以流光管道拆解收入分流，直观演示复利再投资循环。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/isometric-city-3d.webp" width="100%" alt="微缩三维城市物流沙盘" /></a><br/>
-      <a href="styles/isometric-city-3d/STYLE.md"><b>微缩三维城市物流沙盘</b></a> <sub><code>isometric-city-3d</code></sub><br/>
-      <sub>晴空等距三维街区模型，呈现仓储枢纽与车队路网的实时调度。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/wealth-compounding.webp" width="100%" alt="复利机器" /></a><br/>
+      <a href="styles/wealth-compounding/STYLE.md"><b>复利机器</b></a> <sub><code>wealth-compounding</code></sub><br/>
+      <sub>透过撕开的钞票看黄铜金库运转，跟随一笔本金，见证四十年的复利增长。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@HowMoneyWorks">@HowMoneyWorks</a>（1.77M 订阅）</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/macro-cycle-clock.webp" width="100%" alt="宏观经济齿轮传动图" /></a><br/>
       <a href="styles/macro-cycle-clock/STYLE.md"><b>宏观经济齿轮传动图</b></a> <sub><code>macro-cycle-clock</code></sub><br/>
-      <sub>五枚精密咬合的金属齿轮，直观演绎利率、信贷与通胀的联动周期。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/hidden-monopoly-iceberg.webp" width="100%" alt="商业巨头水下暴利冰山" /></a><br/>
-      <a href="styles/hidden-monopoly-iceberg/STYLE.md"><b>商业巨头水下暴利冰山</b></a> <sub><code>hidden-monopoly-iceberg</code></sub><br/>
-      <sub>从夕阳下的纸折汉堡摊潜入海底，冰晶深处藏着庞大的地产生意。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/starbucks-bank-float.webp" width="100%" alt="连锁品牌隐形银行资金池" /></a><br/>
-      <a href="styles/starbucks-bank-float/STYLE.md"><b>连锁品牌隐形银行资金池</b></a> <sub><code>starbucks-bank-float</code></sub><br/>
-      <sub>跟随一笔充值穿过黄铜管道和金库，拆开消费前的资金时间差。</sub>
+      <sub>五枚黄铜齿轮演示利率变化如何传导至信贷、消费、通胀和资产价格。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@principlesbyraydalio">@principlesbyraydalio</a>（3.21M 订阅）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/rich-vs-broke-cashflow.webp" width="100%" alt="穷富现金流分叉对比" /></a><br/>
       <a href="styles/rich-vs-broke-cashflow/STYLE.md"><b>穷富现金流分叉对比</b></a> <sub><code>rich-vs-broke-cashflow</code></sub><br/>
-      <sub>同一份工资进入红色支出管与绿色资产飞轮，追踪钱的下一站。</sub>
+      <sub>一份工资，两条路径。跟着金币看车贷还款和股票分红怎样改变现金流。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@escaping.ordinary">@escaping.ordinary</a>（1.76M 订阅）</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/pricing-decoy-trap.webp" width="100%" alt="诱饵定价心理陷阱" /></a><br/>
-      <a href="styles/pricing-decoy-trap/STYLE.md"><b>诱饵定价心理陷阱</b></a> <sub><code>pricing-decoy-trap</code></sub><br/>
-      <sub>把第三只爆米花桶推上柜台，看大杯如何变成顺手的选择。</sub>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/inflation-basket-shrink.webp" width="100%" alt="通胀缩水与百元购买力变迁" /></a><br/>
       <a href="styles/inflation-basket-shrink/STYLE.md"><b>通胀缩水与百元购买力变迁</b></a> <sub><code>inflation-basket-shrink</code></sub><br/>
-      <sub>让百元钞穿过收银台，称一袋缩水商品，再用曲线比较购买力。</sub>
+      <sub>跟着一百美元逛超市，给缩水包装称重，再比较现金与假设完全跟踪物价的资产。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@EconomicsExplained">@EconomicsExplained</a>（2.9M 订阅）</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/spotlight-map-flyover.webp" width="100%" alt="聚光灯暗黑地缘故事地图" /></a><br/>
       <a href="styles/spotlight-map-flyover/STYLE.md"><b>聚光灯暗黑地缘故事地图</b></a> <sub><code>spotlight-map-flyover</code></sub><br/>
-      <sub>货列沿金色轨道穿过覆雪山脊之间的隘口，连通两片海。</sub>
+      <sub>从远洋货轮到岛际驳船，一束光追踪集装箱在夏威夷的旅程。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Wendoverproductions">@Wendoverproductions</a>（4.92M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/empire-territory-timelapse.webp" width="100%" alt="商业版图扩张延时地图" /></a><br/>
+      <a href="styles/empire-territory-timelapse/STYLE.md"><b>商业版图扩张延时地图</b></a> <sub><code>empire-territory-timelapse</code></sub><br/>
+      <sub>在模拟的美国包裹市场中，一家物流公司从波特兰起步，建成六座铁路枢纽，拿下 74% 的包裹量。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@RealLifeLore">@RealLifeLore</a>（7.93M 订阅）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/supply-chain-odyssey.webp" width="100%" alt="全球供应链跨洋追踪" /></a><br/>
-      <a href="styles/supply-chain-odyssey/STYLE.md"><b>全球供应链跨洋追踪</b></a> <sub><code>supply-chain-odyssey</code></sub><br/>
-      <sub>沿十二个国家和地区的供应路线追踪旗舰机，逐站核算成本与毛利。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/battle-map-tactics.webp" width="100%" alt="立体战役推演地图" /></a><br/>
+      <a href="styles/battle-map-tactics/STYLE.md"><b>立体战役推演地图</b></a> <sub><code>battle-map-tactics</code></sub><br/>
+      <sub>羊皮纸浮雕地图上，弧形战线逐渐收拢，将整支军队围在中央。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@KingsandGenerals">@KingsandGenerals</a>（3.4M 订阅）</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/billionaire-equity-pie.webp" width="100%" alt="创业股权稀释与百亿敲钟" /></a><br/>
-      <a href="styles/billionaire-equity-pie/STYLE.md"><b>创业股权稀释与百亿敲钟</b></a> <sub><code>billionaire-equity-pie</code></sub><br/>
-      <sub>股权轮盘逐轮稀释，刻度下的创始人持股却从二十万美元增至十九亿。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/billion-dark-cinema.webp" width="100%" alt="暗黑财富叙事电影" /></a><br/>
+      <a href="styles/billion-dark-cinema/STYLE.md"><b>暗黑财富叙事电影</b></a> <sub><code>billion-dark-cinema</code></sub><br/>
+      <sub>金色棋子向前一步，细沙落下，复利的阶梯从黑色大理石中升起。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@billioninspire">@billioninspire</a>（150K 订阅）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/subscription-trap-leak.webp" width="100%" alt="隐形订阅漏斗账单拆解" /></a><br/>
-      <a href="styles/subscription-trap-leak/STYLE.md"><b>隐形订阅漏斗账单拆解</b></a> <sub><code>subscription-trap-leak</code></sub><br/>
-      <sub>十二个红色阀轮逐一开启，钴蓝色液体流出玻璃罐，在展厅地面留下十二处积水。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/metro-line-growth.webp" width="100%" alt="地铁线路年代生长图" /></a><br/>
+      <a href="styles/metro-line-growth/STYLE.md"><b>地铁线路年代生长图</b></a> <sub><code>metro-line-growth</code></sub><br/>
+      <sub>从滨水区的一段铁路出发，看地铁如何逐站过江、成环，延伸到远郊。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@MetroLiner">@MetroLiner</a>（69K 订阅）</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/empire-territory-timelapse.webp" width="100%" alt="商业版图十年扩张延时" /></a><br/>
-      <a href="styles/empire-territory-timelapse/STYLE.md"><b>商业版图十年扩张延时</b></a> <sub><code>empire-territory-timelapse</code></sub><br/>
-      <sub>从单城配送起步，铁路节点逐年向东点亮，见证十年扩张与全国份额变化。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/ops-room-track.webp" width="100%" alt="作战室单位航迹动画" /></a><br/>
+      <a href="styles/ops-room-track/STYLE.md"><b>作战室单位航迹动画</b></a> <sub><code>ops-room-track</code></sub><br/>
+      <sub>月色下的海岸浮雕上，舰队与机群沿曲线交错，每个航迹点都与格林尼治时钟同步。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@TheOperationsRoom">@TheOperationsRoom</a>（1.45M 订阅）</sub>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/military-toe-cards.webp" width="100%" alt="编制装备卡组图解" /></a><br/>
+      <a href="styles/military-toe-cards/STYLE.md"><b>编制装备卡组图解</b></a> <sub><code>military-toe-cards</code></sub><br/>
+      <sub>从一张小队卡上的空位，追踪一辆野战救护车如何改变全排的车辆分配。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@BattleOrder">@BattleOrder</a>（540K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/siege-fortress-diagram.webp" width="100%" alt="要塞攻城剖面图解" /></a><br/>
+      <a href="styles/siege-fortress-diagram/STYLE.md"><b>要塞攻城剖面图解</b></a> <sub><code>siege-fortress-diagram</code></sub><br/>
+      <sub>坎迪亚的俯视版画地图缓缓倾转，城墙剖面浮现，克里特岛上的二十一年围城随之展开。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@SandRhomanHistory">@SandRhomanHistory</a>（528K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/naval-convoy-chart.webp" width="100%" alt="海战船队航迹图" /></a><br/>
+      <a href="styles/naval-convoy-chart/STYLE.md"><b>海战船队航迹图</b></a> <sub><code>naval-convoy-chart</code></sub><br/>
+      <sub>镜头掠过海面，沿战时海图上的航线追踪船队的去向。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@HoH">@HoH</a>（367K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/polity-year-morph.webp" width="100%" alt="版图逐年变形地图" /></a><br/>
+      <a href="styles/polity-year-morph/STYLE.md"><b>版图逐年变形地图</b></a> <sub><code>polity-year-morph</code></sub><br/>
+      <sub>年份逐格跳动，疆界沿海岸推进，圆形放大图追踪关键海峡与城市。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@OllieBye">@OllieBye</a>（377K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/empire-rank-timeline.webp" width="100%" alt="帝国排行时间轴" /></a><br/>
+      <a href="styles/empire-rank-timeline/STYLE.md"><b>帝国排行时间轴</b></a> <sub><code>empire-rank-timeline</code></sub><br/>
+      <sub>沿时间轴看五个帝国的鼎盛版图，比较它们的最大疆域面积。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Cottereau1">@Cottereau1</a>（291K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/border-microcartography.webp" width="100%" alt="边界微地理图解" /></a><br/>
+      <a href="styles/border-microcartography/STYLE.md"><b>边界微地理图解</b></a> <sub><code>border-microcartography</code></sub><br/>
+      <sub>从世界地形图上的一个点，放大看清一条国界的曲折走向。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@WonderWhy">@WonderWhy</a>（849K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/geo-puzzle-diagram.webp" width="100%" alt="地理冷知识图解" /></a><br/>
+      <a href="styles/geo-puzzle-diagram/STYLE.md"><b>地理冷知识图解</b></a> <sub><code>geo-puzzle-diagram</code></sub><br/>
+      <sub>先对照两张地图找变化，再跟着一艘船、一粒泥沙解开谜底。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@KhAnubis">@KhAnubis</a>（312K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/nation-animated-chronicle.webp" width="100%" alt="国家动画编年史" /></a><br/>
+      <a href="styles/nation-animated-chronicle/STYLE.md"><b>国家动画编年史</b></a> <sub><code>nation-animated-chronicle</code></sub><br/>
+      <sub>宫廷人物伸手争夺桌上的地图，一个国家的版图随之消失。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Suibhne">@Suibhne</a>（686K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/rise-fall-map-essay.webp" width="100%" alt="粗线扁平历史人物与版图叙事" /></a><br/>
+      <a href="styles/rise-fall-map-essay/STYLE.md"><b>粗线扁平历史人物与版图叙事</b></a> <sub><code>rise-fall-map-essay</code></sub><br/>
+      <sub>两位使者谈妥价格，旗帜一升一降，地图上的阿拉斯加换了颜色。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@HistoryScope">@HistoryScope</a>（573K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/ancient-civ-mapboard.webp" width="100%" alt="上古文明地图板" /></a><br/>
+      <a href="styles/ancient-civ-mapboard/STYLE.md"><b>上古文明地图板</b></a> <sub><code>ancient-civ-mapboard</code></sub><br/>
+      <sub>从羽冠人物群像推入羊皮纸地图，沿海路、古城与彩陶纹样追寻文明的足迹。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@EpimetheusHistory">@EpimetheusHistory</a>（718K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/token-senate-diagram.webp" width="100%" alt="棋子议政平面图" /></a><br/>
+      <a href="styles/token-senate-diagram/STYLE.md"><b>棋子议政平面图</b></a> <sub><code>token-senate-diagram</code></sub><br/>
+      <sub>一枚方棋穿过议事厅，打破平票，三艘粮船就此出港。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@HistoriaCivilis">@HistoriaCivilis</a>（1.09M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/flotilla-track-diagram.webp" width="100%" alt="舰队航迹作战图解" /></a><br/>
+      <a href="styles/flotilla-track-diagram/STYLE.md"><b>舰队航迹作战图解</b></a> <sub><code>flotilla-track-diagram</code></sub><br/>
+      <sub>沿着深蓝海面上的两组白色虚线，回看先中弹的航母如何撑到了最后。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@historigraph">@historigraph</a>（530K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/finance-diorama-3d.webp" width="100%" alt="财经历史立体微缩场景与股市叙事" /></a><br/>
+      <a href="styles/finance-diorama-3d/STYLE.md"><b>财经历史立体微缩场景与股市叙事</b></a> <sub><code>finance-diorama-3d</code></sub><br/>
+      <sub>从孟买交易大厅到深夜签约，再到董事会质询，追踪一张银行回执。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@DOK_io">@DOK_io</a>（10K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/polymatter-vector-econ.webp" width="100%" alt="PolyMatter 极简低饱和矢量经济图解" /></a><br/>
+      <a href="styles/polymatter-vector-econ/STYLE.md"><b>PolyMatter 极简低饱和矢量经济图解</b></a> <sub><code>polymatter-vector-econ</code></sub><br/>
+      <sub>从超市屋顶追到收货门口，拆解一袋玉米片的线上差价。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@PolyMatter">@PolyMatter</a>（1.9M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/realdata-3d-columns.webp" width="100%" alt="三维雕像群与数据柱状对比大秀" /></a><br/>
+      <a href="styles/realdata-3d-columns/STYLE.md"><b>三维雕像群与数据柱状对比大秀</b></a> <sub><code>realdata-3d-columns</code></sub><br/>
+      <sub>沿水岸掠过一排巨像，再升至云端，在飘扬的国旗旁读出每座雕像的高度。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@RealDatacomparison">@RealDatacomparison</a>（529K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/bazbattles-war-parchment.webp" width="100%" alt="BazBattles 古地图兵推与纹章动画" /></a><br/>
+      <a href="styles/bazbattles-war-parchment/STYLE.md"><b>BazBattles 古地图兵推与纹章动画</b></a> <sub><code>bazbattles-war-parchment</code></sub><br/>
+      <sub>象牙色雕像与鎏金军旗标出两军在绛红地形图上的行进路线。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@BazBattles">@BazBattles</a>（724K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/eastory-frontline-map.webp" width="100%" alt="Eastory 动态战线与兵团推进地图" /></a><br/>
+      <a href="styles/eastory-frontline-map/STYLE.md"><b>Eastory 动态战线与兵团推进地图</b></a> <sub><code>eastory-frontline-map</code></sub><br/>
+      <sub>从大陆地形图切入兵团沙盘，逐日追踪战线变化。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@eastory">@eastory</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/geohistory-map-chronicle.webp" width="100%" alt="GeoHistory 高精平面版图演变图" /></a><br/>
+      <a href="styles/geohistory-map-chronicle/STYLE.md"><b>GeoHistory 高精平面版图演变图</b></a> <sub><code>geohistory-map-chronicle</code></sub><br/>
+      <sub>跟随两德之间的边界线，直到它从地图上消失。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@GeoHistory">@GeoHistory</a>（1.04M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/oversimplified-history-stage.webp" width="100%" alt="OverSimplified Q版火柴人与趣味战争地图" /></a><br/>
+      <a href="styles/oversimplified-history-stage/STYLE.md"><b>OverSimplified Q版火柴人与趣味战争地图</b></a> <sub><code>oversimplified-history-stage</code></sub><br/>
+      <sub>两军为最后一根胡萝卜远征，战马一口定胜负。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@OverSimplified">@OverSimplified</a>（9.71M 订阅）</sub>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -674,61 +816,234 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/blackhole-glsl.webp" width="100%" alt="黑洞引力透镜着色器" /></a><br/>
       <a href="styles/blackhole-glsl/STYLE.md"><b>黑洞引力透镜着色器</b></a> <sub><code>blackhole-glsl</code></sub><br/>
-      <sub>实时光线步进片元着色器，模拟多普勒吸积盘与背景星空的引力弯曲。</sub>
+      <sub>以第一人称视角坠向黑洞，追踪吸积盘背面绕行而来的光。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@ScienceClicEN">@ScienceClicEN</a>（959K 订阅）</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/exploded-3d.webp" width="100%" alt="三维算力芯片爆炸图" /></a><br/>
-      <a href="styles/exploded-3d/STYLE.md"><b>三维算力芯片爆炸图</b></a> <sub><code>exploded-3d</code></sub><br/>
-      <sub>纯铜散热鳍片、显存阵列、硅中介层与基板沿纵轴分层展开与标注。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/lidar-point-cloud.webp" width="100%" alt="激光点云地形与桥梁扫描" /></a><br/>
-      <a href="styles/lidar-point-cloud/STYLE.md"><b>激光点云地形与桥梁扫描</b></a> <sub><code>lidar-point-cloud</code></sub><br/>
-      <sub>一万八千个三维高程激光点在暗夜中逐层扫描还原峡谷与悬索桥结构。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/kurzgesagt-cosmos.webp" width="100%" alt="扁平几何宇宙科普" /></a><br/>
-      <a href="styles/kurzgesagt-cosmos/STYLE.md"><b>扁平几何宇宙科普</b></a> <sub><code>kurzgesagt-cosmos</code></sub><br/>
-      <sub>高饱和几何星球、圆角星云、深空探测器与恒星宜居带尺度图解。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/exploded-3d.webp" width="100%" alt="液冷计算节点三维剖视" /></a><br/>
+      <a href="styles/exploded-3d/STYLE.md"><b>液冷计算节点三维剖视</b></a> <sub><code>exploded-3d</code></sub><br/>
+      <sub>沿铜微鳍片追踪冷却液，抬升散热模组，观察数据如何从堆叠显存传至 GPU 裸片。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Animagraffs">@Animagraffs</a>（2.4M 订阅）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/bio-cellular-micro.webp" width="100%" alt="荧光显微镜细胞世界" /></a><br/>
-      <a href="styles/bio-cellular-micro/STYLE.md"><b>荧光显微镜细胞世界</b></a> <sub><code>bio-cellular-micro</code></sub><br/>
-      <sub>生物荧光景深视野下呈现细胞膜波动、纳米载体贴合与双螺旋结构。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/kurzgesagt-cosmos.webp" width="100%" alt="Kurzgesagt 高饱和扁平矢量宇宙科普" /></a><br/>
+      <a href="styles/kurzgesagt-cosmos/STYLE.md"><b>Kurzgesagt 高饱和扁平矢量宇宙科普</b></a> <sub><code>kurzgesagt-cosmos</code></sub><br/>
+      <sub>一场海上探险，追着一束白光穿过晶体，看它如何分成满天彩虹。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@kurzgesagt">@kurzgesagt</a>（25.9M 订阅）</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/engineering-blueprint.webp" width="100%" alt="普鲁士蓝机械工程剖面" /></a><br/>
-      <a href="styles/engineering-blueprint/STYLE.md"><b>普鲁士蓝机械工程剖面</b></a> <sub><code>engineering-blueprint</code></sub><br/>
-      <sub>经典蓝图制图规范，动态演示涡扇气流场、行星齿轮啮合与公差标注。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/bio-cellular-micro.webp" width="100%" alt="三维医学解剖与细胞剖面" /></a><br/>
+      <a href="styles/bio-cellular-micro/STYLE.md"><b>三维医学解剖与细胞剖面</b></a> <sub><code>bio-cellular-micro</code></sub><br/>
+      <sub>从湿润的器官表面深入腺泡细胞，沿导管追踪分泌物流向。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@nucleusmedicalmedia">@nucleusmedicalmedia</a>（6.91M 订阅）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/wealth-scale-skyscraper.webp" width="100%" alt="百万与十亿美元的三维尺度" /></a><br/>
       <a href="styles/wealth-scale-skyscraper/STYLE.md"><b>百万与十亿美元的三维尺度</b></a> <sub><code>wealth-scale-skyscraper</code></sub><br/>
-      <sub>纸页裂开后，镜头从广场上的百万美元金块一路升至穿云的十亿美元高塔。</sub>
+      <sub>从一块代表百万美元的金色立方体出发，看一千块如何叠成高楼。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@MetaBallStudios">@MetaBallStudios</a>（1.98M 订阅）</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/submarine-depth-descent.webp" width="100%" alt="马里亚纳万米深海下潜" /></a><br/>
-      <a href="styles/submarine-depth-descent/STYLE.md"><b>马里亚纳万米深海下潜</b></a> <sub><code>submarine-depth-descent</code></sub><br/>
-      <sub>跟随深潜器穿越暮光层，用深度带与压差表读出万米深渊。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/dopamine-brain-spike.webp" width="100%" alt="多巴胺与奖赏通路" /></a><br/>
+      <a href="styles/dopamine-brain-spike/STYLE.md"><b>多巴胺与奖赏通路</b></a> <sub><code>dopamine-brain-spike</code></sub><br/>
+      <sub>跟随多巴胺穿过突触间隙，再对照尖峰与缓升两条示意曲线。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Alilamedicalmedia">@Alilamedicalmedia</a>（1.6M 订阅）</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/jet-flight-corridor.webp" width="100%" alt="高原禁飞区三维地形剖面" /></a><br/>
-      <a href="styles/jet-flight-corridor/STYLE.md"><b>高原禁飞区三维地形剖面</b></a> <sub><code>jet-flight-corridor</code></sub><br/>
-      <sub>斜视地形沙盘转为侧面剖视，用两条航线呈现高山与绕飞通道的净空差异。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/clean-vector-explainer.webp" width="100%" alt="极简矢量视觉科普" /></a><br/>
+      <a href="styles/clean-vector-explainer/STYLE.md"><b>极简矢量视觉科普</b></a> <sub><code>clean-vector-explainer</code></sub><br/>
+      <sub>小人奋力推动巨型开关，彩色信号沿着每天晨跑的路线，逐渐连成习惯回路。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@simplyanimatedvisuals">@simplyanimatedvisuals</a>（120K 订阅）</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/dopamine-brain-spike.webp" width="100%" alt="多巴胺暴涨与基线崩塌机制" /></a><br/>
-      <a href="styles/dopamine-brain-spike/STYLE.md"><b>多巴胺暴涨与基线崩塌机制</b></a> <sub><code>dopamine-brain-spike</code></sub><br/>
-      <sub>跟随一道神经脉冲穿过突触间隙，在同一坐标系里对照两种奖赏曲线。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/motorsport-crash-replay.webp" width="100%" alt="赛车事故三维复盘" /></a><br/>
+      <a href="styles/motorsport-crash-replay/STYLE.md"><b>赛车事故三维复盘</b></a> <sub><code>motorsport-crash-replay</code></sub><br/>
+      <sub>跟随尾流冲进倾斜的组合弯，定格两车车轮接触的瞬间。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@3dcrash">@3dcrash</a>（33K 订阅）</sub>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/heritage-architecture-walk.webp" width="100%" alt="古迹建筑三维漫游" /></a><br/>
+      <a href="styles/heritage-architecture-walk/STYLE.md"><b>古迹建筑三维漫游</b></a> <sub><code>heritage-architecture-walk</code></sub><br/>
+      <sub>从陶瓦屋顶俯瞰古罗马广场，沿石柱走进大理石拱廊，看木屋架逐榀升起。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@historyin3d">@historyin3d</a>（110K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/amerra-medical-3d.webp" width="100%" alt="Amerra 医疗三维器官与药理剖视" /></a><br/>
+      <a href="styles/amerra-medical-3d/STYLE.md"><b>Amerra 医疗三维器官与药理剖视</b></a> <sub><code>amerra-medical-3d</code></sub><br/>
+      <sub>从半透明鼻腔剖面一路跟随雾滴，直至黏膜表面。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Amerra">@Amerra</a>（389K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/ancient-athens-3d.webp" width="100%" alt="古雅典与经典神庙纯 3D 建筑漫游" /></a><br/>
+      <a href="styles/ancient-athens-3d/STYLE.md"><b>古雅典与经典神庙纯 3D 建筑漫游</b></a> <sub><code>ancient-athens-3d</code></sub><br/>
+      <sub>掠过大理石瓦顶，仰望彩绘山墙，再穿过幽暗柱厅，望向门外的日光。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@AncientAthens3D">@AncientAthens3D</a>（28K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/astrum-space-odyssey.webp" width="100%" alt="Astrum 深空行星渲染与航天科普" /></a><br/>
+      <a href="styles/astrum-space-odyssey/STYLE.md"><b>Astrum 深空行星渲染与航天科普</b></a> <sub><code>astrum-space-odyssey</code></sub><br/>
+      <sub>跟随旅行者一号掠过木星云带与土星环，飞入星际空间。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@astrumspace">@astrumspace</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/cellular-bio-3d.webp" width="100%" alt="微距三维细胞与分子生命世界" /></a><br/>
+      <a href="styles/cellular-bio-3d/STYLE.md"><b>微距三维细胞与分子生命世界</b></a> <sub><code>cellular-bio-3d</code></sub><br/>
+      <sub>从毛细血管穿入半透明细胞，沿线粒体内膜追踪旋转的分子马达。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@corticalstudios">@corticalstudios</a>（119K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/crash-physics-3d.webp" width="100%" alt="三维车辆动力学与碰撞仿真演练" /></a><br/>
+      <a href="styles/crash-physics-3d/STYLE.md"><b>三维车辆动力学与碰撞仿真演练</b></a> <sub><code>crash-physics-3d</code></sub><br/>
+      <sub>跟随亮黄色跑车冲入隧道，慢放车头擦撞护栏后偏转的瞬间。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@need1228">@need1228</a>（20K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/evolution-agent-blobs.webp" width="100%" alt="进化智能体斑点模拟" /></a><br/>
+      <a href="styles/evolution-agent-blobs/STYLE.md"><b>进化智能体斑点模拟</b></a> <sub><code>evolution-agent-blobs</code></sub><br/>
+      <sub>从两只小斑点争抢午餐开始，看一次争斗的代价如何改变五十代种群。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@PrimerBlobs">@PrimerBlobs</a>（1.94M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/hoog-3d-monolith.webp" width="100%" alt="Hoog 电影感纯三维模型科普重构" /></a><br/>
+      <a href="styles/hoog-3d-monolith/STYLE.md"><b>Hoog 电影感纯三维模型科普重构</b></a> <sub><code>hoog-3d-monolith</code></sub><br/>
+      <sub>货船驶近低桥，四组配重同步下沉，桥面升至桅杆上方。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Hoog">@Hoog</a>（1.1M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/lesics-engineering-3d.webp" width="100%" alt="Lesics 高精密三维电机与物理拆解" /></a><br/>
+      <a href="styles/lesics-engineering-3d/STYLE.md"><b>Lesics 高精密三维电机与物理拆解</b></a> <sub><code>lesics-engineering-3d</code></sub><br/>
+      <sub>沿轴拆开电机，观察线圈电流如何带动风扇旋转。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Lesics">@Lesics</a>（6.5M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/science-scale-journeys.webp" width="100%" alt="前沿科学飞跃与星际尺度三维演进" /></a><br/>
+      <a href="styles/science-scale-journeys/STYLE.md"><b>前沿科学飞跃与星际尺度三维演进</b></a> <sub><code>science-scale-journeys</code></sub><br/>
+      <sub>贴近云海中的银色科考飞机，再从太阳边缘的日珥拉远，直至可观测宇宙。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@ScienceTime24">@ScienceTime24</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/pharma-moa-whiteboard.webp" width="100%" alt="药理作用机制白板" /></a><br/>
+      <a href="styles/pharma-moa-whiteboard/STYLE.md"><b>药理作用机制白板</b></a> <sub><code>pharma-moa-whiteboard</code></sub><br/>
+      <sub>跟着白板笔，从胃部剖面追到法莫替丁作用的受体。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@SpeedPharmacology">@SpeedPharmacology</a>（933K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/machine-cutaway-3d.webp" width="100%" alt="机械剖视三维拆解" /></a><br/>
+      <a href="styles/machine-cutaway-3d/STYLE.md"><b>机械剖视三维拆解</b></a> <sub><code>machine-cutaway-3d</code></sub><br/>
+      <sub>从整机追到运动部件，剖开外壳看清原理，再回到现场看它如何做功。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@JaredOwen">@JaredOwen</a>（4.45M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/engineering-force-diagram.webp" width="100%" alt="工程受力图解" /></a><br/>
+      <a href="styles/engineering-force-diagram/STYLE.md"><b>工程受力图解</b></a> <sub><code>engineering-force-diagram</code></sub><br/>
+      <sub>跟随流线穿过渐缩弯管，用剖面、压力箭头和公式看懂水流的变化。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@TheEfficientEngineer">@TheEfficientEngineer</a>（1.52M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/civic-infra-exploded.webp" width="100%" alt="市政基础设施爆炸分解动画" /></a><br/>
+      <a href="styles/civic-infra-exploded/STYLE.md"><b>市政基础设施爆炸分解动画</b></a> <sub><code>civic-infra-exploded</code></sub><br/>
+      <sub>抬起街区、逐层拆开海缆，跟随一道光穿越大西洋。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@explodedworks">@explodedworks</a>（34K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/structural-load-sketch.webp" width="100%" alt="建筑结构受力简图课堂" /></a><br/>
+      <a href="styles/structural-load-sketch/STYLE.md"><b>建筑结构受力简图课堂</b></a> <sub><code>structural-load-sketch</code></sub><br/>
+      <sub>从混凝土剖面的受力箭头读到弯矩图，再转动三维切片看清荷载如何传递。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@StructuresExplained">@StructuresExplained</a>（46K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/industrial-flow-cutaway.webp" width="100%" alt="工业流程剖视动画" /></a><br/>
+      <a href="styles/industrial-flow-cutaway/STYLE.md"><b>工业流程剖视动画</b></a> <sub><code>industrial-flow-cutaway</code></sub><br/>
+      <sub>剖开银色塔身，沿管线和塔盘追踪原料如何变成一杯琥珀色馏分。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Jaescompany">@Jaescompany</a>（263K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/nautical-diagram-cutaway.webp" width="100%" alt="航海工程矢量剖视图解" /></a><br/>
+      <a href="styles/nautical-diagram-cutaway/STYLE.md"><b>航海工程矢量剖视图解</b></a> <sub><code>nautical-diagram-cutaway</code></sub><br/>
+      <sub>从俯视图切到水线下的剖面，看小小的侧船体如何帮三体船回正。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@CasualNavigation">@CasualNavigation</a>（634K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/anatomy-orbit-tutorial.webp" width="100%" alt="三维解剖环绕教程" /></a><br/>
+      <a href="styles/anatomy-orbit-tutorial/STYLE.md"><b>三维解剖环绕教程</b></a> <sub><code>anatomy-orbit-tutorial</code></sub><br/>
+      <sub>环绕观察肩部解剖模型，沿金色高亮肌束追踪每块肌肉从肩胛骨到肱骨的走向。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Anatomyzone">@Anatomyzone</a>（1.4M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/organ-physiology-anim.webp" width="100%" alt="清晰解剖结构与生理过程演示" /></a><br/>
+      <a href="styles/organ-physiology-anim/STYLE.md"><b>清晰解剖结构与生理过程演示</b></a> <sub><code>organ-physiology-anim</code></sub><br/>
+      <sub>从血管横切面里的红细胞到分层的血液样本，再沿小腿静脉观察瓣膜如何闭合。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@AniMedical-Animations">@AniMedical-Animations</a>（77K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/clinical-procedure-3d.webp" width="100%" alt="临床手术／分娩流程 3D" /></a><br/>
+      <a href="styles/clinical-procedure-3d/STYLE.md"><b>临床手术／分娩流程 3D</b></a> <sub><code>clinical-procedure-3d</code></sub><br/>
+      <sub>从切口到缝合，用手术特写和四段时间轴讲清剖宫产的过程。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@RMHAnimations">@RMHAnimations</a>（110K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/cosmos-ambient-odyssey.webp" width="100%" alt="氛围宇宙漫游片" /></a><br/>
+      <a href="styles/cosmos-ambient-odyssey/STYLE.md"><b>氛围宇宙漫游片</b></a> <sub><code>cosmos-ambient-odyssey</code></sub><br/>
+      <sub>穿过旋涡星系，沿着纤维状结构掠过宇宙空洞，再拉远至可观测宇宙的边界。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@SEA">@SEA</a>（783K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/speculative-ship-systems.webp" width="100%" alt="科幻舰体系统剖视" /></a><br/>
+      <a href="styles/speculative-ship-systems/STYLE.md"><b>科幻舰体系统剖视</b></a> <sub><code>speculative-ship-systems</code></sub><br/>
+      <sub>环绕星舰，揭开装甲，追踪一道能量脉冲从核心穿过线圈、点亮尾焰的全过程。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Spacedock">@Spacedock</a>（480K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/canon-ship-turntable.webp" width="100%" alt="影视舰船美学转台拆解" /></a><br/>
+      <a href="styles/canon-ship-turntable/STYLE.md"><b>影视舰船美学转台拆解</b></a> <sub><code>canon-ship-turntable</code></sub><br/>
+      <sub>环绕一艘漆面斑驳的货运飞船，钻到船腹下，量一量高脚起落架给货舱留了多少空间。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@ECHenry">@ECHenry</a>（246K 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/globaldata-3d-scale.webp" width="100%" alt="纯黑摄影棚级 3D 尺度排队对比" /></a><br/>
+      <a href="styles/globaldata-3d-scale/STYLE.md"><b>纯黑摄影棚级 3D 尺度排队对比</b></a> <sub><code>globaldata-3d-scale</code></sub><br/>
+      <sub>镜头沿深灰摄影棚地面横移，从土卫七到木卫三，逐一对比天体直径。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@globaldata1">@globaldata1</a>（804K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/nasa-cosmos-sim.webp" width="100%" alt="NASA 科学级天体与轨道三维仿真" /></a><br/>
+      <a href="styles/nasa-cosmos-sim/STYLE.md"><b>NASA 科学级天体与轨道三维仿真</b></a> <sub><code>nasa-cosmos-sim</code></sub><br/>
+      <sub>从轨道望远镜出发，追踪黑洞引力如何弯折吸积盘的光。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@NASAGoddard">@NASAGoddard</a>（1.72M 订阅）</sub>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -747,75 +1062,68 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/mit-chalkboard-pro.webp" width="100%" alt="大学课堂满版彩色粉笔课" /></a><br/>
-      <a href="styles/mit-chalkboard-pro/STYLE.md"><b>大学课堂满版彩色粉笔课</b></a> <sub><code>mit-chalkboard-pro</code></sub><br/>
-      <sub>带木质粉笔槽的墨绿黑板，铺满多色公式推导、阴影球体与受力矢量。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/rsa-whiteboard-story.webp" width="100%" alt="四格手绘视觉笔记" /></a><br/>
-      <a href="styles/rsa-whiteboard-story/STYLE.md"><b>四格手绘视觉笔记</b></a> <sub><code>rsa-whiteboard-story</code></sub><br/>
-      <sub>暖白画纸上的马克笔分镜连环画，串联角色小品、飞轮结构与箭头脉络。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/mindmap-infinite-canvas.webp" width="100%" alt="无限画布知识图谱漫游" /></a><br/>
-      <a href="styles/mindmap-infinite-canvas/STYLE.md"><b>无限画布知识图谱漫游</b></a> <sub><code>mindmap-infinite-canvas</code></sub><br/>
-      <sub>在深色点阵画布上沿发光贝塞尔连线平滑漫游十三张多级知识卡片。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/book-3d-summary.webp" width="100%" alt="三维精装书翻页拆读" /></a><br/>
-      <a href="styles/book-3d-summary/STYLE.md"><b>三维精装书翻页拆读</b></a> <sub><code>book-3d-summary</code></sub><br/>
-      <sub>暖光书房中的烫金精装三维书籍开合运镜，配内页实时荧光划线与章节提炼。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/koe-obsidian-essay.webp" width="100%" alt="暗夜星盘与分形哲学随笔" /></a><br/>
-      <a href="styles/koe-obsidian-essay/STYLE.md"><b>暗夜星盘与分形哲学随笔</b></a> <sub><code>koe-obsidian-essay</code></sub><br/>
-      <sub>精密星盘几何圆环、透镜聚焦光束与六十三分支分形生长树。</sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/domino-chain-3d.webp" width="100%" alt="三维多米诺复利连锁" /></a><br/>
       <a href="styles/domino-chain-3d/STYLE.md"><b>三维多米诺复利连锁</b></a> <sub><code>domino-chain-3d</code></sub><br/>
-      <sub>二十二块象牙色石骨牌依次倾倒，一次轻推从沙地传到微缩城市上空。</sub>
+      <sub>钢珠撞倒五厘米高的第一块骨牌，连锁反应一路传到公园里高达一百零一米的第三十块。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Dominoeffectsimulation">@Dominoeffectsimulation</a>（1.86M 订阅）</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/life-in-4000-weeks.webp" width="100%" alt="人生只有 4000 周视觉冲击格" /></a><br/>
-      <a href="styles/life-in-4000-weeks/STYLE.md"><b>人生只有 4000 周视觉冲击格</b></a> <sub><code>life-in-4000-weeks</code></sub><br/>
-      <sub>四千块纸砖卷起一道浪，第 1560 周从纸面升起，落下一道金色方块的影子。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/monk-mode-6months.webp" width="100%" alt="闭关 6 个月深度重塑轨迹" /></a><br/>
-      <a href="styles/monk-mode-6months/STYLE.md"><b>闭关 6 个月深度重塑轨迹</b></a> <sub><code>monk-mode-6months</code></sub><br/>
-      <sub>十二道干扰环收束为三项每日行动，再由重复的动作绘出六个月的轨迹。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/hormozi-value-equation.webp" width="100%" alt="高价值产品四维公式推演" /></a><br/>
-      <a href="styles/hormozi-value-equation/STYLE.md"><b>高价值产品四维公式推演</b></a> <sub><code>hormozi-value-equation</code></sub><br/>
-      <sub>拨动四个报价因子，看动态分式如何将示例感知价值指数推至一百倍。</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/ikigai-four-circles.webp" width="100%" alt="人生意义四圆交汇模型" /></a><br/>
-      <a href="styles/ikigai-four-circles/STYLE.md"><b>人生意义四圆交汇模型</b></a> <sub><code>ikigai-four-circles</code></sub><br/>
-      <sub>四枚光学透镜渐次合焦，映出一家社区自行车工坊。</sub>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/pareto-80-20-lever.webp" width="100%" alt="二八定律非对称杠杆模型" /></a><br/>
       <a href="styles/pareto-80-20-lever/STYLE.md"><b>二八定律非对称杠杆模型</b></a> <sub><code>pareto-80-20-lever</code></sub><br/>
-      <sub>四枚灰砝码压不动短杆，一颗金球沿长臂滚动，将玄武岩巨石托起。</sub>
+      <sub>四枚铁砝码，一颗金球。用长臂杠杆演示为什么少数任务能带来大部分成果。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@BetterThanYesterday">@BetterThanYesterday</a>（2.62M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/desktop-stickman-studio.webp" width="100%" alt="桌面交互火柴人剧场" /></a><br/>
+      <a href="styles/desktop-stickman-studio/STYLE.md"><b>桌面交互火柴人剧场</b></a> <sub><code>desktop-stickman-studio</code></sub><br/>
+      <sub>火柴人从工具栏拽下选框，反手框住了追着它跑的光标。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@alanbecker">@alanbecker</a>（30M 订阅）</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/habit-plateau-valley.webp" width="100%" alt="习惯复利的潜伏期与引爆点" /></a><br/>
-      <a href="styles/habit-plateau-valley/STYLE.md"><b>习惯复利的潜伏期与引爆点</b></a> <sub><code>habit-plateau-valley</code></sub><br/>
-      <sub>沿练习曲线穿过预期线下方的低谷，直到积累显现。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/mindset-minimal-ink.webp" width="100%" alt="极简思维哲理动画" /></a><br/>
+      <a href="styles/mindset-minimal-ink/STYLE.md"><b>极简思维哲理动画</b></a> <sub><code>mindset-minimal-ink</code></sub><br/>
+      <sub>一声提示音，忘了读到哪一行。跟着一只红铃铛，找回专注。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@abettermind">@abettermind</a>（250K 订阅）</sub>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/stick-qa-history.webp" width="100%" alt="火柴人一问一答史" /></a><br/>
+      <a href="styles/stick-qa-history/STYLE.md"><b>火柴人一问一答史</b></a> <sub><code>stick-qa-history</code></sub><br/>
+      <sub>美国人想买个港口，法国却把整片路易斯安那领地摆上了谈判桌。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@HistoryMatters">@HistoryMatters</a>（1.92M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/illustrated-civilization-story.webp" width="100%" alt="深色网格手绘插画与历史幽默叙事" /></a><br/>
+      <a href="styles/illustrated-civilization-story/STYLE.md"><b>深色网格手绘插画与历史幽默叙事</b></a> <sub><code>illustrated-civilization-story</code></sub><br/>
+      <sub>挑起的眉毛、黏土上的印痕，还有印度河文明留下的一道难题。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@OddCompass">@OddCompass</a>（412K 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/domain-knowledge-poster.webp" width="100%" alt="学科全景知识海报" /></a><br/>
+      <a href="styles/domain-knowledge-poster/STYLE.md"><b>学科全景知识海报</b></a> <sub><code>domain-knowledge-poster</code></sub><br/>
+      <sub>从一颗下落的苹果，到弯曲的时空和一束光，沿手绘地图看懂物理学的三个分支。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@DomainofScience">@DomainofScience</a>（1.67M 订阅）</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/cgpgrey-stick-logic.webp" width="100%" alt="CGP Grey 极简黑白火柴人逻辑动画" /></a><br/>
+      <a href="styles/cgpgrey-stick-logic/STYLE.md"><b>CGP Grey 极简黑白火柴人逻辑动画</b></a> <sub><code>cgpgrey-stick-logic</code></sub><br/>
+      <sub>九名海盗，三位候选人，只有一顶船长帽。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@CGPGrey">@CGPGrey</a>（6.7M 订阅）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/schooloflife-vintage-collage.webp" width="100%" alt="人生学校复古黄色纸面拼贴哲学风" /></a><br/>
+      <a href="styles/schooloflife-vintage-collage/STYLE.md"><b>人生学校复古黄色纸面拼贴哲学风</b></a> <sub><code>schooloflife-vintage-collage</code></sub><br/>
+      <sub>六张剪纸肖像，两个沉默的人，一张反复跳针的唱片。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@theschooloflifetv">@theschooloflifetv</a>（9.82M 订阅）</sub>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -839,18 +1147,6 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
       <sub>流体片元着色器从有机湍流平滑收敛为双源相干波纹，配大字视觉标题。</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/papercraft-diorama.webp" width="100%" alt="多层剪纸定格微缩剧场" /></a><br/>
-      <a href="styles/papercraft-diorama/STYLE.md"><b>多层剪纸定格微缩剧场</b></a> <sub><code>papercraft-diorama</code></sub><br/>
-      <sub>六层彩色卡纸叠加柔和景深投影，以 12 帧定格质感演绎折纸航行。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/pixel-arcade-8bit.webp" width="100%" alt="像素风闯关科普短片" /></a><br/>
-      <a href="styles/pixel-arcade-8bit/STYLE.md"><b>像素风闯关科普短片</b></a> <sub><code>pixel-arcade-8bit</code></sub><br/>
-      <sub>复古 16-Bit 横版像素关卡，用角色闯关与数值条趣味拆解技术难题。</sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/swiss-kinetic.webp" width="100%" alt="瑞士国际主义网格排印" /></a><br/>
       <a href="styles/swiss-kinetic/STYLE.md"><b>瑞士国际主义网格排印</b></a> <sub><code>swiss-kinetic</code></sub><br/>
       <sub>外露模块化网格线、国际橙色块与反向滑动的无衬线大字海报。</sub>
@@ -863,33 +1159,23 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
       <sub>明黄与碳黑斜切构图，融合切角工业字体、矩阵扫描与色差转场。</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/sports-telestrator.webp" width="100%" alt="绿茵赛场定格战术板" /></a><br/>
-      <a href="styles/sports-telestrator/STYLE.md"><b>绿茵赛场定格战术板</b></a> <sub><code>sports-telestrator</code></sub><br/>
-      <sub>球场攻防跑位一键定格，叠加聚光灯圆锥、跑位虚线与传球空当三角。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/liquid-glass-manifesto.webp" width="100%" alt="液态毛玻璃与衬线宣言大片" /></a><br/>
       <a href="styles/liquid-glass-manifesto/STYLE.md"><b>液态毛玻璃与衬线宣言大片</b></a> <sub><code>liquid-glass-manifesto</code></sub><br/>
       <sub>三枚旋转的光学镜片映照悬挂的绯红与钴蓝双球，时而相合，时而分离。</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/vhs-analog-nostalgia.webp" width="100%" alt="90年代磁带DV复古纪实" /></a><br/>
-      <a href="styles/vhs-analog-nostalgia/STYLE.md"><b>90年代磁带DV复古纪实</b></a> <sub><code>vhs-analog-nostalgia</code></sub><br/>
-      <sub>从软盘到渐熄的显像管，一卷家庭录像带记录同一张书桌上的九十年代。</sub>
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/mixed-media-zine.webp" width="100%" alt="拼贴杂志与网点街头视觉" /></a><br/>
-      <a href="styles/mixed-media-zine/STYLE.md"><b>拼贴杂志与网点街头视觉</b></a> <sub><code>mixed-media-zine</code></sub><br/>
-      <sub>铅笔画的灵缇犬跑过两道套色，黎明前跃上街头的演出海报。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/teded-editorial-cutout.webp" width="100%" alt="TED-Ed 艺术感扁平插画与纸艺剧场" /></a><br/>
+      <a href="styles/teded-editorial-cutout/STYLE.md"><b>TED-Ed 艺术感扁平插画与纸艺剧场</b></a> <sub><code>teded-editorial-cutout</code></sub><br/>
+      <sub>一阵风把蒲公英的白绒毛撑成了小旅客的降落伞。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@TEDEd">@TEDEd</a>（21M 订阅）</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/neon-noir-timeline.webp" width="100%" alt="暗夜霓虹光影编年史" /></a><br/>
-      <a href="styles/neon-noir-timeline/STYLE.md"><b>暗夜霓虹光影编年史</b></a> <sub><code>neon-noir-timeline</code></sub><br/>
-      <sub>沿着雨夜里的五份铁路证物，拼出九号站台最后一班车的时间线。</sub>
+      <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/sports-telestrator.webp" width="100%" alt="绿茵赛场定格战术板" /></a><br/>
+      <a href="styles/sports-telestrator/STYLE.md"><b>绿茵赛场定格战术板</b></a> <sub><code>sports-telestrator</code></sub><br/>
+      <sub>边锋拉开防线，定格画出传球线路，再回到实战看空当如何形成。</sub><br/>
+      <sub>视觉对标 <a href="https://www.youtube.com/@Tifo">@Tifo</a>（1.83M 订阅）</sub>
     </td>
   </tr>
 </table>
@@ -910,7 +1196,7 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
 <details open>
 <summary><b>它和 AI 视频大模型（Sora/可灵）或手写 Remotion/Manim 有什么区别？</b></summary>
 
-**AI 视频模型**遇到价格数字、代码图表与中英排版极易乱码且抽卡昂贵；**Remotion / Manim** 需要从零手写大量脚手架。**`explainer-video`** 直接为 Agent 预置 100 座艺术指导级三维与社论动效世界，自带 `readcheck` 防遮挡质检——文字锐利精准，改词秒级重渲。
+**AI 视频模型**遇到价格数字、代码图表与中英排版极易乱码且抽卡昂贵；**Remotion / Manim** 需要从零手写大量脚手架。**`explainer-video`** 直接为 Agent 预置 132 座艺术指导级三维与社论动效世界，自带 `readcheck` 防遮挡质检——文字锐利精准，改词秒级重渲。
 
 </details>
 
@@ -931,7 +1217,7 @@ ACESFilmic 电影色调映射、真实落地软阴影、光学玻璃折射与纸
 <details>
 <summary><b>横屏 16:9 和竖屏 9:16 都原生支持吗？</b></summary>
 
-全部 100 款模板均通过 `16:9`（1920×1080）与 `9:16`（1080×1920）双画幅自动化边界与碰撞检测，绝非简单居中裁切。
+全部 132 款模板均支持 `16:9`（1920×1080）和 `9:16`（1080×1920）。`readcheck` 会自动检查两种画幅的文字越界和重叠问题。
 
 </details>
 

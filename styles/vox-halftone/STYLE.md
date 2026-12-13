@@ -1,60 +1,43 @@
-# 06 · Vox Torn-Paper & Highlighter Desk (`vox-halftone`)
+# Vox Documentary Editorial & Relief Map
+## Vox 深度新闻地形图与批注画风
 
-## Visual DNA & Editorial Purpose
-Inspired by golden-era investigative newsroom explainers, `vox-halftone` transforms dry unit economics,
-hidden pricing mechanisms, and policy breakdowns into a tactile physical desk investigation.
-Instead of sterile dark-mode SaaS widgets, every visual claim lands as a ripped newsprint clipping,
-a perforated boarding stub, a technical blueprint cutaway, or a fluorescent chisel-tip marker stroke
-over warm cotton paper.
+**Why Vancouver Builds Up** follows a single idea across five scales. A mountain range and an inlet constrain the city. The camera finds a peninsula, a waterfront tower, its street frontage and finally an architectural connection across the Pacific. The reference channel is [Vox](https://www.youtube.com/@Vox) and the editorial benchmark is [Vancouverism, explained](https://www.youtube.com/watch?v=tFHOzuW8Fio).
 
-## Assigned Palette & Surface Materiality
-- **Warm Newsprint (`#F4EFE2`)**:
-  Primary tactile paper surface rendered via `drawPaperBackground` with cotton fibers and drafting rules.
-- **Press Ink (`#171717`)**:
-  Heavy editorial serif headlines, fuselage linework, barcode bars, and monospace receipt typography.
-- **Chisel Highlighter (`#FFE600`)**:
-  Live progressive marker sweeps (`drawHighlighter`) calling attention to key numbers and margin inversions.
-- **Editorial Crimson (`#E11D48`)**:
-  Loss-leader rubber stamps (`drawStamp`), negative fare indicators, and urgent margin callouts.
-- **Blueprint Cobalt (`#2563EB`)**:
-  Technical caliper dimensions, aircraft cutaway annotations, and profitable ancillary stacks.
-- **Halftone Texture**:
-  `drawHalftoneDots` accents corners, diagram backdrops, and card drop-shadows for authentic print depth.
+## Shot design
 
-## Typography & Sound Direction
-- **Display Headline**: `Georgia, "Times New Roman", serif` (`weight: 900`, tight `-1.2px` tracking).
-- **Evidence & Stubs**: `ui-monospace, "SF Mono", Menlo, monospace` (`weight: 800`, uppercase).
-- **Caption Preset**: `"vox_paper"` torn paper strip with live yellow underline sweep.
-- **Cut Transition**: `"paper"` vertical sheet wipe across act boundaries (`[5.0, 10.0, 15.0]`).
-- **Audio Bed & Foley**: `"editorial_pulse"` BGM paired with `"paper"`, `"impact"`, `"highlighter"`, and `"stamp"`.
+| Seconds | Camera and subject | Graphic treatment |
+| --- | --- | --- |
+| 0–4.6 | Pitch up from an oblique view over the Strait of Georgia toward a plan view. Push into the downtown shoreline. | Elevation displaces the satellite image. A thin white leader connects the italic city name to a yellow locator. The print starts to dissolve in at 4.2 s. |
+| 4.6–9 | Settle over Stanley Park and the adjoining downtown grid. | Deepen the green park, then sweep yellow across the built-up area. Two black place tags point to the land. Set the water name in muted blue italic. |
+| 9–13.5 | Cut to a white-bordered waterfront photograph. Push toward the glass towers. | Lift a circular enlargement off the same image. A translucent stroke follows the tower, then a solid yellow strip carries “Vancouverism.” |
+| 13.5–18.7 | Cut to the corresponding building form. Lower the camera and turn toward the shopfronts as the tower rises. | Warm windows, cool glass, terrace planting and passing cars give the model scale. Trace the slim tower first and the wider podium second. Both leaders follow projected 3D anchors. |
+| 18.7–24 | Pull the comparison out to the night side of Earth. Follow the arc from Hong Kong to Vancouver. | Hold the italic header above the route. Two finer arcs echo the main stroke. The lines represent design influence, with no traffic volumes implied. |
 
-## 4-Act Short Film Choreography (20 Seconds)
-1. **Act 0 · Cold Open Boarding Pass Slam (`0.0s–5.0s`)**
-   - A perforated torn airline boarding pass (`JFK -> MIA · $29 BASE FARE`) slams onto the halftone desk.
-   - Live `#FFE600` chisel highlighter sweeps across `$29 BASE FARE` at `t = 1.35s`.
-   - Crimson `LOSS LEADER` rubber stamp (`#E11D48`) slams onto the boarding stub with camera micro-shake.
-2. **Act 1 · Aircraft Fuselage Seat-Pitch Cutaway (`5.0s–10.0s`)**
-   - Virtual camera glides across an illustrated vector fuselage cross-section with oval cabin windows.
-   - Cobalt mechanical calipers animate seat-pitch compression from `34"` down to `28"`.
-   - Highlighted extra-density cabin rows reveal `+36 EXTRA REVENUE SEATS / PLANE`.
-3. **Act 2 · Spring-Stacked Ancillary Fee Tower (`10.0s–15.0s`)**
-   - Four ripped thermal fee receipts (`+$45 Carry-on`, `+$29 Seat`, `+$18 Boarding`, `+$14 Card Fee`)
-     cascade and stack via `springStagger`.
-   - An ink-black tally block counts up live to `+$106` (`3.6× THE ORIGINAL TICKET`).
-4. **Act 3 · Unit Economics Split Reveal (`15.0s–20.0s`)**
-   - Paired ripped ledger cards contrast `-$19` Base Ticket Loss against `+$64` Hidden Ancillary Engine.
-   - Locks up `NET OPERATING MARGIN: +$45 PURE PROFIT PER FLYER` with an `UNBUNDLED!` stamp.
+The stage runs **24 seconds at 30 fps**. Its chapter boundaries, English narration text, sound cues and `editorial_pulse` music selection are render metadata. The five scenes also read silently.
 
-## Dual-Aspect Layout Rules (`16:9` & `9:16`)
-- **Landscape (`1920×1080`)**:
-  Wide editorial desk composition; horizontal fuselage spans safe width; Act 2 places receipt stack left
-  and total meter right; Act 3 pairs ledger cards side-by-side above `y = 920`.
-- **Portrait (`1080×1920`)**:
-  Vertical magazine column layout; boarding pass scales cleanly to `safe.w`; Act 2 stacks meter beneath
-  receipts; Act 3 stacks ledger cards vertically above the `vox_paper` caption strip (`y < H - 330`).
-- Maintain `>= 1.55×` font-size vertical spacing and pass explicit `maxWidth` to every `stage.drawText`.
+## Color, light and type
 
-## Anti-Patterns (Strict Prohibitions)
-- **NEVER** render glowing neon gradients, `#070a12` dark backgrounds, or SaaS glassmorphism cards.
-- **NEVER** call `stage.drawCaptions` or `stage.drawChapterRail`.
-- **NEVER** use `Math.random()` or `Date.now()`—use `createRng(seed)` and `noise2D` exclusively.
+| Color | Use |
+| --- | --- |
+| `#183953` | Coastal water and cool shadows beneath the relief. Keep detail in the snow and the cloud-free forest canopy. |
+| `#E9DBBE` and `#8FB4B4` | Warm paper and sea ink. Coast bands, small parcels, fine hatching and a pair of soft fold shadows give the plate depth. |
+| `#231425` | Plum center tone in the studio gradient. Let the white photographic edge cast a broad shadow across it. |
+| `#FFDB26` | Locator, keyword strips and the leading Pacific arc. Reserve solid yellow for the current point of attention. |
+| `#131313` and `#FFFDF7` | High-contrast ink and paper for labels, leader outlines and inset borders. |
+
+Use Georgia italic with Times New Roman as fallback for the place name, water label and closing header. Set annotations in bold Helvetica Neue or Arial. Measure each term before painting its square-ended strip. Allow the strip to lead the word by several frames. Reserve rounded black tags for geographic names. Draw every line of type through `st.drawText` or `st.drawChip` to retain projected text bounds.
+
+## Camera and framing
+
+- In **1920 × 1080**, keep text within x 96–1824 and y 72–988. Offset the opening label to the left, lift the magnifier over the bridge and let the building labels flank the model.
+- In **1080 × 1920**, keep text within x 72–1008 and y 140–1700. Put the city name below its pin, reframe the photograph around the right bank of towers, stack the callouts above and below the building, and roll the globe to fit the whole arc.
+- The terrain renderer resolves occlusion along north–south scanlines. The architectural inset uses a Three.js orthographic camera. The night map and great-circle paths share a spherical projection. All cameras and reveals evaluate directly from stage time. Seed the paper and facade details once.
+- The gallery copies only the demo HTML. Four embedded JPEGs decode before the stage starts. The import map and runtime modules resolve locally. Keep the original credits with any exports.
+
+## Sources and interpretation
+
+- **Coast** · [EOxCloudless](https://cloudless.eox.at) by [EOX IT Services GmbH](https://eox.at) (Contains modified Copernicus Sentinel data 2016), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The regional mosaic is color graded, shaded and vertically exaggerated. The comparison map simplifies the shoreline and illustrates the street pattern. Its building footprints and district edges are schematic.
+- **Elevation** · [Mapzen Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/), accessed 2026-12-12. The local height field is resampled from Terrarium tiles. See [terrain data credits](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
+- **Photograph** · [Vancouver Skyline](https://commons.wikimedia.org/wiki/File:Vancouver_Skyline.jpg) by Rob Holland, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized, cropped and annotated for the inset.
+- **Night lights** · [NASA Earth Observatory, Black Marble 2016](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/). The flat color map is resampled, reprojected and tinted for the globe.
+- **Urban design** · The [City of Vancouver’s downtown public space history](https://council.vancouver.ca/20200609/documents/p1appA.pdf#page=12) describes the street-level podium and slim residential tower. [Metropolitics](https://metropolitics.org/Vancouverism-hybridisation-and.html) discusses Hong Kong’s influence among several sources. The model illustrates that building type without claiming to reconstruct a particular property.

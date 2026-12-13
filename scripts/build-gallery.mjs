@@ -6,7 +6,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { loadAllStyles, groupByStation } from "./build-catalog.mjs";
 import { LOCALES, SITE_PACKS } from "./i18n-packs.mjs";
 
@@ -146,6 +146,11 @@ export function buildGallerySite() {
   // 3b. Copy trailer HTML + web-optimized 24s MP4 into docs/trailer/
   const trailerOutDir = path.join(DOCS_DIR, "trailer");
   fs.mkdirSync(trailerOutDir, { recursive: true });
+  function writeTrailerIfChanged(name, bytes) {
+    const dest = path.join(trailerOutDir, name);
+    if (fs.existsSync(dest) && fs.readFileSync(dest).equals(bytes)) return;
+    fs.writeFileSync(dest, bytes);
+  }
   for (const tf of ["index.html", "finale-stage.html"]) {
     const tSrc = path.join(REPO_ROOT, "trailer", tf);
     if (fs.existsSync(tSrc)) {
@@ -154,12 +159,12 @@ export function buildGallerySite() {
         .replace(/from\s+(["'])\/core\/runtime\//g, "from $1../runtime/")
         .replace(/(["'])\/node_modules\/three\/build\/three\.module\.js\1/g, "$1../vendor/three.module.js$1")
         .replace(/(["'])\/node_modules\/three\/examples\/jsm\//g, "$1../vendor/jsm/");
-      fs.writeFileSync(path.join(trailerOutDir, tf), tHtml, "utf-8");
+      writeTrailerIfChanged(tf, Buffer.from(tHtml));
     }
   }
   const webTrailerMp4 = path.join(REPO_ROOT, "assets/social/launch-trailer-web.mp4");
   if (fs.existsSync(webTrailerMp4)) {
-    fs.copyFileSync(webTrailerMp4, path.join(trailerOutDir, "launch-trailer-16x9.mp4"));
+    writeTrailerIfChanged("launch-trailer-16x9.mp4", fs.readFileSync(webTrailerMp4));
   }
 
   // 4. Write SEO sitemap.xml & robots.txt
@@ -187,6 +192,8 @@ export function buildGallerySite() {
 }
 
 function buildGalleryHtml(styleCount) {
+  const title = "100+ YouTube 3D & Animation Styles in Pure Code | Explainer Video";
+  const description = "Replicate 100+ YouTube 3D & animation styles like Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO and Branch Education. Create 3D launches in pure code at $0 API cost.";
   const hreflangs = LOCALES.map((l) => {
     const url = l.code === "en" ? SITE_URL : `${SITE_URL}?lang=${l.code}`;
     return `  <link rel="alternate" hreflang="${l.htmlLang}" href="${url}" />`;
@@ -202,7 +209,12 @@ function buildGalleryHtml(styleCount) {
     license: "https://opensource.org/licenses/MIT",
     url: SITE_URL,
     codeRepository: "https://github.com/kaomei/explainer-video",
-    description: `${styleCount} code-driven 3D & motion-graphics explainer video styles for faceless YouTube creators and AI coding agents (Claude Code, Codex, Google Antigravity, Cursor). $0 API cost, native 16:9 & 9:16.`,
+    description,
+    featureList: [
+      `${styleCount} deterministic Three.js and Canvas templates for YouTube and developer launches`,
+      "Native 16:9 and 9:16 rendering at 1080p",
+      "Agent skill for Claude Code, Codex, Google Antigravity and Cursor",
+    ],
   });
 
   return `<!DOCTYPE html>
@@ -210,25 +222,25 @@ function buildGalleryHtml(styleCount) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Explainer Video — ${styleCount} Code-Driven 3D & Motion Styles for AI Agents</title>
+  <title>${title}</title>
   <link rel="icon" type="image/svg+xml" href="./logo.svg" />
   <link rel="canonical" href="${SITE_URL}" />
 ${hreflangs}
   <link rel="alternate" hreflang="x-default" href="${SITE_URL}" />
-  <meta name="description" content="${styleCount} open-source 3D & explainer video templates for faceless YouTube channels, SaaS launches, and AI coding agents (Claude Code, Codex, Antigravity, Cursor). $0 API cost, native 16:9 & 9:16." />
-  <meta name="keywords" content="explainer video, faceless youtube video generator, remotion alternative, manim alternative, claude code skill, codex skill, threejs video template, 3d product launch video, motion graphics in code" />
+  <meta name="description" content="${description}" />
+  <meta name="keywords" content="YouTube animation, 3D explainer, Vox style, Kurzgesagt style, Fern, 3Blue1Brown, LEMMiNO, Branch Education, Three.js, Canvas, 3D product launch, Claude Code skill, Codex skill" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Explainer Video" />
-  <meta property="og:title" content="Explainer Video — ${styleCount} Pure-Code 3D & Explainer Styles for AI Agents" />
-  <meta property="og:description" content="Turn one prompt into a 1080p 3D launch film or faceless YouTube explainer. $0 image/video API cost. Native 16:9 & 9:16." />
+  <meta property="og:title" content="${title}" />
+  <meta property="og:description" content="${description}" />
   <meta property="og:url" content="${SITE_URL}" />
   <meta property="og:image" content="${SITE_URL}og-cover.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@CrazyKaomei" />
-  <meta name="twitter:title" content="Explainer Video — ${styleCount} Pure-Code 3D & Explainer Styles" />
-  <meta name="twitter:description" content="Send your AI coding agent one message — get back a finished 1080p 3D or explainer video at $0 API cost." />
+  <meta name="twitter:title" content="${title}" />
+  <meta name="twitter:description" content="${description}" />
   <meta name="twitter:image" content="${SITE_URL}og-cover.png" />
   <script type="application/ld+json">${jsonLd}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -824,6 +836,20 @@ ${hreflangs}
       display: block;
       transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     }
+    .thumb-title {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 8%;
+      color: #fafafa;
+      background: radial-gradient(ellipse at 90% 0%, color-mix(in srgb, var(--accent) 32%, transparent), transparent 75%), #111116;
+      font-size: clamp(15px, 1.5vw, 22px);
+      font-weight: 600;
+      line-height: 1.2;
+      text-align: center;
+      text-wrap: balance;
+    }
     .bezel-card:hover .thumb img { transform: scale(1.02); }
     .play-overlay {
       position: absolute;
@@ -898,6 +924,28 @@ ${hreflangs}
       overflow: hidden;
       text-overflow: ellipsis;
     }
+    .benchmark-badge {
+      align-self: flex-start;
+      max-width: 100%;
+      margin-top: 4px;
+      padding: 5px 9px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--fg-secondary);
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+    .benchmark-badge:hover, .benchmark-badge:focus-visible {
+      color: var(--fg);
+      border-color: var(--border-hover);
+    }
+    .benchmark-badge.dev-origin-badge {
+      opacity: 0.78;
+      cursor: default;
+    }
 
     @media (max-width: 1180px) {
       .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -927,6 +975,7 @@ ${hreflangs}
       .side-nav::-webkit-scrollbar { display: none; }
       .side-link {
         width: auto;
+        flex-shrink: 0;
         min-height: 34px;
         padding: 0 12px;
         border: 1px solid var(--border);
@@ -1059,6 +1108,19 @@ ${hreflangs}
       line-height: 1.65;
       white-space: pre-wrap;
     }
+    .dialog-benchmark {
+      padding: 10px 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--fg-secondary);
+      overflow-wrap: anywhere;
+    }
+    .dialog-benchmark a {
+      color: var(--fg);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
     .dialog-footer {
       padding: 12px 16px;
       border-top: 1px solid var(--border);
@@ -1121,10 +1183,10 @@ ${hreflangs}
       <div class="hero-copy">
         <div class="status-pill">
           <span class="status-dot"></span>
-          <span id="hero-pill"></span>
+          <span id="hero-pill">${SITE_PACKS.en.pill}</span>
         </div>
-        <h1 id="hero-h1"></h1>
-        <p class="hero-desc" id="hero-desc"></p>
+        <h1 id="hero-h1">${SITE_PACKS.en.h1}</h1>
+        <p class="hero-desc" id="hero-desc">${SITE_PACKS.en.desc}</p>
 
         <div class="quick-card">
           <div class="quick-tabs">
@@ -1230,6 +1292,7 @@ ${hreflangs}
         <video class="stage-video" id="m-video" controls playsinline></video>
         <pre class="stage-spec" id="m-spec-view"></pre>
       </div>
+      <section class="dialog-benchmark" id="m-benchmark" hidden></section>
       <div class="dialog-footer">
         <input class="prompt-field" id="m-prompt" type="text" spellcheck="false" />
         <button class="primary-btn" id="m-copy" type="button">Copy prompt</button>
@@ -1262,8 +1325,9 @@ ${hreflangs}
 
     const SHOWCASE_IDS = [
       "trailer",
+      "vox-halftone",
+      "kurzgesagt-cosmos",
       "wealth-scale-skyscraper",
-      "subscription-trap-leak",
       "macbook-3d-showcase",
     ];
 
@@ -1293,7 +1357,7 @@ ${hreflangs}
 
     const state = {
       lang: resolveInitialLang(),
-      station: "all",
+      station: DATA.stations.find((st) => "#" + st.id === window.location.hash)?.id || "all",
       query: "",
       quickTab: "agent",
       heroId: "trailer",
@@ -1388,6 +1452,32 @@ ${hreflangs}
       document.getElementById("hero-open-label").textContent = t.inspect;
     }
 
+    function benchmarkLink(url, label) {
+      const link = document.createElement("a");
+      link.href = url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = label;
+      return link;
+    }
+
+    function renderBenchmark(channel) {
+      const section = document.getElementById("m-benchmark");
+      section.replaceChildren();
+      section.hidden = !channel;
+      if (!channel) return;
+
+      const heading = document.createElement("strong");
+      heading.textContent = "Visual Benchmark";
+      const credit = benchmarkLink(channel.url, channel.name + " (" + channel.handle + ")");
+      section.append(heading, " · Inspired by ", credit);
+      // Some benchmarks cite the channel itself instead of a specific video.
+      if (channel.referenceVideo && channel.referenceVideo !== channel.url) {
+        const video = benchmarkLink(channel.referenceVideo, channel.referenceTitle || "Reference video");
+        section.append(document.createElement("br"), "▶ ", video);
+      }
+    }
+
     function render() {
       const t = T();
       const zh = isZh();
@@ -1412,53 +1502,68 @@ ${hreflangs}
       renderHeroPills();
       syncHeroStage();
 
-      // Spacious Sidebar Navigation
-      const featuredList = DATA.styles.filter((x) => x.featured).sort((a, b) => (a.featuredRank || 99) - (b.featuredRank || 99));
+      const featured = DATA.styles.filter((s) => s.featured);
+      const benchmarks = DATA.styles.filter((s) => s.benchmarkChannel);
+      const benchmarkLabel = "YouTube Benchmarks";
       const nav = document.getElementById("side-nav");
       nav.innerHTML = "";
 
-      if (featuredList.length > 0) {
-        const featLink = document.createElement("button");
-        featLink.type = "button";
-        featLink.className = "side-link" + (state.station === "featured" ? " active" : "");
-        featLink.innerHTML = \`<span class="side-label">\${t.featuredNav}</span><span class="side-count">\${featuredList.length}</span>\`;
-        featLink.onclick = () => { state.station = "featured"; render(); };
-        nav.appendChild(featLink);
+      function addFilter(id, label, count) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "side-link" + (state.station === id ? " active" : "");
+        button.setAttribute("aria-pressed", String(state.station === id));
+        button.innerHTML = '<span class="side-label"></span><span class="side-count"></span>';
+        button.querySelector(".side-label").textContent = label;
+        button.querySelector(".side-count").textContent = count;
+        button.onclick = () => { state.station = id; render(); };
+        nav.appendChild(button);
       }
 
-      const allLink = document.createElement("button");
-      allLink.type = "button";
-      allLink.className = "side-link" + (state.station === "all" ? " active" : "");
-      allLink.innerHTML = \`<span class="side-label">\${t.allNav}</span><span class="side-count">\${DATA.styles.length}</span>\`;
-      allLink.onclick = () => { state.station = "all"; render(); };
-      nav.appendChild(allLink);
+      if (featured.length) addFilter("featured", t.featuredNav, featured.length);
+      addFilter("all", t.allNav, DATA.styles.length);
+      addFilter("youtube", benchmarkLabel, benchmarks.length);
 
       const div = document.createElement("div");
       div.className = "side-divider";
       nav.appendChild(div);
 
-      DATA.stations.forEach((st) => {
-        const b = document.createElement("button");
-        b.type = "button";
-        b.className = "side-link" + (state.station === st.id ? " active" : "");
-        const label = (t.stations && t.stations[st.id]) || (zh ? st.titleZh : st.titleEn);
-        b.innerHTML = \`<span class="side-label">\${label}</span><span class="side-count">\${st.styles.length}</span>\`;
-        b.onclick = () => { state.station = st.id; render(); };
-        nav.appendChild(b);
-      });
+      const stationLabel = (st) => t.stations?.[st.id] || (zh ? st.titleZh : st.titleEn);
+      DATA.stations.forEach((st) => addFilter(st.id, stationLabel(st), st.styles.length));
+
+      const activeSt = DATA.stations.find((st) => st.id === state.station);
+      let selection = DATA.styles;
+      let title = t.allTitle;
+      if (state.station === "featured") {
+        selection = featured;
+        title = t.featuredTitle;
+      } else if (state.station === "youtube") {
+        selection = benchmarks;
+        title = benchmarkLabel;
+      } else if (activeSt) {
+        selection = DATA.styles.filter((s) => s.station === activeSt.id);
+        title = stationLabel(activeSt);
+      }
 
       const q = state.query.trim().toLowerCase();
-      const matched = DATA.styles
+      const channelQuery = q.replace(/^@/, "");
+      const matched = selection
         .filter((s) => {
-          if (state.station === "featured" && !s.featured) return false;
-          if (state.station !== "all" && state.station !== "featured" && s.station !== state.station) return false;
           if (!q) return true;
+          const channel = s.benchmarkChannel;
+          if (channel && [channel.name, channel.handle].some((v) => v.toLowerCase().includes(channelQuery))) return true;
+          if (q.startsWith("@")) return false;
           return [s.id, s.titleEn, s.titleZh, s.taglineEn, s.taglineZh, s.stationTitleEn, s.stationTitleZh, ...(s.tech || [])]
             .join(" ")
             .toLowerCase()
             .includes(q);
         })
         .sort((a, b) => {
+          if (state.station === "all") {
+            const ba = a.benchmarkChannel ? 0 : 1;
+            const bb = b.benchmarkChannel ? 0 : 1;
+            if (ba !== bb) return ba - bb;
+          }
           if (state.station === "all" || state.station === "featured") {
             const fa = a.featured ? (a.featuredRank || 50) : 999 + (a.order || 0);
             const fb = b.featured ? (b.featuredRank || 50) : 999 + (b.order || 0);
@@ -1467,12 +1572,7 @@ ${hreflangs}
           return (a.order || 0) - (b.order || 0);
         });
 
-      const activeSt = DATA.stations.find((x) => x.id === state.station);
-      document.getElementById("grid-title").textContent = state.station === "featured"
-        ? t.featuredTitle
-        : activeSt
-          ? ((t.stations && t.stations[activeSt.id]) || (zh ? activeSt.titleZh : activeSt.titleEn))
-          : t.allTitle;
+      document.getElementById("grid-title").textContent = title;
       document.getElementById("grid-sub").textContent = state.station === "featured" ? t.featuredSub : t.allSub;
       document.getElementById("grid-count").textContent = \`\${matched.length} \${t.countSuffix}\`;
 
@@ -1484,7 +1584,7 @@ ${hreflangs}
         card.className = "bezel-card";
         const imgHtml = s.hasCard
           ? \`<img src="./cards/\${s.id}.webp" alt="\${s.titleEn}" loading="lazy" />\`
-          : \`<div style="width:100%;height:100%;background:var(--bg-subtle)"></div>\`;
+          : '<div class="thumb-title"></div>';
         const durStr = \`0:\${String(s.duration || 20).padStart(2, "0")}\`;
 
         card.innerHTML = \`
@@ -1501,18 +1601,29 @@ ${hreflangs}
           <div class="card-info">
             <div class="card-row-1">
               <span class="card-name">\${zh ? s.titleZh : s.titleEn}</span>
-              <button class="card-action" type="button">Prompt</button>
             </div>
             <p class="card-summary">\${zh ? s.taglineZh : s.taglineEn}</p>
           </div>
         \`;
 
-        card.querySelector(".card-action").onclick = (ev) => {
-          ev.stopPropagation();
-          navigator.clipboard.writeText(promptFor(s));
-          ev.currentTarget.textContent = t.copied;
-          setTimeout(() => { ev.currentTarget.textContent = "Prompt"; }, 1200);
-        };
+        if (!s.hasCard) {
+          const cover = card.querySelector(".thumb-title");
+          cover.textContent = zh ? s.demoTitleZh : s.demoTitleEn;
+          cover.style.setProperty("--accent", s.palette[1]);
+        }
+        if (s.benchmarkChannel) {
+          const { url, handle, subscribersDisplay } = s.benchmarkChannel;
+          const subs = subscribersDisplay ? " · " + subscribersDisplay : "";
+          const badge = benchmarkLink(url, "▶ Inspired by " + handle + subs);
+          badge.className = "benchmark-badge";
+          badge.onclick = (event) => event.stopPropagation();
+          card.querySelector(".card-info").appendChild(badge);
+        } else {
+          const badge = document.createElement("span");
+          badge.className = "benchmark-badge dev-origin-badge";
+          badge.textContent = zh ? "✦ 开发者 / 发布原创模板" : "✦ Dev / Launch Original";
+          card.querySelector(".card-info").appendChild(badge);
+        }
         card.onclick = () => openModal(s);
         grid.appendChild(card);
       });
@@ -1577,11 +1688,11 @@ ${hreflangs}
       state.isTrailerModal = true;
       state.activeStyle = {
         id: "launch-trailer",
-        titleEn: "Official 24s Launch Trailer",
-        titleZh: "24 秒撕纸反转 × 黑洞引力透镜官方预告片",
-        demoTitleEn: "100 Pure-Code Motion Worlds",
-        demoTitleZh: "100 款纯代码动态影像引擎",
-        styleMd: "# Official 24s Launch Trailer\\n\\nPaper-tear hook -> 12 ACESFilmic 3D physical worlds -> 58-step relativistic Gargantua black-hole shader finale (-14 LUFS, 128 BPM Cm9).\\n\\nRender locally:\\n  npx github:kaomei/explainer-video trailer",
+        titleEn: "Official 100+ YouTube Styles Launch Trailer",
+        titleZh: "100+ YouTube 爆款频道纯代码复刻官方宣传片",
+        demoTitleEn: "${styleCount} Pure-Code Motion Worlds",
+        demoTitleZh: "${styleCount} 款纯代码动态影像引擎",
+        styleMd: "# Official 100+ YouTube Styles Launch Trailer\\n\\n40s studio-synced 102.86 BPM launch film: 3D Coverflow over 100+ waterfall -> interactive YouTube creator playlist + live 1-Prompt bar -> 100+ 3D ribbon wall finale (-14.01 LUFS).\\n\\nRender locally:\\n  npx github:kaomei/explainer-video trailer",
       };
       state.mp4Url = "./trailer/launch-trailer-16x9.mp4";
       const mp4Btn = document.getElementById("m-mp4");
@@ -1612,6 +1723,7 @@ ${hreflangs}
       const zh = isZh();
       document.getElementById("m-title").textContent = zh ? s.titleZh : s.titleEn;
       document.getElementById("m-slug").textContent = s.id;
+      renderBenchmark(s.benchmarkChannel);
       document.getElementById("m-16").classList.toggle("active", state.modalMode === "16:9");
       document.getElementById("m-9").classList.toggle("active", state.modalMode === "9:16");
       document.getElementById("m-mp4").classList.toggle("active", state.modalMode === "mp4");
@@ -1744,6 +1856,6 @@ ${hreflangs}
 `;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   buildGallerySite();
 }

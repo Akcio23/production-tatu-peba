@@ -1,54 +1,42 @@
-# 34 · Three.js 3D Attention Matrix & Tokens (`llm-transformer-3d`)
+# Inside an LLM · llm-transformer-3d
 
-## Visual DNA & Aesthetic Direction
-Engineered for **foundation model launches, AI research paper breakdowns, neural architecture keynotes, and technical explainers**.
-Most Transformer diagrams flatten multi-head attention into confusing 2D spaghetti lines.
-This style builds a true spatial **Three.js WebGL neural observatory**: beveled 3D token cubes materialize with live `CanvasTexture` faces, 24 curved glowing `TubeGeometry` self-attention beams arch through 3D space with racing photon pulses, four translucent Transformer Layer slabs ripple with 96 internal feed-forward tensor blocks along the Z-axis, and a 3D Softmax probability tower rises at the output head.
+**24 seconds · 30 fps · 1920×1080 and 1080×1920 · editorial_pulse**
 
-## Color Palette & Material System
-| Role | Hex | Visual Usage |
-| :--- | :--- | :--- |
-| **Deep Cosmos Slate** | `#060916` | Volumetric CSS radial backdrop beneath the transparent WebGL viewport |
-| **Context Sky Blue** | `#60A5FA` | Context token cubes (`"river"`, `"water"`), Layer 1/3 edges, and multi-head arcs |
-| **Feed-Forward Violet** | `#C084FC` | MLP tensor activation grids, Layer 2/4 wireframe frames, and hidden-state pulses |
-| **Softmax Emerald** | `#34D399` | Top next-token probability pillar (`94.2%`), semantic match arcs, and pass badges |
-| **Query Amber Gold** | `#FBBF24` | Ambiguous query token (`"bank"`), dominant `0.68` attention arc, and photon heads |
+Follow a single prompt through the model. Four words become four columns of numbers. One highlighted attention path connects “river” to “its”. The camera turns to show the repeated layers, then a distribution over possible continuations. The last shot completes the sentence.
 
-## Typography, Audio & Transition Spec
-- **2D Spatial Callouts**: `Inter` `800–900` headlines paired with `three.project(vec3)` leader lines anchored to 3D world coordinates.
-- **3D Token Cube Faces**: Crisp `256×256` `CanvasTexture` typography displaying token strings, token IDs, and embedding bars.
-- **Caption Preset**: `"glass_spatial"` frosted rim pill floating cleanly over the lower WebGL horizon.
-- **Cut Mode**: `"flash"` (`#BAE6FD`, `0.18s` window) bridging the 4 camera rig movements.
-- **Soundtrack & SFX**: `"cyber_grid"` BGM layered with `sub_hit`, `whoosh`, `ping`, `shutter`, `riser`, `impact`, and `chime`.
+## Reference and composition
 
-## WebGL + 2D Layering Rule
-- `stage.canvas` sits directly above `stage.glContainer`.
-- **Never** draw an opaque `ctx.fillRect(0, 0, W, H)` on `stage.canvas`—drive backdrop gradients via `stage.wrapper.style.background`, call `three.render()`, and paint only crisp 2D projected HUD callouts and captions onto `stage.ctx`.
+The supplied thumbnail for [3Blue1Brown’s chapter on transformers](https://www.youtube.com/watch?v=wjZofJX0v4M) sets the opening composition. Five silver spines recede behind a dark front slab. Nine ruled panels contain red and teal coefficients, pale column vectors and a single gold row each. Five faint sheets continue into the black space behind the title. The reference’s letterbox bars are outside the artwork.
 
-## 4-Act Camera & Scene Choreography (20 Seconds)
-1. **Act 0 · 3D Token Embedding Materialization (`0.0s–5.0s`)**
-   - Front-angled dolly sweep across six beveled 3D token cubes (`"The"`, `"river"`, `"bank"`, `"held"`, `"deep"`, `"water"`) rising into embedding space at `z = +4.2` in front of four translucent Transformer slabs.
-2. **Act 1 · Side-On Multi-Head Attention Laser Orbit (`5.0s–10.0s`)**
-   - Camera orbits side-on (`x = 7.4 -> 5.2`) as 24 curved 3D self-attention beams ignite.
-   - 2D projected leader lines spotlight `"bank" ↔ "river" (0.68)` semantic disambiguation while suppressing `"vault" (0.01)`.
-3. **Act 2 · Z-Axis Fly-Through Feed-Forward Tensor Slabs (`10.0s–15.0s`)**
-   - Dynamic camera glide past the four translucent Transformer Layer slabs (`z = +2.1` to `-3.6`) as 96 internal 3D neuron cubes pulse with `#C084FC` and `#60A5FA` activation waves.
-4. **Act 3 · Softmax Output Probability Tower (`15.0s–20.0s`)**
-   - Camera frames the output head at `z = -5.8` as five 3D probability pillars rise; `"flows"` surges to `94.2%` in glowing `#34D399` emerald with 3D-tracked readout badges.
+The moving arcs take their secondary cue from [Gal Lahat’s attention visualization](https://www.youtube.com/watch?v=RNF0FvRjGZk). Trace a connection from the earlier token toward the position receiving its information. Give that path enough space to read its direction. Keep quieter paths visible as context. The two channel records in `style.json` preserve the supplied research snapshot and its source fields.
 
-## Dual-Aspect Layout Rules (`16:9` & `9:16`)
-- **Landscape (`16:9`, `1920×1080`)**: Wide cinema lens (`zPull = 0`) framing the full 6-token width and side-by-side projected callout pills.
-- **Vertical Shorts (`9:16`, `1080×1920`)**: Automatic camera pullback (`zPull = +4.4`) so all 6 token cubes and slabs remain comfortably inside horizontal bounds, while 2D callout pills stack vertically (`>= 68px` apart) in the upper safe third.
+| Element | Treatment |
+| --- | --- |
+| Background | A near-black field around `#080808`, with a subtle lift behind the geometry |
+| Main type | Regular Times New Roman, Liberation Serif or Times, in `#FAF9F5`. Set “LLM” about 1.75 times as large as “Inside an” |
+| Token identity | Cyan `#58C4DD` for “river”, green `#83C167` for “broke”, warm yellow `#FFE36A` for “its” and the selected word |
+| Coefficients | Cool positive and coral negative values with explicit signs. Keep small entries on the printed planes and readable examples in the large brackets |
+| Lighting | Warm moving key from upper left, cool rear rim and neutral hemisphere fill. Preserve black faces and bright side edges |
 
-## Anti-Patterns (Strictly Forbidden)
-- **Never** occlude the WebGL render with an opaque 2D canvas fill.
-- **Never** place raw unclamped `three.project()` text without safe-zone clamping and vertical separation guards.
-- **Never** use `Math.random()`, `Date.now()`, `stage.drawCaptions`, or `stage.drawChapterRail`.
+## Shot plan
 
-## Production Adaptation Checklist
-1. Select a 5–6 token input prompt containing a clear semantic ambiguity (such as `"bank"`, `"apple"`, `"python"`, or `"crane"`) for Act 1 disambiguation.
-2. Assign `#FBBF24` gold to the query token cube and `#60A5FA` / `#34D399` to its highest-weight context anchors.
-3. Configure `CANDIDATES` at the Softmax output tower (`z = -5.8`) with realistic top-5 logit probabilities summing near `1.0`.
-4. Maintain `zPull >= 4.0` in `9:16` portrait mode so all 3D token cubes and slabs fit inside the vertical viewport without horizontal clipping.
-5. Run `node core/render/readcheck.mjs llm-transformer-3d --aspect both` to verify projected 2D callout clearance.
+| Seconds | Camera and action |
+| --- | --- |
+| 0–4 | Begin on the full cover. Drift toward a frontal view, clear the title, then push into the matrix. |
+| 4–8 | Four token cubes settle. Arrows lead down into bracketed vectors. A ripple highlights successive components. |
+| 8–12.5 | The same cubes move lower. Three sets of Bézier tubes trace earlier-to-later connections. Dim the secondary paths as the gold arrow arrives at “its”. |
+| 12.5–17 | Cut to six separated layers. Twenty-one strands carry a moving slice of light through the printed planes. Show attention and feedforward as parts of each layer. |
+| 17–21.5 | Separate the example logits, normalize them and project the percentages above the towers. Hold the final distribution long enough to compare all four words. |
+| 21.5–24 | Return to the opening angle. Replace the title with “The river broke its” and reveal “banks” in gold. Draw the underline from left to right. |
 
+## Adapting the demo
+
+- Keep four short tokens in `words`. Update `vectors`, `inks`, the highlighted source and destination in `attentionPaths`, the closing sentence and the narration together. The vertical dots stand for omitted coordinates.
+- The weights, vectors, token boundaries and attention paths illustrate an example. The demo uses a four-outcome vocabulary with invented logits. At full separation the probabilities round to 72%, 14%, 9% and 5%. Keep the winning candidate first if replacing the data. The bars and labels use the same normalized values.
+- The local import map supplies Three.js. Three seeded canvas textures provide the decorative matrix print. `expose()` composites the WebGL buffer onto the stage before `st.drawText` paints the readable labels. Each seek sets the camera, transforms, draw ranges and material state from the requested time.
+- Landscape places the title to the right and sends the signal across the frame. Portrait places the title below the stack, increases arc height, sends the signal upward and puts the softmax equation below its heading. Derive text widths and margins from `st.safe`. Preserve these separate compositions when editing the lens.
+- The stage metadata carries the music, transition cues and optional narration. The diagrams use direct labels. Keep badges, rails and caption panels out of the composition.
+
+## Host review
+
+Sample 2, 6, 10.6, 14.8, 20 and 23 seconds. Check the silver spines against black, signs inside the brackets, the arrow entering “its”, separation between the six planes, the softmax indices and the gold underline. Verify both aspects with `node core/render/readcheck.mjs llm-transformer-3d --aspect both` and run `npm test` on a browser-enabled host.

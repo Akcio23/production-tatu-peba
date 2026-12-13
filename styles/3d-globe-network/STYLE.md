@@ -1,54 +1,44 @@
-# 11 · Three.js Orbital Subsea & Satellite Earth (`3d-globe-network`)
+# Orbital & Subsea Globe
 
-## Visual DNA & Aesthetic Direction
-Designed for **global cloud infrastructure keynotes, cross-border payment explainers, subsea telecom documentaries, and satellite constellation launches**. Instead of flat 2D SVG maps, this style renders a real-time 3D planetarium in Three.js:
-- Deep-ocean PBR globe wrapped in latitude/longitude meridian graticules (`LineSegments`).
-- **900 deterministic Fibonacci golden-spiral continent beacons** (`THREE.Points`) clustered across real continental landmasses.
-- Custom back-side **GLSL Fresnel atmospheric rim halo** (`AdditiveBlending`) giving the planet volumetric horizon glow.
-- **8 elevated 3D great-circle fiber-optic splines** with animated photonic light packets racing between landing stations.
-- Tilted **12-satellite LEO orbital ring** rotating continuously above the stratosphere.
+**How a Message Crosses the Atlantic** follows one message from New York to London. The camera shows the ocean crossing, opens a cable to reveal the glass, follows the light through a repeater, then lifts above Earth to show the radio route.
 
-## Color Palette & Material Tokens
-| Role | Hex | Usage |
-| :--- | :--- | :--- |
-| Deep Orbital Void | `#040814` | Radial space backdrop & nocturnal ocean hemisphere |
-| Ionosphere Cyan | `#0EA5E9` | Outer Fresnel corona, meridian graticules, secondary trunks |
-| Stratosphere Sky | `#38BDF8` | Continental coastal beacons, primary fiber arcs, HUD borders |
-| Photonic Gold | `#FACC15` | Flagship trans-oceanic light packets & landing-station cores |
-| Orbital Violet | `#A855F7` | LEO satellite ring track, redundant cross-routes & badges |
+The demo runs for **24 seconds at 30 fps** with `docu_drone`. The stage holds the English narration, timed captions, chapter boundaries and sound cues. Both formats use the same six cuts.
 
-## 4-Act Short-Film Choreography (20 Seconds)
-1. **Act 0 · Deep-Space Earth Rise (`0.0s–5.0s`)**
-   - Camera cranes over the dark horizon as the 3D Earth rises into key light (`y: -1.85 -> -0.15`) beneath the rotating LEO satellite ring.
-   - Headline lockup establishes the central thesis above the glowing atmospheric limb.
-2. **Act 1 · North Atlantic Corridor Macro (`5.0s–10.0s`)**
-   - Flash cut (`#BAE6FD`) zooms into the North Atlantic (`focusLon: -46° -> -28°`).
-   - Golden photonic packets traverse the 3D great-circle arc (`NYC ⇄ LON · 58ms RTT`), anchored to live 2D telemetry cards via `three.project()` vector leader lines.
-3. **Act 2 · Indo-Pacific Subsea Mesh Ignition (`10.0s–15.0s`)**
-   - Rapid orbital slew centers the Indo-Pacific (`focusLon: +160°`).
-   - Multi-corridor subsea arcs ignite across Tokyo, Singapore, Sydney, and San Francisco (`TYO ⇄ SIN ⇄ SFO`) with 3D-tracked station callouts.
-4. **Act 3 · Global 99% Subsea Telemetry Overview (`15.0s–20.0s`)**
-   - Wide crane pull-back reveals all 8 subsea trunks and the LEO failover constellation operating as one planetary mesh.
-   - Three crisp telemetry chips summarize `99% Global Subsea Traffic`, `58ms Photonic RTT`, and `LEO Satellite Failover`.
+## Reference and art direction
 
-## Dual-Aspect Rules (`16:9` Landscape & `9:16` Shorts)
-- **Landscape (`1920x1080`)**:
-  - Frame `lookAt` slightly above globe center (`y: 0.20–0.45`) so upper headlines sit cleanly inside `safe.top`.
-  - Flank landing-station callouts (`TOKYO`, `SINGAPORE`, `SAN FRANCISCO`) across the left and right safe margins (`safe.left + 230` and `safe.right - 250`).
-- **Portrait (`1080x1920`)**:
-  - Offset `camera.z` by `+3.5` world units so the entire `R = 2.45` globe and `R = 3.28` LEO ring stay unclipped inside `1080px` width.
-  - Stack multi-hub telemetry chips vertically in dedicated bands (`safe.top + 86`, `H * 0.65`, `H * 0.71`) with at least `56px` vertical separation.
-- Keep all bottom callout chips above `y = H * 0.74` (`16:9`) and `y = H * 0.72` (`9:16`) so they never collide with `"glass_spatial"` captions.
+The supplied [neo thumbnail](https://www.youtube.com/watch?v=krSePO1QsDI) shows a white aircraft in profile against slate blue. Its blue stripe leads the eye into a cutaway. Pale edges, deep recesses and a few warm interior details separate the layers. Apply that treatment to the cable jacket, repeater housing and satellite bus. Keep the camera close enough to see how the parts fit together. Use [VISION’s ocean crossing](https://www.youtube.com/watch?v=yd1JhZzoS6A) as the geographic reference for the story. The supplied channel snapshots and dates live in `style.json`.
 
-## Audio & Sound Design Cues
-- **BGM**: `"docu_drone"` — deep atmospheric orbital pulse supporting infrastructure storytelling.
-- **SFX Synchronization**:
-  - `0.25s` `"sub_hit"` + `1.20s` `"riser"` on orbital horizon reveal.
-  - `5.00s` & `10.00s` `"whoosh"` aligned with flash transitions and globe slews.
-  - `6.10s` & `8.20s` `"ping"` synced to North Atlantic photonic packet arrivals.
-  - `15.00s` `"impact"` + `16.80s` `"chime"` on planetary mesh lockup.
+| Material | Color | Treatment |
+| --- | --- | --- |
+| Studio sweep | `#142235` to `#344A61` | Soft pool of light, dark corners, fine fixed grain |
+| Ceramic shell | `#ECF2F6` | Broad overhead reflection and a narrow blue rim |
+| Enamel stripe | `#1761AB` | Repeat on the jacket and repeater for continuity |
+| Radio | `#65CEDD` | Narrow beams and traveling points between space and ground |
+| Optical path | `#FFAD52` | Warm track with a bright moving core against blue water |
 
-## Production Anti-Patterns
-- **Never** draw an opaque 2D `ctx.fillRect(0, 0, W, H)` over `stage.canvas`—drive the deep-space radial gradient via `stage.wrapper.style.background`.
-- **Never** let unconstrained `three.project()` coordinates stack two callouts on top of each other; route 2D leader lines from exact 3D points into dedicated, collision-free HUD slots.
-- **Never** call `Math.random()` or `Date.now()`; use Fibonacci lattice math, `createRng(seed)`, and `noise2D` for 100% frame-deterministic rendering.
+Use a serif for the opening lead-in and the orbital heading. Set the destination word in heavy, closely spaced sans serif. Place short labels in the open space around the model, with a hairline ending on the named part. Keep captions separate from those lines.
+
+## Shot list
+
+| Time | Camera and action | Host review frame |
+| --- | --- | --- |
+| 0–4 s | Drift east across the Atlantic. The globe fills the right side of the wide shot as the first pulse crosses. | 2 s · title and rim |
+| 4–8 s | Cut closer, bank over the ocean and trace the crossing between the two city markers. | 6 s · both endpoints |
+| 8–12 s | Roll toward the cable face while the white jacket and spiral armor slide back at different speeds. The copper sleeve and individual fibers remain in view. | 10 s · layer separation |
+| 12–16 s | Move sideways over rippled sand. A dim pulse enters the housing, brightens at the amplifier and leaves along the cable. | 14.7 s · amplification |
+| 16–20 s | Track the satellite above the limb. The view shifts across the solar cells, foil, radiator and two dishes as the signal travels up and down. | 18 s · panel highlights and link visibility |
+| 20–24 s | Pull back from the same cities. The surface routes spread outward while the relay moves along its orbit. | 22 s · route and orbit separation |
+
+## Geography and scale
+
+The demo embeds simplified [Natural Earth 1:50m land polygons](https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/) as an SVG path. It uses 20 coordinate units per degree with the origin at 180° W, 90° N. The atlas packs land, coastal shading and seeded relief into separate color channels. The surface shader adds light, reflected sky and a 15° graticule. The relief is decorative.
+
+The arcs illustrate connectivity between cities. Their height, equipment dimensions, satellite altitude and signal speed are exaggerated for visibility. The city markers identify the ends of the story. A surveyed cable route or real landing station would require its own coordinates.
+
+## Framing and playback
+
+- **1920 × 1080** uses a left title column, a nearly horizontal section and a low camera over the seabed. Keep the projected path clear of the title as the Earth rotates.
+- **1080 × 1920** moves the title above the globe, banks the city pair, tilts the cable diagonally and widens the view of the solar wings. Place the steel and glass labels on opposite sides of the section.
+- Keep all text in `st.safe`. Draw through `st.drawText` so the stage can measure each line. The portrait breaks in `verticalLines` preserve the words of each cue. These are demo timings. Align to the actual recording if adding narration.
+- Import Three.js through the local import map. Keep map data and all generated materials local. Build meshes once, then set transforms, draw ranges, lights and label anchors from the requested second. Recompute the lens and principal point on aspect changes.
+- For host QA, compare the six review frames, inspect the cuts on both sides of each four-second boundary and check both formats with `node core/render/readcheck.mjs 3d-globe-network --aspect both`. Run `npm test` on a browser-enabled host.

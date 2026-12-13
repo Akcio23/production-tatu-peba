@@ -231,7 +231,7 @@
   <div class="header">
     <div class="brand">
       <span>🎬 Explainer Video Studio</span>
-      <span class="badge" id="count-badge">32 Pure-Code Styles · $0 API</span>
+      <span class="badge" id="count-badge">100+ YouTube 3D &amp; Animation Styles · $0 API</span>
     </div>
     <div class="aspect-toggle">
       <button id="asp-16" class="active" type="button">16:9 YouTube</button>
@@ -243,7 +243,7 @@
     <label for="topic-input">Your Topic, Script, or URL (Optional — pre-fills one-click prompt)</label>
     <div class="composer-row">
       <input id="topic-input" type="text" placeholder="e.g., Why $29 budget flights make more profit than luxury airlines" />
-      <input id="search-input" type="text" placeholder="Search styles (vox, 3d, finance, map, dan koe...)" style="max-width: 240px;" />
+      <input id="search-input" type="text" placeholder="Search styles, channels or @handles" style="max-width: 240px;" />
     </div>
   </div>
 
@@ -312,7 +312,7 @@
       // Animated kinetic signature per station
       const st = String(style.station || "");
       ctx.save();
-      if (st.includes("01-editorial")) {
+      if (st === "04-documentary") {
         ctx.fillStyle = ink;
         ctx.globalAlpha = 0.08;
         for (let y = 16; y < H; y += 16) ctx.fillRect(16, y, W - 32, 1);
@@ -327,7 +327,7 @@
           ctx.fillStyle = i === 2 ? accent2 : accent;
           ctx.fillRect(28 + i * 48, H - 16 - bh, 30, bh);
         }
-      } else if (st.includes("02-minimal")) {
+      } else if (st === "06-science-3d") {
         ctx.strokeStyle = ink;
         ctx.lineWidth = 1.6;
         ctx.globalAlpha = 0.75;
@@ -341,7 +341,7 @@
         ctx.beginPath();
         ctx.arc(W * 0.5 + Math.cos(ang) * 29, H * 0.5 + Math.sin(ang) * 29, 5, 0, Math.PI * 2);
         ctx.fill();
-      } else if (st.includes("03-finance")) {
+      } else if (st === "05-finance-maps") {
         ctx.strokeStyle = accent;
         ctx.lineWidth = 2.6;
         ctx.beginPath();
@@ -352,7 +352,7 @@
           else ctx.lineTo(x, y);
         }
         ctx.stroke();
-      } else if (st.includes("05-maps")) {
+      } else if (st === "03-ai-tech") {
         ctx.strokeStyle = accent;
         ctx.globalAlpha = 0.35;
         ctx.beginPath();
@@ -396,7 +396,8 @@
       const filtered = state.allStyles.filter((s) => {
         if (state.station !== "all" && s.station !== state.station) return false;
         if (!q) return true;
-        return [s.id, s.titleEn, s.titleZh, s.taglineEn, s.stationTitleEn, ...(s.bestForEn || [])]
+        return [s.id, s.benchmarkChannel?.name, s.benchmarkChannel?.handle, s.titleEn, s.titleZh,
+          s.taglineEn, s.taglineZh, s.stationTitleEn, ...(s.bestForEn || []), ...(s.tech || [])]
           .filter(Boolean)
           .join(" ")
           .toLowerCase()

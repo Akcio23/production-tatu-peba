@@ -3,40 +3,52 @@
   "station": "06-science-3d",
   "stationTitleEn": "How Things Work & 3D Cutaways",
   "stationTitleZh": "万物原理与三维视觉奇观",
-  "order": 34,
-  "titleEn": "3D Silicon Teardown",
-  "titleZh": "三维算力芯片爆炸图",
-  "taglineEn": "Five-layer metallic chip stack unstacking along the vertical axis with tracked component callouts.",
-  "taglineZh": "纯铜散热鳍片、显存阵列、硅中介层与基板沿纵轴分层展开与标注。",
+  "order": 86,
+  "titleEn": "3D Compute Node Cutaway",
+  "titleZh": "液冷计算节点三维剖视",
+  "taglineEn": "Follow coolant through copper fins, then lift the cooler to trace data from stacked memory to silicon.",
+  "taglineZh": "沿铜微鳍片追踪冷却液，抬升散热模组，观察数据如何从堆叠显存传至 GPU 裸片。",
   "palette": [
-    "#090D16",
-    "#F59E0B",
-    "#38BDF8",
-    "#10B981",
-    "#E2E8F0"
+    "#101C29",
+    "#C7D4DE",
+    "#E58649",
+    "#42D7FF",
+    "#63F5BD",
+    "#FFC266"
   ],
   "bgm": "editorial_pulse",
-  "bestForEn": [
-    "Semiconductor, GPU & AI hardware launches",
-    "Consumer electronics & industrial CAD teardowns",
-    "Deep-tech engineering & architecture films"
-  ],
-  "bestForZh": [
-    "AI 芯片、GPU 与半导体架构发布会",
-    "智能硬件、消费电子内部堆叠拆解片",
-    "硬科技工程原理与散热架构深度科普"
-  ],
-  "demoTitleEn": "Inside a 1,200W AI Superchip: 5-Layer CoWoS Architecture Teardown",
-  "demoTitleZh": "解剖 1200W 算力怪兽：五层 CoWoS 先进封装 3D 爆炸图",
-  "duration": 20,
+  "demoTitleEn": "Inside an AI Superchip & Liquid-Cooled Compute Node",
+  "demoTitleZh": "拆解 AI 超级芯片与液冷计算节点",
+  "duration": 24,
+  "fps": 30,
   "supports": [
     "16:9",
     "9:16"
   ],
   "tech": [
-    "5-Layer PBR CAD",
-    "Lithography CanvasTex",
-    "Instanced BGA Matrix",
-    "Spring Y-Explosion"
-  ]
+    "Three.js PBR + planar reflection",
+    "Animated section planes",
+    "Instanced fins, rotors and microvias",
+    "Spline flow shaders",
+    "Projected component labels"
+  ],
+  "bestForEn": [
+    "AI accelerators and advanced packaging",
+    "Liquid cooling and thermal design",
+    "Mechanical assemblies and industrial cutaways"
+  ],
+  "bestForZh": [
+    "AI 加速器与先进封装",
+    "液冷回路与热设计",
+    "机械装配与工业剖视动画"
+  ],
+  "benchmarkChannel": {
+    "name": "Animagraffs",
+    "handle": "@Animagraffs",
+    "url": "https://www.youtube.com/@Animagraffs",
+    "subscribers": 2400000,
+    "subscribersDisplay": "2.4M",
+    "referenceVideo": "https://www.youtube.com/@Animagraffs",
+    "referenceTitle": "Animagraffs 3D Mechanical Cutaways"
+  }
 }

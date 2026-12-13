@@ -1,51 +1,44 @@
-# 17 · Vibrant Flat-Vector Cosmic Worlds (`kurzgesagt-cosmos`)
+# Kurzgesagt Bold Vector Cosmos · Kurzgesagt 高饱和扁平矢量宇宙科普
 
-## Visual DNA & Aesthetic Intent
-Inspired by modern European science-illustration studios, this style turns intimidating astrophysics into joyful, saturated, geometric wonder.
-Every frame is built from crisp rounded capsules, multi-banded flat-vector exoplanets, crescent night-side shadows, 4-point diamond stars, and expressive mascot storytelling—completely free of muddy photorealism or sterile dark-mode SaaS boxes.
+**A Rainbow in a Crystal / 晶体里的彩虹** follows a pilot and a robot as they lift a crystal out of the spray, test it and watch white light separate into colors. The 24-second demo runs at 30 fps. Its five shots share one visual anchor, a lilac prism with a white glint on its upper point.
 
-Core visual signatures:
-- **Deep Violet-Magenta Space (`#1B0B3B` -> `#3B1064`)** layered with drifting rounded horizontal pill-nebula ribbons.
-- **Tactile Rounded Geometry**: Every cloud, thruster puff, solar flare, and planetary stripe terminates in clean circular caps.
-- **Character-Driven Scale**: A cute round bird-astronaut inside a glossy bubble helmet anchors human curiosity next to gargantuan stars and ringed giants.
+The six supplied in-video frames from [Kurzgesagt – In a Nutshell](https://www.youtube.com/@kurzgesagt) guide the staging. The top row gives us the waterline, screen light and deep green machine room. The bottom row establishes the scale of the faces, the hand between them and the marbled sky. The [catalog benchmark](https://www.youtube.com/watch?v=ujkD4SxPKOI) identifies the channel. The optics story and shot timings are original.
 
-## Palette & Chromatic Roles
-| Token | Hex | Cosmic Illustration Role |
-| :--- | :--- | :--- |
-| **Deep Nebula** | `#1B0B3B` | Primary cosmic backdrop gradient (`#1B0B3B` to `#3B1064`) and crescent night shadows. |
-| **Coral Giant** | `#FB7185` | Ringed gas-giant cloud bands, stellar flare prominences, and bird cheek accents. |
-| **Magneto Sky** | `#38BDF8` | Planetary magnetosphere arcs, liquid oceans, bubble helmet glass, and solar wings. |
-| **Stellar Gold** | `#FBBF24` | K-dwarf star core, thruster flame puffs, planetary rings, and active word pop pills. |
-| **Goldilocks Mint** | `#34D399` | Habitable-zone orbital annulus, biosignature continents, and safe-zone badges. |
+## Color and light
 
-## 4-Act Film Choreography (20 Seconds)
-1. **Act I · Probe Flyby & Ringed Coral Giant (`0.0s–5.0s`)**
-   - Geometric exoplanet hunter probe rockets diagonally across frame, puffing expanding golden-coral exhaust circles past a massive ringed coral gas giant.
-   - Upper safe zone pairs the bird-astronaut comms badge with a bold geometric headline reveal.
-2. **Act II · Orange K-Dwarf & Goldilocks Habitable Zone (`5.0s–10.0s`)**
-   - Camera zooms into an orbital diagram centered on a warm Orange K-Dwarf star surrounded by an emerald `#34D399` habitable-zone annulus.
-   - Three orbiting worlds illustrate thermal regimes: inner scorched rock (`780 K`), temperate ocean world (`288 K`), and outer ice world (`95 K`).
-3. **Act III · Magnetosphere Shield & Atmosphere Cutaway (`10.0s–15.0s`)**
-   - Cross-section view of an ocean exoplanet reveals concentric golden core, coral mantle, sky-blue ocean, and drifting pill clouds.
-   - Streaming golden-coral solar wind particles deflect around glowing `#38BDF8` dipole magnetic field arcs while the bird astronaut inspects biosignature tags.
-4. **Act IV · Joyful Cosmic Scale Lineup (`15.0s–20.0s`)**
-   - Spring-staggered planetary comparison (`Earth 1.0 R⊕` -> `Super-Earth 1.8 R⊕` -> `Ringed Giant 5.4 R⊕`) bounces in beside the waving bird mascot.
+| Paint | Where to use it |
+| --- | --- |
+| Sky `#78EBF9` · water `#56FFE8` · foam `#F2FFFA` | Separate sky and sea with a thin dark turquoise horizon. Long white strokes race past in the foreground. |
+| Hull `#12547A` · visor seal `#304B65` | Give light objects a dark neighbor. Keep the edge thickest under the boat and inside the helmet. |
+| Lab `#153E32` · screen violet `#3D1662` · magenta `#ED278F` | Keep the corners dark. Pool green light on the desk and let the magenta screen silhouette the wing. |
+| Suit `#58A697` · mint `#A5D6BE` · lemon `#F8FD55` | Repeat the mint on the shoulder caps and helmet. Yellow warms the face from below. |
+| Coral `#FF5770` · gold `#FFD349` | Carry the pilot’s scarf and the robot’s gold shell into the bands of the final planet. |
+| Indigo `#364085` · lavender `#C692C6` · peach `#FFBC84` | Fold these hues into the distant sky. Preserve sharp silhouettes in front of it. |
 
-## Typography, Audio & Cinema Grammar
-- **Typography**: Ultra-bold geometric sans (`weight: 900`, `-1.8px` tracking) paired with high-contrast rounded telemetry pills.
-- **Captions**: `drawStyledCaptions(stage, t, CAPTIONS, "kinetic_pop", { accent: "#FBBF24", activeText: "#1B0B3B" })` — keep each caption concise (7–9 words) so single-line active word pop stays bold and inside `1080px` portrait width.
-- **Transitions**: `drawCutTransition(stage, t, [5.0, 10.0, 15.0], "iris", { color: "#120629" })` — playful circular telescope iris wipes.
-- **Audio**: `"editorial_pulse"` upbeat synth-marimba groove accented by `"whoosh"`, `"pop"`, `"ping"`, and `"chime"` SFX.
+Use broad, rounded Bézier shapes for faces, wings and armor. Cut angular facets only into the prism. Reserve soft radial light for the sun, crystal, screen and reflected color. Let the darkest shapes touch bright fills without a uniform black outline. Fill each native frame edge to edge.
 
-## Dual-Aspect Framing Rules (`16:9` & `9:16`)
-- Use `stage.useCamera()` for smooth cosmic drift and zoom on pure vector illustration layers while anchoring HUD badges in safe screen space.
-- In `9:16` Shorts mode, scale orbital radii to `W * 0.39` so the Goldilocks ring and planetary lineup never clip `1080px` horizontal bounds.
-- Keep all lower chips strictly above `H - 340` on `9:16` and `H - 170` on `16:9` to prevent any collision with `"kinetic_pop"` captions.
+## Shot plan
 
-## Anti-Patterns (Strictly Forbidden)
-- **Never** use dull `#070a12` backgrounds, thin wireframe SaaS cards, or legacy `stage.drawCaptions` / `stage.drawChapterRail`.
-- **Never** use `Math.random()`—generate starfields, nebulae, and thruster puffs deterministically via `createRng(seed)`.
-- **Never** draw unclipped flat circles as planets; every world needs clipped atmospheric bands, pill clouds, and a crescent shadow overlay.
-- **Never** draw planetary rings as a single oval on top of the planet; always split rings into back-half (`Math.PI..TAU`) behind the sphere and front-half (`0..Math.PI`) in front of the sphere.
-- **Never** write overly long 15-word `"kinetic_pop"` cues that overflow `9:16` portrait width at minimum font size.
-- **Never** stack pills or headlines closer than `1.55x` font size vertically, and always pass `maxWidth` to `stage.drawText`.
+| Time | Action and camera | Visual check |
+| --- | --- | --- |
+| 0–4.5 s | Track alongside a speedboat. The robot lifts the crystal as the pilot looks over. Accelerate toward the glint. | The wake moves faster than the cloud banks. Both hands stay under the stone. |
+| 4.5–9 s | Cut to a lamp-lit lab. A bird taps the keyboard. The beam hits the virtual prism and the lens pushes into the display. | The wing reaches the key before the spectrum appears. Keep the desk props below the screen. |
+| 9–13 s | Cut close on the pilot. Follow the eyes as a green reflection sweeps across the visor and clears the chin. | The eyes lead the head turn. Keep the face visible through the reflection. |
+| 13–18.5 s | Move in as the glove lifts and turns the crystal. Ease back to show the colors spreading toward the robot. | White enters on the left. Red leaves above violet. The robot’s eyes turn amber. |
+| 18.5–24 s | Reverse the characters and pull back from the crystal. A ringed world rises over the beam in a swirling sky. | Let both characters look up at the same sample. Hold the wide view through the last frame. |
+
+The beam is a qualitative diagram. Seven adjoining bands make the order legible at small sizes. Their angles and widths are exaggerated. The final sky is an imaginative view of the spectrum.
+
+## Native framing and lettering
+
+- **1920 × 1080** keeps text within x 96–1824 and y 72–988. Track the entire boat, frame the bird to the left of the laptop, then bracket the crystal with two large faces. Both labels use the open upper right.
+- **1080 × 1920** keeps text within x 72–1008 and y 140–1700. Raise the horizon relative to the deck, bring the mouse and diagrams below the keys, stagger the faces and lower the hand. Stack planet, prism and crew vertically. Center the labels above the action.
+- The reference stills carry little text. Use just **White light** and **Dispersion**. Each lifts into place and clears before the next cut. Set an 800-weight geometric sans through `st.drawText` with a measured width from `st.safe`. Keep the lettering outside camera transforms.
+
+## Playback and review
+
+`ExplainerStage` selects the shot by absolute time. `st.isPortrait` controls blocking at each seek. Build the spray table once from a fixed seed and generate the marbling once from a continuous color field. All poses, light positions and camera moves derive from the requested second. The local Three.js `Vector2` supplies beam normals. Canvas 2D draws the artwork.
+
+Use `editorial_pulse` under the lift chime, key press and final reveal. Narration, caption cues and sound events live in stage metadata. The demo keeps the illustration clear of burned-in subtitles.
+
+For the host’s six stills, sample **2.0, 6.7, 10.25, 14.25, 16.9 and 22.0 seconds**. The two crystal close-ups show the change from a single beam to the spectrum. Check the nearest frames on either side of each hard cut and verify the two labels with the host fonts.

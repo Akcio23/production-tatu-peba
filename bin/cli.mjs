@@ -17,8 +17,6 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { REPO_ROOT, startStaticServer } from "../core/render/server.mjs";
-import { renderExplainer } from "../core/render/render-video.mjs";
-import { buildCompleteFilm } from "../core/build-film.mjs";
 import { loadAllStyles, groupByStation } from "../scripts/build-catalog.mjs";
 import { resolveRepoOrUrlPayload, encodePayloadBase64Url } from "../core/repo-ingest.mjs";
 
@@ -42,8 +40,10 @@ const LAUNCH_COMPATIBLE_STYLES = new Set([
 ]);
 
 function printHelp() {
+  const styles = loadAllStyles();
+  const { version } = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, "package.json"), "utf-8"));
   console.log(`
-  ◆ explainer-video v3.0.0 — Code-driven motion graphics for AI agents & developers
+  ◆ explainer-video v${version} — 100+ YouTube 3D & animation styles + developer 3D launches in pure code
 
   INSTANT REPO / URL TO 3D LAUNCH VIDEO:
     npx explainer-video <owner/repo>                    Turn any GitHub repo into a 3D launch MP4
@@ -54,10 +54,10 @@ function printHelp() {
     npx explainer-video <repo> --voice                  Add neural TTS voiceover + .srt subtitles
 
   STUDIO & ENGINE COMMANDS:
-    npx explainer-video list                            List all 100 deterministic templates (8 categories)
-    npx explainer-video render <style-id> --out a.mp4   Render any of the 100 templates or custom HTML
+    npx explainer-video list                            List all ${styles.length} deterministic templates (${groupByStation(styles).length} categories)
+    npx explainer-video render <style-id> --out a.mp4   Render any of the ${styles.length} templates or custom HTML
     npx explainer-video studio [--port 4173]            Launch local interactive gallery & live stage
-    npx explainer-video trailer                         Render the 22s 128-BPM flagship sizzle trailer
+    npx explainer-video trailer                         Render the 24s 128-BPM flagship sizzle trailer
 
   OPTIONS:
     --style <id>       Launch template: macbook-3d-showcase | github-3d-skyline | cli-terminal-launch
@@ -86,7 +86,8 @@ function sanitizeSlug(str) {
 async function runList() {
   const styles = loadAllStyles();
   const groups = groupByStation(styles);
-  console.log(`\n  ◆ Explainer Video Catalog — ${styles.length} Deterministic Templates across ${groups.length} Categories\n`);
+  console.log(`\n  ◆ Explainer Video Catalog — ${styles.length} Deterministic Templates across ${groups.length} Categories`);
+  console.log("    100+ YouTube 3D & animation styles + developer 3D launches, CLI demos and Shorts\n");
   for (const g of groups) {
     console.log(`  [${g.id.slice(0, 2)}] ${g.titleEn} (${g.styles.length})`);
     for (const s of g.styles) {
@@ -111,6 +112,7 @@ async function runStudio(args) {
 
 async function renderTargetWithOptions(targetSpec, { aspect, fps, duration, outMp4, outWebp, withVoice, silent }) {
   if (!silent && !duration) {
+    const { buildCompleteFilm } = await import("../core/build-film.mjs");
     return buildCompleteFilm({
       target: targetSpec,
       aspect,
@@ -121,6 +123,7 @@ async function renderTargetWithOptions(targetSpec, { aspect, fps, duration, outM
       skipQa: false,
     });
   }
+  const { renderExplainer } = await import("../core/render/render-video.mjs");
   return renderExplainer({
     target: targetSpec,
     aspect,
@@ -186,7 +189,7 @@ async function main() {
     return;
   }
 
-  // Check if `sub` is directly one of the 50 built-in style IDs (when no repo slash/URL)
+  // Check if `sub` is a built-in style ID (when no repo slash/URL)
   const directStylePath = path.join(REPO_ROOT, "styles", sub, "demo", "index.html");
   if (fs.existsSync(directStylePath) && !sub.includes("/") && sub !== ".") {
     const aspects = aspectArg === "both" ? ["16:9", "9:16"] : [aspectArg];

@@ -6,7 +6,7 @@ Welcome! This repository is an open-source (MIT) pure-code motion graphics & You
 - **Main Skill Workflow**: [`skills/explainer-video/SKILL.md`](skills/explainer-video/SKILL.md)
 - **Director & Retention Playbook**: [`DIRECTOR.md`](DIRECTOR.md)
 - **Engine & CLI Architecture**: [`ARCHITECTURE.md`](ARCHITECTURE.md)
-- **32 Styles Master Index**: [`styles/INDEX.md`](styles/INDEX.md)
+- **100+ YouTube 3D & Animation Styles and Developer Launches** (132 templates): [`styles/INDEX.md`](styles/INDEX.md)
 - **Antigravity Interactive Studio MCP Server**: [`mcp/server.mjs`](mcp/server.mjs)
 
 ## Golden Guardrails

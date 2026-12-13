@@ -3,42 +3,68 @@
   "station": "05-finance-maps",
   "stationTitleEn": "Business, Money & Global Maps",
   "stationTitleZh": "商业拆解、财富逻辑与全球地图",
-  "order": 66,
+  "order": 60,
   "titleEn": "Dark Topographic Spotlight Map",
   "titleZh": "聚光灯暗黑地缘故事地图",
-  "taglineEn": "A freight train threads a gold rail between snow-dusted ridges, from one sea to the other.",
-  "taglineZh": "货列沿金色轨道穿过覆雪山脊之间的隘口，连通两片海。",
+  "taglineEn": "A spotlight follows one gold container from a ship in Honolulu to a barge bound for Hilo.",
+  "taglineZh": "从远洋货轮到岛际驳船，一束光追踪集装箱在夏威夷的旅程。",
   "palette": [
-    "#0F1117",
-    "#D6CFC2",
-    "#F59E0B",
-    "#38BDF8",
-    "#F8FAFC"
+    "#061827",
+    "#137384",
+    "#55DDD3",
+    "#FFC134",
+    "#FA4939",
+    "#FFFDF6",
+    "#050506"
   ],
   "bgm": "docu_drone",
   "bestForEn": [
-    "Inland port economics",
-    "Mountain crossings",
-    "Trade corridor flyovers"
+    "Island logistics",
+    "Port transfers",
+    "Maritime trade routes"
   ],
   "bestForZh": [
-    "内陆港口经济",
-    "山地交通要道",
-    "跨境贸易走廊"
+    "海岛物流",
+    "港口转运",
+    "海上贸易航线"
   ],
-  "demoTitleEn": "The Port Behind the Mountains",
-  "demoTitleZh": "群山背后的港口",
-  "duration": 20,
+  "demoTitleEn": "Hawaii’s Logistics Problem",
+  "demoTitleZh": "夏威夷的物流难题",
+  "duration": 24,
+  "fps": 30,
   "supports": [
     "16:9",
     "9:16"
   ],
   "tech": [
-    "Three.js ACESFilmic tone mapping",
-    "PCFSoftShadowMap soft shadows",
-    "Physical World · noir-maquette",
-    "Noise-displaced Alpine relief, tracking spotlight and spline railway"
+    "Three.js ACES filmic lighting and PCF soft shadows",
+    "Procedural volcanic ridges, surf and a ship-relative wake",
+    "Instanced container stacks and animated gantry crane",
+    "Spotlit island relief and arc-length shipping lanes"
   ],
   "featured": true,
-  "featuredRank": 8
+  "featuredRank": 8,
+  "benchmarkChannel": {
+    "name": "Wendover Productions",
+    "handle": "@Wendoverproductions",
+    "url": "https://www.youtube.com/@Wendoverproductions",
+    "subscribers": 4920000,
+    "subscribersDisplay": "4.92M",
+    "referenceVideo": "https://www.youtube.com/watch?v=JrO_tvMjqjo",
+    "referenceTitle": "Hawaii's Logistics Problem"
+  },
+  "darkHorses": [
+    {
+      "name": "Map Pack",
+      "handle": "@MapPack",
+      "subscribers": 447000,
+      "subscriberSource": "yt-dlp channel_follower_count",
+      "recentHitTitle": "This Has Never Happened Before…",
+      "recentHitUrl": "https://www.youtube.com/watch?v=VHulM3SCuXU",
+      "views": 60072,
+      "whyCodeCanReplicate": "Dark map canvases + spotlighted regions are Canvas/WebGL camera moves over vector terrain.",
+      "faceless": true,
+      "checkedAt": "2026-12-12T13:20:00+08:00"
+    }
+  ]
 }

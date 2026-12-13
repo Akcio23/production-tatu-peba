@@ -52,16 +52,16 @@ async function captureCleanClips(clipDir) {
 
   const specs16 = [
     { key: "tower", target: "wealth-scale-skyscraper?nocap=1", start: 7.5, dur: 4.0 },
-    { key: "tank", target: "subscription-trap-leak?nocap=1", start: 6.5, dur: 3.8 },
+    { key: "vox", target: "vox-halftone?nocap=1", start: 6.5, dur: 3.8 },
     { key: "domino", target: "domino-chain-3d?nocap=1", start: 7.5, dur: 3.8 },
-    { key: "iceberg", target: "hidden-monopoly-iceberg?nocap=1", start: 7.2, dur: 3.8 },
-    { key: "icecube", target: "habit-plateau-valley?nocap=1", start: 8.5, dur: 3.8 },
-    { key: "wiretap", target: "voice-tape-wiretap?nocap=1", start: 7.5, dur: 3.8 },
-    { key: "weeks", target: "life-in-4000-weeks?nocap=1", start: 8.0, dur: 3.8 },
+    { key: "processor", target: "branch-hardware-3d?nocap=1", start: 6.3, dur: 3.8 },
+    { key: "crystal", target: "kurzgesagt-cosmos?nocap=1", start: 10.0, dur: 3.8 },
+    { key: "dossier", target: "lemmino-noir-dossier?nocap=1", start: 10.2, dur: 3.8 },
+    { key: "attention", target: "llm-transformer-3d?nocap=1", start: 8.5, dur: 3.8 },
     { key: "crime", target: "fern-3d-crime-room?nocap=1", start: 7.5, dur: 3.8 },
     { key: "mapspot", target: "spotlight-map-flyover?nocap=1", start: 7.5, dur: 3.8 },
     { key: "glass", target: "liquid-glass-manifesto?nocap=1", start: 7.0, dur: 3.8 },
-    { key: "scale", target: "hormozi-value-equation?nocap=1", start: 8.0, dur: 3.8 },
+    { key: "lever", target: "pareto-80-20-lever?nocap=1", start: 8.0, dur: 3.8 },
     { key: "shadcn_mac", target: `macbook-3d-showcase?nocap=1&payload=${SHADCN_PAYLOAD}`, start: 6.5, dur: 3.8 },
     { key: "shadcn_sky", target: `github-3d-skyline?nocap=1&payload=${SHADCN_PAYLOAD}`, start: 10.2, dur: 3.8 },
     { key: "finale3d", target: path.join(REPO_ROOT, "trailer/finale-stage.html"), start: 0.0, dur: 6.2 },
@@ -318,8 +318,8 @@ print("  • Decoding 16:9 3D physical-world & Three.js Finale clips into memory
 CLIPS_16 = {
     k: decode_frames(os.path.join(CLIP_DIR, f"{k}.mp4"), 1920, 1080, max_frames=(195 if k == "finale3d" else 125))
     for k in [
-        "tower", "tank", "domino", "iceberg", "icecube", "wiretap",
-        "weeks", "crime", "mapspot", "glass", "scale",
+        "tower", "vox", "domino", "processor", "crystal", "dossier",
+        "attention", "crime", "mapspot", "glass", "lever",
         "shadcn_mac", "shadcn_sky", "finale3d"
     ]
 }
@@ -486,21 +486,21 @@ F_PILL_16 = load_mono(19)
 F_CMD_16 = load_mono(26)
 
 PHYSICAL_9 = [
-    ("tank",    "01 · DRAINING GLASS TANK",       True),
+    ("vox",     "01 · MAPPING VANCOUVER",         True),
     ("domino",  "02 · 1.3 KM DESERT DOMINOES",    True),
-    ("iceberg", "03 · BELOW THE WATERLINE",       False),
-    ("icecube", "04 · 32°F LATENT POTENTIAL",     True),
-    ("wiretap", "05 · REEL-TO-REEL WIRETAP",      False),
-    ("weeks",   "06 · 4,000 WEEKS IN PAPER",      True),
+    ("processor", "03 · INSIDE A PROCESSOR",      False),
+    ("crystal",   "04 · A RAINBOW IN A CRYSTAL",  True),
+    ("dossier",   "05 · THE GEORGE YARD DOSSIER", False),
+    ("attention", "06 · INSIDE A TRANSFORMER",    False),
     ("crime",   "07 · 3D CRIME ROOM MAQUETTE",    False),
     ("mapspot", "08 · ALPINE RELIEF SEARCHLIGHT", False),
     ("glass",   "09 · REFRACTIVE SERIF SCULPTURE",True),
 ]
 
 WALL_12 = [
-    "tower", "tank", "domino", "iceberg",
-    "icecube", "wiretap", "weeks", "crime",
-    "mapspot", "scale", "glass", "shadcn_mac"
+    "tower", "vox", "domino", "processor",
+    "crystal", "dossier", "attention", "crime",
+    "mapspot", "lever", "glass", "shadcn_mac"
 ]
 
 def build_wall_frame(f_idx):

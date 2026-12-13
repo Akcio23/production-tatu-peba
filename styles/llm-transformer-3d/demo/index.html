@@ -1,413 +1,663 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>34 · Three.js 3D Attention Matrix & Tokens — explainer-video</title>
+<meta charset="utf-8">
+<title>Inside an LLM — The river broke its…</title>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
 </head>
 <body>
 <script type="module">
-  import { ExplainerStage } from "/core/runtime/stage.js";
-  import { TAU, clamp, lerp, spring, springStagger, Easing, withAlpha } from "/core/runtime/motion.js";
-  import { resolveScene, drawCutTransition, drawStyledCaptions, drawCinemaAtmosphere } from "/core/runtime/cinema.js";
-  import { createThreeStage, THREE } from "/core/runtime/three-helpers.js";
+import * as THREE from "three";
+import { RoundedBoxGeometry } from "/node_modules/three/examples/jsm/geometries/RoundedBoxGeometry.js";
+import { ExplainerStage } from "/core/runtime/stage.js";
+import { clamp, createRng, lerp, smoothstep as ramp, stagger } from "/core/runtime/motion.js";
 
-  const DURATION = 20;
-  const SCENES = [
-    { id: "tokens", start: 0.0, end: 5.0 },
-    { id: "attention", start: 5.0, end: 10.0 },
-    { id: "layers", start: 10.0, end: 15.0 },
-    { id: "softmax", start: 15.0, end: 20.0 },
-  ];
+const chapters = [
+  { start: 0, end: 4, title: "Inside an LLM" },
+  { start: 4, end: 8, title: "Token embeddings" },
+  { start: 8, end: 12.5, title: "Self-attention" },
+  { start: 12.5, end: 17, title: "Transformer layers" },
+  { start: 17, end: 21.5, title: "Softmax" },
+  { start: 21.5, end: 24, title: "The next token" }
+];
+const st = new ExplainerStage({
+  id: "llm-transformer-3d", title: document.title, duration: 24, fps: 30, bg: "#080808", chapters,
+  events: [
+    { t: 0.1, sfx: "sub_drop" }, { t: 3.75, sfx: "whoosh" },
+    { t: 4.6, sfx: "radar_ping" }, { t: 7.84, sfx: "whoosh" },
+    { t: 10.32, sfx: "chime" }, { t: 12.35, sfx: "whoosh" },
+    { t: 14.1, sfx: "riser" }, { t: 17, sfx: "impact" }, { t: 21.82, sfx: "chime" }
+  ]
+});
+st.meta.bgm = "editorial_pulse";
+st.meta.narration = "How does a language model finish a sentence? Each token starts with a vector of numbers. Attention lets the word its draw on river for context. Layer after layer, the model updates these vectors. Softmax turns the final scores into probabilities. Here, the most likely next word is banks.";
 
-  const CAPTIONS = [
-    { start: 0.4, end: 4.7, text: "Every word enters the model as a high-dimensional 3D token vector." },
-    { start: 5.2, end: 9.7, text: "Multi-head attention beams link 'bank' to 'river' instead of a financial vault." },
-    { start: 10.3, end: 14.7, text: "Signals cascade through stacked 3D feed-forward tensor layers along the Z-axis." },
-    { start: 15.3, end: 19.6, text: "At the output head, Softmax towers lock onto the top next token at 94.2%." },
-  ];
+const paper = "#FAF9F5", blue = "#58C4DD", gold = "#FFE36A", red = "#FC6255", green = "#83C167";
+const serif = '"Times New Roman", "Liberation Serif", Times, serif';
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+const ctx = st.ctx;
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+renderer.setPixelRatio(1);
+renderer.setClearColor(0x000000, 0);
+renderer.setSize(st.W, st.H, false);
+st.onResize((w, h) => renderer.setSize(w, h, false));
+const scene = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera();
+const key = new THREE.DirectionalLight(0xfff6e8, 3.15);
+const rim = new THREE.DirectionalLight(0xc9e7ff, 2.65);
+scene.add(key, rim, new THREE.HemisphereLight(0xf7faff, 0x85859a, 0.94));
 
-  const EVENTS = [
-    { t: 0.3, sfx: "sub_hit" },
-    { t: 1.3, sfx: "whoosh" },
-    { t: 5.0, sfx: "shutter" },
-    { t: 6.0, sfx: "ping" },
-    { t: 10.0, sfx: "whoosh" },
-    { t: 11.5, sfx: "riser" },
-    { t: 15.0, sfx: "impact" },
-    { t: 16.6, sfx: "chime" },
-  ];
-
-  const C = { bg: "#060916", blue: "#60A5FA", violet: "#C084FC", emerald: "#34D399", gold: "#FBBF24" };
-
-  const stage = new ExplainerStage({
-    id: "llm-transformer-3d",
-    title: "Inside a 3D Transformer: From Token Cubes to 94.2% Next-Token Prediction",
-    duration: DURATION,
-    fps: 30,
-    bg: C.bg,
-    captions: CAPTIONS,
-    events: EVENTS,
+// Off-axis framing keeps the perspective vanishing point on the diagram, even
+// when the right third of a landscape composition belongs to the title.
+function lens(cx, cy, distance, pixelsPerUnit) {
+  cam.position.set(0, 0, distance);
+  cam.near = distance / 100;
+  cam.far = distance * 3;
+  cam.fov = 360 / Math.PI * Math.atan(st.H / (2 * distance * pixelsPerUnit));
+  cam.setViewOffset(st.W, st.H, st.W / 2 - cx, st.H / 2 - cy, st.W, st.H);
+  cam.updateMatrixWorld();
+}
+function project(point) {
+  const p = point.clone().project(cam);
+  return { x: (1 + p.x) * st.W / 2, y: (1 - p.y) * st.H / 2 };
+}
+function expose() {
+  renderer.render(scene, cam);
+  ctx.drawImage(renderer.domElement, 0, 0);
+}
+function label(text, x, y, size, width, color = paper, alpha = 1, role = "label") {
+  if (alpha <= 0) return;
+  st.drawText(text, x, y, {
+    align: "center", baseline: "middle", family: serif, weight: 400, size, maxWidth: width,
+    color, alpha, role, shadowColor: "#000", shadowBlur: 5
   });
-  stage.meta.narration = CAPTIONS.map((c) => c.text).join(" ");
-  stage.meta.bgm = "cyber_grid";
+}
+function heading(text, alpha = 1) {
+  label(text, st.W / 2, st.safe.top + (st.isPortrait ? 116 : 60),
+    st.isPortrait ? 108 : 106, st.safe.w - 24, paper, alpha, "headline");
+}
+function stroke(points, color, width, alpha = 1) {
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  ctx.strokeStyle = color;
+  ctx.lineWidth = width;
+  ctx.beginPath();
+  points.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+  ctx.stroke();
+  ctx.restore();
+}
+function add(parent, geometry, material) {
+  const mesh = new THREE.Mesh(geometry, material);
+  parent.add(mesh);
+  return mesh;
+}
+function group(parent = scene) {
+  const g = new THREE.Group();
+  parent.add(g);
+  return g;
+}
+const basic = options => new THREE.MeshBasicMaterial(options);
+const solid = (color, map = null) => new THREE.MeshStandardMaterial({
+  color, map, roughness: 0.39, metalness: 0.1
+});
+const box = new THREE.BoxGeometry();
+const plane = new THREE.PlaneGeometry();
+const sphere = new THREE.SphereGeometry(1, 24, 16);
+const edges = new THREE.EdgesGeometry(box);
+function outline(mesh, color, opacity) {
+  const line = new THREE.LineSegments(edges, new THREE.LineBasicMaterial({
+    color, transparent: true, opacity, depthWrite: false
+  }));
+  mesh.add(line);
+  return line;
+}
 
-  const three = createThreeStage(stage, {
-    alpha: true,
-    fov: 40,
-    exposure: 1.26,
-    rimColor: 0x60a5fa,
-    fillColor: 0xc084fc,
-    rimIntensity: 3.2,
-    fillIntensity: 2.1,
-  });
+// These grayscale maps modulate the light on the surfaces in local UVs.
+function finish(canvas) {
+  const texture = new THREE.CanvasTexture(canvas);
+  texture.colorSpace = THREE.SRGBColorSpace;
+  texture.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+  return texture;
+}
+function shadeMap(stops, horizontal = false) {
+  const canvas = document.createElement("canvas");
+  canvas.width = canvas.height = 256;
+  const g = canvas.getContext("2d");
+  const grad = g.createLinearGradient(0, 0, horizontal ? 256 : 72, horizontal ? 0 : 230);
+  for (const [at, level] of stops) grad.addColorStop(at, `rgb(${level},${level},${level})`);
+  g.fillStyle = grad;
+  g.fillRect(0, 0, 256, 256);
+  return finish(canvas);
+}
+const silver = shadeMap([[0, 204], [0.05, 244], [0.64, 255], [0.94, 192], [1, 130]], true);
+const satin = shadeMap([[0, 255], [0.27, 235], [0.78, 187], [1, 153]]);
 
-  const grid = new THREE.GridHelper(30, 34, 0x1d4ed8, 0x0f172a);
-  grid.position.y = -2.25;
-  three.scene.add(grid);
-
-  // 1. Build 6 Glowing 3D Input Token Cubes at z = +4.2
-  const TOKENS = [
-    { word: "The", id: "#0412", hex: "#C084FC", col: 0xc084fc },
-    { word: "river", id: "#8821", hex: "#60A5FA", col: 0x60a5fa },
-    { word: "bank", id: "#3904", hex: "#FBBF24", col: 0xfbbf24 },
-    { word: "held", id: "#5119", hex: "#C084FC", col: 0xc084fc },
-    { word: "deep", id: "#7740", hex: "#34D399", col: 0x34d399 },
-    { word: "water", id: "#9206", hex: "#60A5FA", col: 0x60a5fa },
-  ];
-
-  function makeTokenTexture(tk) {
-    const cv = document.createElement("canvas");
-    cv.width = 256;
-    cv.height = 256;
-    const g = cv.getContext("2d");
-    g.fillStyle = "#0B1124";
-    g.fillRect(0, 0, 256, 256);
-    g.strokeStyle = tk.hex;
-    g.lineWidth = 12;
-    g.strokeRect(10, 10, 236, 236);
-
-    g.fillStyle = tk.hex;
-    g.font = "800 26px ui-monospace, Menlo, monospace";
-    g.fillText(`TOK ${tk.id}`, 28, 54);
-
-    g.fillStyle = "#FFFFFF";
-    g.font = "900 58px Inter, sans-serif";
-    g.fillText(tk.word, 28, 138);
-
-    for (let i = 0; i < 8; i++) {
-      const h = 16 + ((i * 37 + tk.word.length * 19) % 36);
-      g.fillStyle = i % 2 === 0 ? tk.hex : "rgba(255,255,255,0.45)";
-      g.fillRect(28 + i * 25, 222 - h, 17, h);
+// Each of the nine prints is a real matrix-vector product, rounded for display.
+// Separate the sign from the next coefficient and light the corresponding output.
+function matrixPrint(seed) {
+  const rand = createRng(seed);
+  const sheet = document.createElement("canvas");
+  sheet.width = 1920;
+  sheet.height = 1500;
+  const g = sheet.getContext("2d");
+  const wash = g.createLinearGradient(0, 0, 1420, 1500);
+  wash.addColorStop(0, "#202022");
+  wash.addColorStop(0.56, "#101012");
+  wash.addColorStop(1, "#060608");
+  g.fillStyle = wash;
+  g.fillRect(0, 0, sheet.width, sheet.height);
+  g.font = 'bold 23px "Times New Roman", serif';
+  g.textAlign = "center";
+  g.textBaseline = "middle";
+  const number = v => (v <= -0.005 ? "−" : "+") + Math.abs(v).toFixed(2).replace(/^0/, "");
+  for (let k = 0; k < 9; k++) {
+    g.save();
+    g.translate(640 * (k % 3), 500 * Math.floor(k / 3));
+    g.strokeStyle = "#DCD9D0";
+    g.lineWidth = 4;
+    g.strokeRect(2, 2, 636, 496);
+    const hot = 1 + Math.floor(rand() * 7);
+    const input = Array.from({ length: 9 }, () => (2 + Math.floor(16 * rand())) / 100);
+    g.fillStyle = "#52441A";
+    g.fillRect(24, 55 + 44 * hot, 433, 37);
+    g.fillRect(580, 55 + 44 * hot, 48, 37);
+    for (let r = 0; r < 9; r++) {
+      const y = 74 + 44 * r;
+      let sum = 0;
+      for (let c = 0; c < 9; c++) {
+        const v = Math.round(194 * rand() - 97) / 100;
+        sum += v * input[c];
+        g.globalAlpha = r === hot ? 1 : 0.55 + 0.45 * Math.abs(v);
+        g.fillStyle = r === hot ? "#FFEB82" : v < 0 ? "#FF8073" : "#78E4DC";
+        g.fillText(number(v), 48 + 48 * c, y);
+      }
+      g.globalAlpha = 1;
+      g.fillStyle = "#F7F1C7";
+      g.fillText(number(input[r]), 504, y);
+      g.fillStyle = r === hot ? "#FFFF62" : "#EAE8DF";
+      g.fillText(number(sum), 604, y, 45);
     }
-    const tex = new THREE.CanvasTexture(cv);
-    tex.colorSpace = THREE.SRGBColorSpace;
-    return tex;
+    g.lineWidth = 3;
+    for (const [x, dir] of [[19,1],[461,-1],[478,1],[530,-1],[578,1],[630,-1]]) {
+      g.beginPath();
+      g.moveTo(x + 9 * dir, 46);
+      g.lineTo(x, 46);
+      g.lineTo(x, 454);
+      g.lineTo(x + 9 * dir, 454);
+      g.stroke();
+    }
+    g.fillStyle = paper;
+    g.font = 'bold 36px "Times New Roman", serif';
+    g.fillText("=", 554, 250);
+    g.restore();
   }
+  return finish(sheet);
+}
+const prints = [matrixPrint(13), matrixPrint(31), matrixPrint(73)];
+const stack = group();
+stack.renderOrder = 30;
+// Use a physical strip for the illuminated edge. A one-pixel WebGL outline
+// almost disappears when a steeply angled layer is viewed on a small screen.
+function borderLoop(path, x, y) {
+  path.moveTo(-x, -y);
+  path.lineTo(-x, y);
+  path.lineTo(x, y);
+  path.lineTo(x, -y);
+  path.closePath();
+  return path;
+}
+const border = borderLoop(new THREE.Shape(), 3.2, 2.5);
+border.holes.push(borderLoop(new THREE.Path(), 3.15, 2.45));
+const borderGeometry = new THREE.ShapeGeometry(border);
+const layers = Array.from({ length: 6 }, (_, i) => {
+  const page = group(stack);
+  const slab = add(page, box, solid("#DDDBD6", silver));
+  slab.material.transparent = true;
+  slab.material.depthWrite = false;
+  slab.material.side = THREE.FrontSide;
+  const face = add(page, plane, basic({
+    map: prints[i % 3], transparent: true, depthWrite: false
+  }));
+  face.scale.set(6.4, 5, 1);
+  const edge = outline(slab, paper, 0.42);
+  const active = add(page, borderGeometry, basic({ color: gold, transparent: true, depthWrite: false }));
+  active.position.z = 0.075;
+  // Back-to-front compositing is explicit, including on nearly edge-on pages.
+  page.renderOrder = 3 * i;
+  slab.renderOrder = 0;
+  face.renderOrder = 1;
+  edge.renderOrder = 2;
+  active.renderOrder = 3;
+  return { page, slab, face, edge, active };
+});
+// The translucent extensions have separate, slim silver leading edges. The
+// broad surfaces must stay almost clear or they bleach the matrix underneath.
+const leaves = Array.from({ length: 5 }, (_, i) => {
+  const sheet = add(stack, box, basic({ color: paper, transparent: true, depthWrite: false }));
+  sheet.scale.set(6.4, 5, 0.2);
+  const spine = add(sheet, plane, basic({ color: paper, transparent: true, depthWrite: false }));
+  spine.rotation.y = -Math.PI / 2;
+  spine.position.x = -0.501;
+  sheet.renderOrder = 30 + i * 2;
+  spine.renderOrder = sheet.renderOrder + 1;
+  return { sheet, spine };
+});
 
-  const tokenMeshes = TOKENS.map((tk, i) => {
-    const x = (i - 2.5) * 1.48;
-    const tex = makeTokenTexture(tk);
-    const sideMat = new THREE.MeshStandardMaterial({
-      color: 0x111a33, emissive: tk.col, emissiveIntensity: 0.25, metalness: 0.65, roughness: 0.28,
-    });
-    const faceMat = new THREE.MeshBasicMaterial({ map: tex });
-    const mesh = new THREE.Mesh(
-      new THREE.BoxGeometry(1.16, 0.96, 0.96),
-      [sideMat, sideMat, sideMat, sideMat, faceMat, faceMat]
-    );
-    mesh.position.set(x, -0.35, 4.2);
-    mesh.userData = { baseX: x, baseY: -0.35, baseZ: 4.2 };
-    three.scene.add(mesh);
-    return mesh;
+function bookend(t, closing) {
+  const { isPortrait: p, W, H, safe: s } = st;
+  const u = closing ? t - 21.5 : t;
+  const push = closing ? 0 : ramp(3.35, 4, u);
+  const open = closing ? 0.13 + 0.7 * ramp(0, 2.6, u) : ramp(-0.5, 3.9, u);
+  const gap = 0.76 + 0.42 * open;
+  const distance = 25 - 3.5 * open - 10 * push;
+  const scale = (p ? 116 : 135) * (1 + 0.046 * open + 1.1 * push ** 2);
+  const cx = p ? W / 2 + 116 : 745;
+  const cy = p ? s.top + 421 : H / 2;
+  lens(lerp(cx, W / 2, push), lerp(cy, H / 2, push), distance, scale);
+  stack.rotation.set(0.049 - 0.094 * open, 0.72 - 0.24 * open - 0.38 * push, 0, "XYZ");
+  layers.forEach(({ page, slab, face, edge, active }, i) => {
+    active.visible = false;
+    page.position.z = (i - 5) * gap;
+    slab.scale.set(6.4, 5, gap * 0.945);
+    slab.material.opacity = 1;
+    slab.material.color.setScalar(0.53 + i * 0.064);
+    face.position.z = slab.scale.z / 2 + 0.004;
+    face.material.opacity = 1;
+    face.material.color.setScalar(i === 5 ? 1 : 0.055);
+    edge.material.color.set(paper);
+    edge.material.opacity = i === 5 ? 0.85 : 0.25;
   });
+  leaves.forEach(({ sheet, spine }, i) => {
+    sheet.position.z = (i + 1) * (0.77 + 0.18 * open);
+    sheet.material.opacity = (0.036 - 0.005 * i) * (1 - push);
+    spine.material.opacity = (0.035 + i * 0.009) * (1 - push);
+  });
+  expose();
+  const x = p ? W / 2 : s.right - 316;
+  const w = p ? s.w - 44 : 616;
+  if (!closing) {
+    const alpha = 1 - ramp(3.03, 3.35, u);
+    label("Inside an", x, p ? 1120 : 358, p ? 190 : 170, w, paper, alpha, "headline");
+    label("LLM", x, (p ? 1420 : 675) - 15 * open, p ? 342 : 300, w, paper, alpha, "headline");
+  } else {
+    const reveal = ramp(0.18, 0.63, u);
+    label("The river", x, p ? 1092 : 302, p ? 155 : 138, w);
+    label("broke its", x, p ? 1284 : 497, p ? 155 : 138, w);
+    label("banks", x, (p ? 1508 : 737) + 25 * (1 - reveal), p ? 244 : 224, w, gold, reveal, "prediction");
+    const y = p ? 1646 : 865, half = p ? 281 : 258;
+    stroke([[x - half, y], [x - half + 2 * half * ramp(0.5, 1.05, u), y]], gold, 4);
+  }
+}
 
-  // 2. Build 4 Translucent 3D Transformer Layer Slabs along Z-axis + 96 Tensor Sub-Cubes
-  const LAYER_Z = [2.0, 0.1, -1.8, -3.7];
-  const layerSlabs = [];
-  const tensorNodes = [];
-  const slabGeo = new THREE.BoxGeometry(8.8, 3.3, 0.2);
-  const slabEdgesGeo = new THREE.EdgesGeometry(slabGeo);
-  const nodeGeo = new THREE.BoxGeometry(0.32, 0.32, 0.32);
+// The same four physical tokens stay in view as the columns retract and the
+// camera lowers to reveal paths between them. Coordinates are in token pitches.
+const words = ["The", "river", "broke", "its"];
+const inks = ["#D5DBE0", blue, green, gold];
+const vectors = [
+  [0.19, -0.43, 0.81, -0.17, 0.32],
+  [-0.72, 0.51, 0.36, 0.68, -0.29],
+  [0.43, 0.27, -0.59, -0.38, 0.74],
+  [-0.31, 0.84, 0.16, -0.53, 0.42]
+];
+const tokens = group();
+const bevel = new RoundedBoxGeometry(1, 1, 1, 2, 0.028);
+const enamel = shadeMap([[0, 255], [0.32, 197], [0.86, 129], [1, 164]]);
+const cubes = words.map((word, i) => {
+  const body = add(tokens, bevel, solid(inks[i], satin));
+  const front = add(body, plane, basic({ color: inks[i], map: enamel }));
+  front.scale.set(0.957, 0.957, 1);
+  front.position.z = 0.501;
+  // A segment lights up with its coordinate in the column below.
+  const ticks = vectors[i].map((_, j) => {
+    const tick = add(body, plane, basic({ color: inks[i] }));
+    tick.scale.x = 0.148;
+    tick.position.set(0.17 * (j - 2), -0.385, 0.504);
+    return tick;
+  });
+  return { body, front, ticks };
+});
+function scan(t, i, r) {
+  return Math.exp(-(((t - 5.46) * 3.9 - r - i * 0.54) ** 2) * 1.7);
+}
+function vector(i, x, startY, bottom, pitch, t, exit) {
+  const p = st.isPortrait;
+  const arrive = stagger(t, i, 4.28, 0.11, 0.62);
+  const a = arrive * (1 - exit);
+  if (!a) return;
+  const y = (p ? 808 : 588) - 25 * (1 - arrive) + 22 * exit;
+  const half = pitch * (p ? 0.395 : 0.27);
+  const tip = lerp(startY, y - 19, arrive);
+  stroke([[x, startY], [x, tip]], inks[i], 3, a);
+  stroke([[x - 10, tip - 15], [x, tip], [x + 10, tip - 15]], inks[i], 3, a * arrive);
+  for (const side of [-1, 1]) {
+    const outer = x + half * side, inner = outer - (p ? 16 : 20) * side;
+    stroke([[inner, y], [outer, y], [outer, bottom], [inner, bottom]], paper, 4, a);
+  }
+  const rowH = (bottom - y) / 6;
+  for (let r = 0; r < 6; r++) {
+    const fade = stagger(t, r, 4.52 + i * 0.11, 0.087, 0.32) * (1 - exit);
+    const cy = y + rowH * (r + 0.5);
+    if (r === 4) {
+      // Some serif fonts omit the vertical ellipsis glyph.
+      ctx.save();
+      ctx.globalAlpha = fade;
+      ctx.fillStyle = paper;
+      for (const offset of [-1, 0, 1]) {
+        ctx.beginPath();
+        ctx.arc(x, cy + offset * (p ? 17 : 13), p ? 3.4 : 2.7, 0, 2 * Math.PI);
+        ctx.fill();
+      }
+      ctx.restore();
+      continue;
+    }
+    const v = vectors[i][Math.min(4, r)];
+    const light = scan(t, i, r);
+    const value = (v < 0 ? "−" : "+") + Math.abs(v).toFixed(2);
+    const ink = new THREE.Color(v < 0 ? "#FF9085" : "#81DBCF");
+    ink.lerp(new THREE.Color(gold), light);
+    label(value, x, cy, (p ? 57 : 47) + light * 6,
+      2 * half - 28, ink.getStyle(), fade, "component");
+  }
+}
 
-  LAYER_Z.forEach((zPos, lIdx) => {
-    const grp = new THREE.Group();
-    grp.position.set(0, -0.1, zPos);
-    const colHex = lIdx % 2 === 0 ? 0x60a5fa : 0xc084fc;
-    const slabMat = new THREE.MeshStandardMaterial({
-      color: colHex, emissive: colHex, emissiveIntensity: 0.14, transparent: true, opacity: 0.18, roughness: 0.2, metalness: 0.5,
-    });
-    const slab = new THREE.Mesh(slabGeo, slabMat);
-    grp.add(slab);
-
-    const wire = new THREE.LineSegments(
-      slabEdgesGeo,
-      new THREE.LineBasicMaterial({ color: colHex, transparent: true, opacity: 0.65 })
-    );
-    grp.add(wire);
-
-    for (let r = 0; r < 4; r++) {
-      for (let c = 0; c < 6; c++) {
-        const nMat = new THREE.MeshStandardMaterial({
-          color: colHex, emissive: lIdx === 3 ? 0x34d399 : colHex, emissiveIntensity: 0.35, metalness: 0.4, roughness: 0.3,
-        });
-        const nMesh = new THREE.Mesh(nodeGeo, nMat);
-        nMesh.position.set((c - 2.5) * 1.28, (r - 1.5) * 0.68, 0);
-        nMesh.userData = { layer: lIdx, row: r, col: c };
-        grp.add(nMesh);
-        tensorNodes.push(nMesh);
+const connections = group();
+// Value flow goes from earlier tokens to later positions. Three depth planes
+// separate the heads, with one thick, uninterrupted path from river to its.
+const tilt = 0.205;
+const tokenSize = p => p ? 0.78 : 0.65;
+function attentionPaths(p) {
+  const paths = [];
+  // Local +Y through the centre of the upper face, after the cube tilts.
+  const top = 0.44 * tokenSize(p);
+  const y = top * Math.cos(tilt), z = top * Math.sin(tilt);
+  for (let dest = 1; dest < 4; dest++) {
+    for (let src = 0; src < dest; src++) {
+      for (let head = 0; head < 3; head++) {
+        const focus = src === 1 && dest === 3 && head === 1;
+        const lane = head - 1;
+        const h = (focus ? 2.45 : 0.53 + 0.46 * (dest - src) + lane * 0.14) * (p ? 1.46 : 0.46);
+        const x0 = src - 1.5 + (focus ? 0 : 0.09 * (dest - 2) + lane * 0.048);
+        const x1 = dest - 1.5 + 0.11 * (src - 1) + lane * 0.048;
+        const curve = new THREE.CubicBezierCurve3(
+          V(x0, y - lane * 0.018, z + lane * 0.09), V(x0, h * 1.28, z + lane * 0.53),
+          V(x1, h * 1.28, z + lane * 0.53), V(x1, y - lane * 0.018, z + lane * 0.09)
+        );
+        const ink = focus ? gold : [blue, green, red][head];
+        const radius = (focus ? 0.017 : 0.005 + 0.001 * head) * (p ? 1.56 : 1);
+        const tubeGeo = new THREE.TubeGeometry(curve, 112, radius, 8, false);
+        if (focus) {
+          // Carry the source colour into the value received by "its".
+          const colors = [];
+          for (let j = 0; j <= 112; j++) {
+            const color = new THREE.Color(blue).lerp(new THREE.Color(gold), ramp(0.12, 0.62, j / 112));
+            for (let k = 0; k <= 8; k++) colors.push(color.r, color.g, color.b);
+          }
+          tubeGeo.setAttribute("color", new THREE.Float32BufferAttribute(colors, 3));
+        }
+        const tube = add(connections, tubeGeo, basic({
+          color: focus ? 0xffffff : ink, vertexColors: focus, transparent: true, depthWrite: false
+        }));
+        const pulse = add(connections, sphere, basic({ color: focus ? paper : ink }));
+        pulse.scale.setScalar(radius * 2.3);
+        tube.renderOrder = focus ? 2 : 1;
+        const arrow = focus ? add(connections, new THREE.ConeGeometry(radius * 3.6, radius * 7, 24),
+          basic({ color: gold })) : null;
+        const start = focus ? 9.27 : 7.76 + dest * 0.11 + head * 0.062 + src * 0.073;
+        paths.push({ tube, pulse, arrow, curve, radius, start });
       }
     }
-    three.scene.add(grp);
-    layerSlabs.push({ grp, slabMat, wire });
-  });
-
-  // 3. Build 24 Curved Glowing 3D Self-Attention Beams + Racing Photon Pulses
-  const BEAMS_SPEC = [
-    // Primary spotlight arcs from "bank" (2) -> "river" (1) & "water" (5)
-    { a: [2, 4.2], b: [1, 4.2], h: 1.95, col: 0xfbbf24, rad: 0.068 },
-    { a: [2, 4.2], b: [5, 4.2], h: 2.35, col: 0x34d399, rad: 0.056 },
-    { a: [1, 4.2], b: [5, 4.2], h: 1.65, col: 0x60a5fa, rad: 0.042 },
-    { a: [2, 4.2], b: [4, 4.2], h: 1.45, col: 0xfbbf24, rad: 0.040 },
-    { a: [0, 4.2], b: [2, 4.2], h: 1.35, col: 0xc084fc, rad: 0.032 },
-    { a: [3, 4.2], b: [5, 4.2], h: 1.50, col: 0x60a5fa, rad: 0.034 },
-  ];
-  // Add 18 cross-layer attention beams (total = 24 beams!)
-  for (let k = 0; k < 18; k++) {
-    const srcIdx = k % 6;
-    const dstIdx = (k * 2 + 1) % 6;
-    const z0 = k < 6 ? 4.2 : k < 12 ? 2.0 : 0.1;
-    const z1 = k < 6 ? 2.0 : k < 12 ? 0.1 : -1.8;
-    const paletteCols = [0x60a5fa, 0xc084fc, 0x34d399, 0xfbbf24];
-    BEAMS_SPEC.push({
-      a: [srcIdx, z0],
-      b: [dstIdx, z1],
-      h: 0.85 + (k % 4) * 0.35,
-      col: paletteCols[k % 4],
-      rad: 0.028,
-    });
   }
-
-  const beamsGroup = new THREE.Group();
-  three.scene.add(beamsGroup);
-  const photonGeo = new THREE.SphereGeometry(0.095, 10, 10);
-
-  const beamObjs = BEAMS_SPEC.map((sp, idx) => {
-    const p0 = new THREE.Vector3((sp.a[0] - 2.5) * 1.48, 0.12, sp.a[1]);
-    const p1 = new THREE.Vector3((sp.b[0] - 2.5) * 1.48, 0.12, sp.b[1]);
-    const mid = new THREE.Vector3((p0.x + p1.x) * 0.5, sp.h, (p0.z + p1.z) * 0.5);
-    const curve = new THREE.QuadraticBezierCurve3(p0, mid, p1);
-    const mat = new THREE.MeshBasicMaterial({ color: sp.col, transparent: true, opacity: 0 });
-    const mesh = new THREE.Mesh(new THREE.TubeGeometry(curve, 24, sp.rad, 8, false), mat);
-    beamsGroup.add(mesh);
-
-    const pMat = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0 });
-    const photon = new THREE.Mesh(photonGeo, pMat);
-    beamsGroup.add(photon);
-    return { curve, mat, pMat, photon, idx, primary: idx < 4 };
-  });
-
-  // 4. Build 3D Softmax Probability Tower at z = -5.8
-  const CANDIDATES = [
-    { tok: "flows", prob: 0.942, col: 0x34d399, hex: "#34D399" },
-    { tok: "currents", prob: 0.031, col: 0x60a5fa, hex: "#60A5FA" },
-    { tok: "shines", prob: 0.016, col: 0xc084fc, hex: "#C084FC" },
-    { tok: "vault", prob: 0.007, col: 0xfbbf24, hex: "#FBBF24" },
-    { tok: "loans", prob: 0.004, col: 0x475569, hex: "#94A3B8" },
-  ];
-  const softmaxGroup = new THREE.Group();
-  softmaxGroup.position.set(0, -1.75, -5.8);
-  three.scene.add(softmaxGroup);
-
-  const probBars = CANDIDATES.map((cd, i) => {
-    const mat = new THREE.MeshStandardMaterial({
-      color: cd.col, emissive: cd.col, emissiveIntensity: i === 0 ? 0.55 : 0.2, metalness: 0.35, roughness: 0.25,
-    });
-    const bar = new THREE.Mesh(new THREE.BoxGeometry(0.92, 1.0, 0.92), mat);
-    bar.position.set((i - 2) * 1.55, 0.5, 0);
-    softmaxGroup.add(bar);
-    return { bar, mat, cd };
-  });
-
-  function drawCalloutLine(ctx, pt3d, boxX, boxY, color) {
-    if (!pt3d.visible) return;
-    ctx.save();
-    ctx.strokeStyle = color;
-    ctx.lineWidth = 2.4;
-    ctx.beginPath();
-    ctx.moveTo(pt3d.x, pt3d.y);
-    ctx.lineTo(boxX, boxY);
-    ctx.stroke();
-    ctx.fillStyle = color;
-    ctx.beginPath();
-    ctx.arc(pt3d.x, pt3d.y, 5.5, 0, TAU);
-    ctx.fill();
-    ctx.restore();
-  }
-
-  stage.start((t) => {
-    const { ctx, W, H, isPortrait, safe } = stage;
-    const { index: act, localT, progress: p } = resolveScene(t, SCENES);
-
-    stage.wrapper.style.background =
-      act === 2
-        ? "radial-gradient(circle at 50% 38%, #1e1b4b 0%, #090d20 58%, #04060e 100%)"
-        : "radial-gradient(circle at 50% 30%, #0f284d 0%, #060916 60%, #03050c 100%)";
-
-    const zPull = isPortrait ? 4.4 : 0;
-
-    // Animate 3D Token Cubes
-    tokenMeshes.forEach((m, i) => {
-      const pop = act === 0 ? clamp(springStagger(localT, i, 0.15, 0.12, { stiffness: 165, damping: 16 }), 0, 1.05) : 1;
-      const hover = Math.sin(t * 2.2 + i * 0.8) * 0.08;
-      m.position.y = lerp(-2.4, m.userData.baseY, pop) + hover;
-      m.rotation.y = Math.sin(t * 0.9 + i) * 0.09;
-      m.scale.setScalar(clamp(pop, 0.01, 1.05));
-    });
-
-    // Animate 96 Internal 3D Tensor Sub-Cubes & Layer Slabs
-    layerSlabs.forEach((ls, lIdx) => {
-      const activeBoost = act === 2 ? 0.34 : 0.16;
-      ls.slabMat.opacity = activeBoost;
-    });
-    tensorNodes.forEach((nd) => {
-      const wave = 0.5 + 0.5 * Math.sin(t * 5.2 - nd.userData.layer * 1.2 + nd.userData.col * 0.6 + nd.userData.row * 0.4);
-      const scaleZ = act === 2 ? 0.8 + wave * 2.6 : 0.7 + wave * 0.9;
-      nd.scale.set(1, 1, scaleZ);
-      nd.material.emissiveIntensity = 0.2 + wave * (act === 2 ? 0.85 : 0.35);
-    });
-
-    // Animate 24 Self-Attention Beams & Photon Spheres
-    const beamTarget = act === 0 ? clamp((localT - 3.2) / 1.4, 0, 0.35) : act === 1 ? 0.92 : act === 2 ? 0.55 : 0.32;
-    beamObjs.forEach((bm) => {
-      bm.mat.opacity = bm.primary ? beamTarget : beamTarget * 0.55;
-      bm.pMat.opacity = beamTarget > 0.15 ? 0.95 : 0;
-      const u = ((t * (bm.primary ? 0.72 : 0.48) + bm.idx * 0.13) % 1 + 1) % 1;
-      bm.photon.position.copy(bm.curve.getPoint(u));
-    });
-
-    // Animate 3D Softmax Output Probability Bars
-    probBars.forEach((pb, i) => {
-      const grow = act === 3 ? Easing.easeOutBack(clamp((localT - i * 0.08) / 1.1, 0, 1), 1.25) : 0.18;
-      const targetH = i === 0 ? 3.55 : 0.32 + pb.cd.prob * 12;
-      const h = Math.max(0.18, targetH * grow);
-      pb.bar.scale.y = h;
-      pb.bar.position.y = h * 0.5;
-    });
-
-    // 4-Act 3D Camera Rig Choreography
-    if (act === 0) {
-      three.camera.position.set(lerp(-3.1, 1.4, Easing.easeInOutCubic(p)), lerp(1.9, 1.45, p), 9.6 + zPull);
-      three.camera.lookAt(0, isPortrait ? 0.35 : -0.1, 1.8);
-    } else if (act === 1) {
-      three.camera.position.set(lerp(7.6, 5.2, p), 2.55, 5.8 + zPull * 0.82);
-      three.camera.lookAt(0, isPortrait ? 0.75 : 0.35, 2.2);
-    } else if (act === 2) {
-      three.camera.position.set(lerp(-3.8, 3.4, p), 2.25, lerp(5.4, 1.5, p) + zPull * 0.7);
-      three.camera.lookAt(0, isPortrait ? 0.45 : 0.0, -2.6);
-    } else {
-      const settle = Easing.easeOutCubic(clamp(localT / 1.5, 0, 1));
-      three.camera.position.set(lerp(2.6, 0.2, settle), isPortrait ? 2.35 : 1.75, lerp(0.5, 1.6, settle) + zPull * 0.78);
-      three.camera.lookAt(0, isPortrait ? 0.7 : 0.15, -5.6);
-    }
-
-    three.lights.rim.position.x = 8 * Math.cos(t * 0.5);
-    three.render();
-
-    // Crisp 2D Keynote Typography & Clamped 3D-Projected Callouts
-    const chipY = safe.top + 6;
-    const headY = chipY + (isPortrait ? 84 : 80);
-
-    if (act === 0) {
-      const enter = clamp(localT * 2.2, 0, 1);
-      stage.drawChip("ACT I · 3D TOKEN EMBEDDING SPACE", W * 0.5, chipY, {
-        align: "center", bg: "rgba(96, 165, 250, 0.16)", border: C.blue, color: "#DBEAFE", dotColor: C.blue, size: isPortrait ? 19 : 18, alpha: enter,
-      });
-      stage.drawText("Words Materialize as 3D Vectors", W * 0.5, headY, {
-        size: isPortrait ? 46 : 54, weight: 900, letterSpacing: -1.5, color: "#FFFFFF", align: "center", maxWidth: safe.w - 24, alpha: enter, role: "headline",
-      });
-    } else if (act === 1) {
-      stage.drawChip("ACT II · 24 MULTI-HEAD SELF-ATTENTION ARCS", W * 0.5, chipY, {
-        align: "center", bg: "rgba(251, 191, 36, 0.16)", border: C.gold, color: "#FEF3C7", dotColor: C.gold, size: isPortrait ? 19 : 18,
-      });
-      stage.drawText("Self-Attention Resolves Context in 3D", W * 0.5, headY, {
-        size: isPortrait ? 44 : 52, weight: 900, letterSpacing: -1.5, color: "#FFFFFF", align: "center", maxWidth: safe.w - 24, role: "headline",
-      });
-
-      const ptBank = three.project(tokenMeshes[2].position.clone().add(new THREE.Vector3(0, 0.55, 0)));
-      const ptRiver = three.project(tokenMeshes[1].position.clone().add(new THREE.Vector3(0, 0.55, 0)));
-
-      const c1X = isPortrait ? W * 0.5 : W * 0.3;
-      const c1Y = isPortrait ? safe.top + 150 : safe.top + 145;
-      const c2X = isPortrait ? W * 0.5 : W * 0.72;
-      const c2Y = isPortrait ? safe.top + 224 : safe.top + 145;
-
-      drawCalloutLine(ctx, ptRiver, c1X, c1Y + 40, C.gold);
-      drawCalloutLine(ctx, ptBank, c2X, c2Y + 40, C.emerald);
-
-      stage.drawChip('"bank" -> "river"  ·  ATTN WEIGHT 0.68', c1X, c1Y, {
-        align: "center", bg: "rgba(6, 9, 22, 0.9)", border: C.gold, color: "#FEF08A", dotColor: C.gold, size: 19,
-      });
-      stage.drawChip('"bank" -> "vault"  ·  SUPPRESSED 0.01', c2X, c2Y, {
-        align: "center", bg: "rgba(6, 9, 22, 0.9)", border: C.emerald, color: "#A7F3D0", size: 19,
-      });
-    } else if (act === 2) {
-      stage.drawChip("ACT III · DEEP FEED-FORWARD TENSOR STACK", W * 0.5, chipY, {
-        align: "center", bg: "rgba(192, 132, 252, 0.16)", border: C.violet, color: "#F3E8FF", dotColor: C.violet, size: isPortrait ? 19 : 18,
-      });
-      stage.drawText("4 Transformer Blocks · 96 Live Tensor Nodes", W * 0.5, headY, {
-        size: isPortrait ? 43 : 52, weight: 900, letterSpacing: -1.5, color: "#FFFFFF", align: "center", maxWidth: safe.w - 24, role: "headline",
-      });
-
-      const slabAnchor = three.project(new THREE.Vector3(0, 1.75, -1.8));
-      const pillY = isPortrait ? safe.top + 156 : safe.top + 148;
-      drawCalloutLine(ctx, slabAnchor, W * 0.5, pillY + 40, C.violet);
-      stage.drawChip("MLP ACTIVATION WAVE · GELU + RESIDUAL NORM", W * 0.5, pillY, {
-        align: "center", bg: "rgba(6, 9, 22, 0.9)", border: C.violet, color: "#E9D5FF", dotColor: C.violet, size: 19,
-      });
-    } else {
-      stage.drawChip("ACT IV · SOFTMAX OUTPUT HEAD LOCKUP", W * 0.5, chipY, {
-        align: "center", bg: "rgba(52, 211, 153, 0.18)", border: C.emerald, color: "#D1FAE5", dotColor: C.emerald, size: isPortrait ? 19 : 18,
-      });
-      stage.drawText("Next Token Selected: 'flows' at 94.2%", W * 0.5, headY, {
-        size: isPortrait ? 45 : 54, weight: 900, letterSpacing: -1.6, color: "#FFFFFF", align: "center", maxWidth: safe.w - 24, role: "headline",
-      });
-
-      const topBarWorld = new THREE.Vector3(
-        probBars[0].bar.position.x,
-        -1.75 + probBars[0].bar.scale.y + 0.15,
-        -5.8
-      );
-      const ptTop = three.project(topBarWorld);
-      const callX = isPortrait ? W * 0.5 : clamp(ptTop.x + 80, safe.left + 260, safe.right - 260);
-      const callY = isPortrait ? safe.top + 154 : safe.top + 148;
-
-      drawCalloutLine(ctx, ptTop, callX, callY + 42, C.emerald);
-      stage.drawChip("✓ TOP LOGIT · 'flows' — 94.2% PROBABILITY", callX, callY, {
-        align: "center", bg: "rgba(6, 9, 22, 0.92)", border: C.emerald, color: "#6EE7B7", dotColor: C.emerald, size: 20,
-      });
-
-      const summary = ['"flows" 94.2%', '"currents" 3.1%', '"vault" 0.7%'];
-      if (isPortrait) {
-        summary.forEach((txt, idx) => {
-          stage.drawChip(txt, W * 0.5, safe.top + 232 + idx * 58, {
-            align: "center", bg: "rgba(15, 23, 42, 0.86)", border: idx === 0 ? C.emerald : "rgba(148,163,184,0.35)",
-            color: idx === 0 ? "#ECFDF5" : "#CBD5E1", size: 19,
-          });
-        });
-      } else {
-        summary.forEach((txt, idx) => {
-          stage.drawChip(txt, W * 0.5 + (idx - 1) * 290, H - 178, {
-            align: "center", bg: "rgba(15, 23, 42, 0.88)", border: idx === 0 ? C.emerald : "rgba(148,163,184,0.35)",
-            color: idx === 0 ? "#ECFDF5" : "#CBD5E1", size: 19,
-          });
-        });
+  return paths;
+}
+const paths = [attentionPaths(false), attentionPaths(true)];
+function traceAttention(t, p, focus) {
+  paths.forEach((set, index) => {
+    for (const { tube, pulse, arrow, curve, start, radius } of set) {
+      const f = ramp(start, start + (arrow ? 1.07 : 0.82), t);
+      tube.visible = pulse.visible = Boolean(index) === p && f > 0;
+      if (arrow) arrow.visible = tube.visible && f > 0.07;
+      if (!tube.visible) continue;
+      const head = arrow?.visible ? 3.5 * radius / curve.getLength() : 0;
+      tube.geometry.setDrawRange(0, Math.floor((f - head) * 112) * 8 * 6);
+      tube.material.opacity = arrow ? 1 : 0.63 - 0.38 * focus;
+      const phase = arrow ? ((t - start) / 1.07) % 1 : ((t - start) * 0.76 + start * 0.4) % 1;
+      pulse.position.copy(curve.getPointAt(phase * f));
+      pulse.visible = arrow ? f === 1 && phase < 0.95 : focus < 0.6;
+      if (arrow?.visible) {
+        const tangent = curve.getTangentAt(f);
+        arrow.position.copy(curve.getPointAt(f)).addScaledVector(tangent, -radius * 3.5);
+        arrow.quaternion.setFromUnitVectors(V(0, 1, 0), tangent);
+        arrow.material.color.set(blue).lerp(new THREE.Color(gold), ramp(0.12, 0.62, f));
       }
     }
-
-    drawCinemaAtmosphere(stage, t, { vignette: 0.38, lightLeak: act === 3 ? 0.3 : 0.1 });
-    drawStyledCaptions(stage, t, CAPTIONS, "glass_spatial");
-    drawCutTransition(stage, t, [5.0, 10.0, 15.0], "flash", { color: "#BAE6FD", window: 0.18 });
   });
+}
+function contextLine(alpha) {
+  const { W, isPortrait: p, safe: s } = st;
+  const size = p ? 65 : 60;
+  const parts = ["“its”", "draws context from", "“river”"];
+  ctx.save();
+  ctx.font = `400 ${size}px ${serif}`;
+  const widths = parts.map(str => ctx.measureText(str).width);
+  ctx.restore();
+  const total = widths.reduce((a, b) => a + b, 0) + size * 0.52;
+  const scale = Math.min(1, (s.w - 24) / total);
+  let x = (W - scale * total) / 2;
+  parts.forEach((str, i) => {
+    label(str, x + widths[i] * scale / 2, s.bottom - (p ? 131 : 40), size * scale,
+      widths[i] * scale + 1, [gold, paper, blue][i], alpha, "explanation");
+    x += (widths[i] + size * 0.26) * scale;
+  });
+}
+function tokenShot(t) {
+  const { isPortrait: p, safe: s, W } = st;
+  const exit = ramp(7.34, 7.86, t);
+  const move = ramp(7.72, 8.57, t);
+  const focus = ramp(9.22, 10.34, t);
+  const orbit = ramp(4, 7.7, t) - ramp(8.32, 11.98, t);
+  const pitch = s.w * (p ? 0.235 : 0.229) * (0.97 + 0.043 * orbit + 0.05 * focus);
+  const y = lerp(p ? 538 : 353, p ? 1234 : 731, move);
+  lens(W / 2 + (p ? 6 : 20) * (1 - 2 * orbit), y, 12 - 1.72 * orbit + 1.3 * move, pitch);
+  tokens.rotation.y = 0.103 - 0.206 * orbit;
+  connections.rotation.y = tokens.rotation.y;
+  cubes.forEach(({ body, front, ticks }, i) => {
+    const drop = stagger(t, i, 3.73, 0.07, 0.68);
+    const side = tokenSize(p) * (0.63 + 0.37 * drop);
+    body.position.set(i - 1.5, 0.07 * (1 - drop), 0);
+    body.rotation.set(tilt + (1 - move) * 0.065 * Math.sin(t + i),
+      -0.26 + 0.078 * Math.sin(t * 1.2 + i) + 0.6 * (1 - drop), 0);
+    body.scale.set(side, side * 0.88, side * 0.77);
+    const receive = i === 3 ? Math.exp(-(((t - 10.34) * 5) ** 2)) : 0;
+    const gain = i === 1 || i === 3 ? 1 + 0.55 * focus + 1.35 * receive : 1 - 0.6 * focus;
+    front.material.color.set(inks[i]).multiplyScalar(0.09 * gain);
+    body.material.color.set(inks[i]).multiplyScalar(0.76 * Math.min(1, gain));
+    ticks.forEach((tick, r) => {
+      const light = scan(t, i, r === 4 ? 5 : r);
+      tick.material.color.set(inks[i]).lerp(new THREE.Color(gold), light);
+      tick.scale.y = 0.014 + 0.012 * Math.abs(vectors[i][r]) + 0.022 * light;
+    });
+  });
+  traceAttention(t, p, focus);
+  expose();
+  heading("Token embeddings", 1 - exit);
+  heading("Self-attention", ramp(7.94, 8.44, t));
+  cubes.forEach(({ front }, i) => {
+    const pt = project(front.localToWorld(V(0, 0, 0)));
+    // Keep the lettering on the face as each tilted cube turns and settles.
+    const edges = [-0.5, 0.5].map(x => project(front.localToWorld(V(x, 0, 0))).x);
+    const width = 1.74 * Math.min(pt.x - edges[0], edges[1] - pt.x);
+    const fade = stagger(t, i, 3.88, 0.07, 0.44);
+    label(words[i], pt.x, pt.y, p ? 62 : 82, width, inks[i], fade, "token");
+    vector(i, pt.x, y + (p ? 126 : 166), s.bottom - (p ? 137 : 33), pitch, t, exit);
+  });
+  contextLine(ramp(9.64, 10.41, t));
+}
+
+// In the cutaway the printed faces become translucent. The traveling section
+// through the stack illuminates each matrix in turn.
+const signals = group(stack);
+signals.renderOrder = 40;
+const strands = Array.from({ length: 21 }, (_, i) => {
+  const color = [blue, "#FF9185", gold, green][i % 4];
+  const path = new THREE.CatmullRomCurve3(layers.map((_, k) =>
+    V(0.83 * Math.sin(i * 4 + k), 0.153 * (i - 10) + 0.21 * Math.sin(k * 2 + i), 2 * k - 5)));
+  const geometry = new THREE.TubeGeometry(path, 100, i === 10 ? 0.023 : 0.013, 6, false);
+  const ink = opacity => basic({ color, transparent: true, opacity, depthWrite: false });
+  const track = add(signals, geometry, ink(0.44));
+  const tail = add(signals, geometry.clone(), ink(0.96));
+  const dot = add(signals, sphere, ink(1));
+  tail.renderOrder = 1;
+  dot.renderOrder = 2;
+  return { path, track, tail, dot };
+});
+function layerShot(t) {
+  const { W, isPortrait: p, safe: s } = st;
+  const u = (t - 12.5) / 4.5;
+  const sweep = ramp(0, 1, u);
+  const unfold = ramp(0, 0.33, u);
+  const spread = (p ? 0.92 : 1.26) * lerp(0.51, 1, unfold);
+  const wave = lerp(-0.19, 5.19, u);
+  // Track the signal from a long lens. The far and near pages retain similar
+  // projected widths, even at the widest point of the orbit.
+  const turn = ramp(0, 0.46, u) - 0.26 * ramp(0.57, 1, u);
+  const scale = (p ? 113 : 109) + 11 * (1 - unfold) + 3 * sweep;
+  lens(W / 2 + (p ? 0 : 64 * (0.5 - sweep)), p ? 933 : 545, 72 - 8 * sweep, scale);
+  stack.rotation.set(p ? -1.17 - 0.15 * turn : 0.074 - 0.114 * sweep,
+    p ? 0.19 - 0.35 * sweep : 1.04 + 0.28 * turn, 0, "YXZ");
+  layers.forEach(({ page, slab, face, edge, active }, i) => {
+    const lit = Math.exp(-(((wave - i) * 1.91) ** 2));
+    active.visible = lit > 0.01;
+    active.material.opacity = 0.96 * lit;
+    page.position.z = (i - 2.5) * spread * 2;
+    slab.scale.set(6.4, 5, 0.138);
+    slab.material.color.set(paper).lerp(new THREE.Color(gold), lit);
+    slab.material.opacity = 0.18 + 0.43 * lit;
+    face.position.z = 0.073;
+    face.material.opacity = 0.73 + 0.25 * lit;
+    face.material.color.setScalar(0.68 + 0.78 * lit);
+    edge.material.color.set(paper).lerp(new THREE.Color(gold), lit);
+    edge.material.opacity = 0.61 + 0.39 * lit;
+  });
+  // The strands' long axis follows each page, including the vertical stack.
+  signals.rotation.z = p ? -Math.PI / 2 : 0;
+  signals.scale.set(1, p ? 1.31 : 1, spread);
+  strands.forEach(({ path, track, tail, dot }, i) => {
+    const f = clamp((wave + 0.18 * Math.sin(i * 3.4)) / 5);
+    const end = Math.floor(f * 100), start = Math.max(0, end - 10);
+    track.geometry.setDrawRange(0, end * 36);
+    tail.geometry.setDrawRange(start * 36, (end - start) * 36);
+    dot.position.copy(path.getPointAt(f));
+    const radius = (i === 10 ? 0.099 : 0.058) + 0.017 * Math.cos(2 * Math.PI * f * 5);
+    dot.scale.setScalar(radius).divide(signals.scale);
+  });
+  expose();
+  heading("Transformer layers");
+  label("Attention  +  feedforward", W / 2, s.bottom - (p ? 72 : 40),
+    p ? 76 : 62, s.w - 12, gold, ramp(12.62, 13.25, t), "explanation");
+}
+
+// A four-outcome toy vocabulary. Animate logit separation before normalizing,
+// so both bar heights and labels describe the same distribution at every t.
+const outcomes = ["banks", "dam", "record", "levee"];
+const logits = [2.89, 1.25, 0.81, 0.22];
+const chart = group();
+const pigment = shadeMap([[0, 255], [0.08, 247], [0.9, 201], [1, 183]]);
+const towers = outcomes.map((word, i) => {
+  const tower = add(chart, box, solid([gold, blue, "#579AB8", "#4C759F"][i], pigment));
+  outline(tower, i === 0 ? "#FFFAC2" : "#99DFF7", 0.72);
+  return tower;
+});
+function softmaxEquation(u) {
+  const p = st.isPortrait;
+  const x = st.W / 2 + (p ? -5 : 221), y = st.safe.top + (p ? 269 : 86);
+  const scale = p ? 1.26 : 1;
+  const a = ramp(0.01, 0.15, u);
+  if (p) heading("Softmax");
+  else label("Softmax", st.W / 2 - 184, y, 108, 420, paper, 1, "headline");
+  function symbol(text, dx, dy, size, color = paper, style = "italic") {
+    st.drawText(text, x + dx * scale, y + dy * scale, {
+      size: size * scale, color, style, family: serif, weight: 400, align: "center",
+      baseline: "middle", alpha: a, role: "equation"
+    });
+  }
+  symbol("p", -132, -3, 70, gold);
+  symbol("i", -104, 16, 35, gold);
+  symbol("=", -55, 0, 60, paper, "normal");
+  stroke([[x - 10 * scale, y], [x + 162 * scale, y]], paper, 2.8 * scale, a);
+  symbol("e", 58, -35, 58);
+  symbol("z", 83, -57, 36, blue);
+  symbol("i", 98, -45, 24, blue);
+  symbol("∑", 22, 39, 54, paper, "normal");
+  symbol("j", 54, 59, 30);
+  symbol("e", 87, 42, 58);
+  symbol("z", 112, 20, 36, blue);
+  symbol("j", 130, 32, 24, blue);
+}
+function softmaxShot(t) {
+  const { isPortrait: p, safe: s, W } = st;
+  const u = (t - 17) / 4.5;
+  const settle = ramp(0, 0.66, u);
+  // Once the numbers settle, push in around the winning bar. Keep one scale
+  // for the four probabilities, and keep the ground line fixed.
+  const follow = ramp(0.58, 1.04, u);
+  const zoom = 1 + 0.04 * follow;
+  const pitch = s.w * (0.226 + 0.012 * settle) * zoom;
+  const base = p ? 1344 : 774;
+  const horizon = p ? 358 + 92 * settle : 94 + 50 * settle;
+  lens(W / 2 + (p ? 11 : 20) * follow, horizon, 14 + 4 * settle, pitch);
+  const weights = logits.map(x => Math.exp(x * (0.12 + 0.88 * ramp(0, 0.5, u))));
+  const total = weights.reduce((a, b) => a + b, 0);
+  const probabilities = weights.map(v => v / total);
+  const yaw = -0.39 + 0.245 * ramp(0, 1, u);
+  const heights = probabilities.map(prob => prob * (p ? 971 : 589) * zoom / pitch);
+  towers.forEach((tower, i) => {
+    tower.scale.set(p ? 0.64 : 0.52, heights[i], 0.36);
+    tower.position.set(i - 1.5, (horizon - base) / pitch + heights[i] / 2, 0);
+    tower.rotation.y = yaw;
+  });
+  stroke([[s.left + 24, base], [s.right - 24, base]], paper, 2.5, 0.82);
+  expose();
+  softmaxEquation(u);
+  towers.forEach((tower, i) => {
+    const top = project(tower.localToWorld(V(0, 0.5, 0)));
+    // Follow the highest *visible* corner rather than the centre of the lid.
+    const apex = project(tower.localToWorld(V(-0.5, 0.5, -0.5)));
+    const left = project(tower.localToWorld(V(-0.5, 0.5, 0.5)));
+    const right = project(tower.localToWorld(V(0.5, 0.5, 0.5)));
+    const color = i === 0 ? gold : paper;
+    stroke([[left.x, left.y], [right.x, right.y]], i ? "#BEEBF7" : "#FFF4B3", 3, 0.9);
+    label((probabilities[i] * 100).toFixed(1) + "%", top.x, apex.y - (p ? 60 : 53),
+      p ? 65 : 68, pitch * 0.89, color, 1, "probability");
+    label(outcomes[i], top.x, base + (p ? 84 : 61), p ? 68 : 76, pitch * 0.88, color, 1, "candidate");
+    if (i === 0) {
+      const y = base + (p ? 135 : 107), half = p ? 79 : 92;
+      stroke([[top.x - half, y], [top.x - half + 2 * half * ramp(0.63, 0.88, u), y]], gold, 4);
+    }
+  });
+  label("Example next-token probabilities", W / 2, s.bottom - (p ? 76 : 33),
+    p ? 58 : 48, s.w - 16, "#CBCAC7", 1, "explanation");
+}
+
+st.start(t => {
+  const { W, H } = st;
+  const wash = ctx.createRadialGradient(W * 0.42, H * 0.48, 0, W / 2, H / 2, Math.max(W, H) * 0.62);
+  wash.addColorStop(0, "#101010");
+  wash.addColorStop(0.55, "#080808");
+  wash.addColorStop(1, "#020202");
+  ctx.fillStyle = wash;
+  ctx.fillRect(0, 0, W, H);
+  key.position.set(-5 + 2.2 * Math.sin(1.34 * t), 5.5, 5);
+  rim.position.set(4.5, 1.9 + 1.55 * Math.sin(1.8 * t), -4.6);
+  stack.visible = t < 4 || (t >= 12.5 && t < 17) || t >= 21.5;
+  signals.visible = t >= 12.5 && t < 17;
+  leaves.forEach(({ sheet }) => { sheet.visible = !signals.visible; });
+  tokens.visible = connections.visible = t >= 4 && t < 12.5;
+  chart.visible = t >= 17 && t < 21.5;
+  if (tokens.visible) tokenShot(t);
+  else if (signals.visible) layerShot(t);
+  else if (chart.visible) softmaxShot(t);
+  else bookend(t, t >= 21.5);
+});
 </script>
 </body>
 </html>

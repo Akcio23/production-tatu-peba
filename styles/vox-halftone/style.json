@@ -3,40 +3,54 @@
   "station": "04-documentary",
   "stationTitleEn": "Investigations, Scams & True Crime",
   "stationTitleZh": "起底调查、塌房与真实悬案",
-  "order": 21,
-  "titleEn": "Newsprint & Highlighter",
-  "titleZh": "暖纸剪报与荧光批注",
-  "taglineEn": "Warm halftone paper, torn document cutouts, chisel-tip yellow marker sweeps, and clean diagrams.",
-  "taglineZh": "网点报刊纸肌理、撕边票据拼贴、黄色马克笔划重点与剖面图解。",
+  "order": 41,
+  "titleEn": "Vox Documentary Editorial & Relief Map",
+  "titleZh": "Vox 深度新闻地形图与批注画风",
+  "taglineEn": "Trace Vancouver’s shoreline from orbit, then see how a slender tower meets the street.",
+  "taglineZh": "从卫星地形图推近温哥华海岸，拆解细高塔楼如何与街道衔接。",
   "palette": [
-    "#F4EFE2",
-    "#171717",
-    "#FFE600",
-    "#E11D48",
-    "#2563EB"
+    "#FFDB26",
+    "#FFFDF7",
+    "#131313",
+    "#E9DBBE",
+    "#8FB4B4",
+    "#183953",
+    "#231425"
   ],
   "bgm": "editorial_pulse",
   "bestForEn": [
-    "Business & unit-economics explainers",
-    "Consumer price psychology breakdowns",
-    "Investigative journalism & policy videos"
+    "Urban planning and architecture",
+    "Geographic comparisons",
+    "Documentary investigations"
   ],
   "bestForZh": [
-    "商业模式与单客经济拆解",
-    "消费定价陷阱深度科普",
-    "调查新闻与政策机制解读"
+    "城市规划与建筑",
+    "区域地理对比",
+    "调查纪录片"
   ],
-  "demoTitleEn": "How $29 Airline Tickets Secretly Print Billions",
-  "demoTitleZh": "29 美元特价机票如何靠隐藏费用狂赚数十亿",
-  "duration": 20,
+  "demoTitleEn": "Why Vancouver Builds Up",
+  "demoTitleZh": "温哥华为什么向上生长？",
+  "duration": 24,
+  "fps": 30,
   "supports": [
     "16:9",
     "9:16"
   ],
   "tech": [
-    "Torn Paper Cutouts",
-    "Chisel Highlighter",
-    "Halftone Matrix",
-    "Fuselage Cutaway"
-  ]
+    "Satellite relief with elevation displacement",
+    "Textured print cartography",
+    "Photographic magnification",
+    "Orthographic architectural model",
+    "Spherical night map and great-circle arcs"
+  ],
+  "benchmarkChannel": {
+    "name": "Vox",
+    "handle": "@Vox",
+    "url": "https://www.youtube.com/@Vox",
+    "subscribers": 12700000,
+    "subscribersDisplay": "12.7M",
+    "referenceVideo": "https://www.youtube.com/watch?v=tFHOzuW8Fio",
+    "referenceTitle": "Vancouverism, explained"
+  },
+  "darkHorses": []
 }

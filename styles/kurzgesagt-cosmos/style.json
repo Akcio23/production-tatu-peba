@@ -3,40 +3,67 @@
   "station": "06-science-3d",
   "stationTitleEn": "How Things Work & 3D Cutaways",
   "stationTitleZh": "万物原理与三维视觉奇观",
-  "order": 36,
-  "titleEn": "Flat-Vector Cosmos",
-  "titleZh": "扁平几何宇宙科普",
-  "taglineEn": "Vibrant geometric planets, pill-cloud nebulae, explorer probes, and habitable-zone diagrams.",
-  "taglineZh": "高饱和几何星球、圆角星云、深空探测器与恒星宜居带尺度图解。",
+  "order": 87,
+  "titleEn": "Kurzgesagt Bold Vector Cosmos",
+  "titleZh": "Kurzgesagt 高饱和扁平矢量宇宙科普",
+  "taglineEn": "A seaside expedition follows a beam of white light through a crystal and into a sky full of color.",
+  "taglineZh": "一场海上探险，追着一束白光穿过晶体，看它如何分成满天彩虹。",
   "palette": [
-    "#1B0B3B",
-    "#FB7185",
-    "#38BDF8",
-    "#FBBF24",
-    "#34D399"
+    "#78EBF9",
+    "#56FFE8",
+    "#153E32",
+    "#3D1662",
+    "#FF5770",
+    "#ED278F",
+    "#FFD349",
+    "#F2FFFA"
   ],
   "bgm": "editorial_pulse",
   "bestForEn": [
-    "Space & astronomy educational channels",
-    "Optimistic science & climate storytelling",
-    "High-retention YouTube & Shorts explainers"
+    "Light and color experiments",
+    "Character-led science stories",
+    "Space and planetary exploration"
   ],
   "bestForZh": [
-    "宇宙天文与大众科普频道",
-    "乐观主义科学故事与生态解读",
-    "高完播率长短视频知识动画"
+    "光与色彩实验",
+    "角色驱动的科学故事",
+    "太空与行星探险"
   ],
-  "demoTitleEn": "Hunting Habitable Worlds Across the Galaxy",
-  "demoTitleZh": "跨越光年：寻找宇宙宜居带里的第二颗地球",
-  "duration": 20,
+  "demoTitleEn": "A Rainbow in a Crystal",
+  "demoTitleZh": "晶体里的彩虹",
+  "duration": 24,
   "supports": [
     "16:9",
     "9:16"
   ],
   "tech": [
-    "Flat-Vector Cosmos",
-    "Pill-Cloud Shaders",
-    "Spring Choreography",
-    "Mascot Rig"
+    "Canvas 2D vector animation",
+    "Three.js vector math",
+    "Articulated character rigs",
+    "Procedural marbling"
+  ],
+  "fps": 30,
+  "benchmarkChannel": {
+    "name": "Kurzgesagt – In a Nutshell",
+    "handle": "@kurzgesagt",
+    "url": "https://www.youtube.com/@kurzgesagt",
+    "subscribers": 25900000,
+    "subscribersDisplay": "25.9M",
+    "referenceVideo": "https://www.youtube.com/watch?v=ujkD4SxPKOI",
+    "referenceTitle": "AI Just Crossed the Terrifying Line - Now What?"
+  },
+  "darkHorses": [
+    {
+      "name": "Astrum Extra",
+      "handle": "@astrumextra",
+      "subscribers": 335000,
+      "subscriber_source": "yt-dlp channel/videos or ytsearch metadata",
+      "recent_hit_title": "Neutron Stars Are Weirder Than We Ever Imagined",
+      "recent_hit_url": "https://www.youtube.com/watch?v=33xCRo3UW9Q",
+      "views": 1428902,
+      "why_code_can_replicate": "Faceless space explainers; code can do planets/orbits, but this channel is CGI/footage hybrid—not true Kurzgesagt flat-vector (noted)",
+      "faceless": true,
+      "checked_at": "2026-12-12T14:30:00+08:00"
+    }
   ]
 }

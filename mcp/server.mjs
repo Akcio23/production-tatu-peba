@@ -44,17 +44,17 @@ const TOOLS = [
     name: "open_explainer_studio",
     title: "Open Explainer Studio",
     description:
-      "Opens the interactive Explainer Video Studio in the side pane to browse all 32 pure-code motion graphics styles, toggle 16:9 vs 9:16, preview palettes, and launch a video production prompt.",
+      "Browse 100+ YouTube 3D & animation styles and developer 3D launches in Explainer Video Studio. Search 132 deterministic templates, preview palettes, choose 16:9 or 9:16 and start a video prompt.",
     inputSchema: {
       type: "object",
       properties: {
         station: {
           type: "string",
-          description: "Optional station filter (e.g., '01-editorial', '02-minimal', '03-finance', '04-tech', '05-maps', '06-science', '07-product', '08-kinetic')",
+          description: "Optional category ID (01-product-launch, 02-viral-shorts, 03-ai-tech, 04-documentary, 05-finance-maps, 06-science-3d, 07-courses-books, 08-creative-brand)",
         },
         query: {
           type: "string",
-          description: "Optional keyword filter (e.g., 'vox', 'map', 'finance', '3d', 'bento')",
+          description: "Optional YouTube channel, @handle or keyword (Vox, @kurzgesagt, map, finance, 3D)",
         },
         aspect: {
           type: "string",
@@ -79,7 +79,7 @@ const TOOLS = [
   {
     name: "list_explainer_styles",
     title: "List Explainer Video Styles",
-    description: "Search or list available pure-code explainer video styles across all 8 visual stations.",
+    description: "Find 100+ YouTube 3D & animation styles and developer launch templates by channel name, @handle, keyword or category.",
     inputSchema: {
       type: "object",
       properties: {
@@ -98,7 +98,7 @@ const TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        styleId: { type: "string", description: "Style folder slug, e.g., 'vox-halftone' or 'koe-monochrome'" },
+        styleId: { type: "string", description: "Style folder slug, e.g., 'vox-halftone' or 'kurzgesagt-cosmos'" },
       },
       required: ["styleId"],
     },
@@ -118,6 +118,8 @@ function filterStyles(styles, { station, query } = {}) {
     res = res.filter((s) =>
       [
         s.id,
+        s.benchmarkChannel?.name,
+        s.benchmarkChannel?.handle,
         s.titleEn,
         s.titleZh,
         s.taglineEn,
@@ -169,7 +171,7 @@ function handleRequest(msg) {
           {
             uri: APP_URI,
             name: "Explainer Video Studio",
-            description: "Interactive browser & prompt launcher for 32 pure-code explainer video styles",
+            description: "Explore 100+ YouTube 3D & animation styles and developer launches in pure code at $0 API cost.",
             mimeType: "text/html;profile=mcp-app",
             _meta: { ui: { prefersBorder: false } },
           },

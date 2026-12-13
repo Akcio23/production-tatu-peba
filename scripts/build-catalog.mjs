@@ -5,7 +5,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "..");
@@ -40,19 +40,30 @@ export function groupByStation(styles) {
   return Array.from(map.values());
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const styles = loadAllStyles();
   const stations = groupByStation(styles);
 
-  let indexMd = `# Style Index · ${styles.length} Pure-Code Explainer & 3D Launch Styles (${stations.length} Visual Worlds)\n\n`;
-  indexMd += `> Auto-generated from \`styles/*/style.json\`. Every style natively supports **16:9 YouTube** and **9:16 Shorts** at **$0 image API cost**.\n\n`;
+  let indexMd = `# Style Index · 100+ YouTube 3D & Animation Styles and Developer 3D Launches\n\n`;
+  indexMd += `> **${styles.length} deterministic templates across ${stations.length} categories**. Render **16:9 YouTube** and **9:16 Shorts** in pure code at **$0 AI generation cost**. Generated from \`styles/*/style.json\`.\n\n`;
 
   for (const st of stations) {
     indexMd += `## ${st.id.slice(0, 2)} · ${st.titleEn} (${st.titleZh})\n\n`;
-    indexMd += `| # | Slug | Style (EN / 中文) | Demo Film | Best For | BGM |\n`;
-    indexMd += `| :---: | :--- | :--- | :--- | :--- | :--- |\n`;
+    indexMd += `| # | Slug | Style (EN / 中文) | Demo Film | Best For | BGM | YouTube Benchmark |\n`;
+    indexMd += `| :---: | :--- | :--- | :--- | :--- | :--- | :--- |\n`;
     for (const s of st.styles) {
-      indexMd += `| ${String(s.order).padStart(2, "0")} | [\`${s.id}\`](${s.id}/STYLE.md) | **${s.titleEn}**<br>${s.titleZh} | *${s.demoTitleEn}* | ${(s.bestForEn || []).slice(0, 2).join(", ")} | \`${s.bgm}\` |\n`;
+      const channel = s.benchmarkChannel;
+      const subscribers = channel?.subscribersDisplay;
+      const cells = [
+        String(s.order).padStart(2, "0"),
+        `[\`${s.id}\`](${s.id}/STYLE.md)`,
+        `**${s.titleEn}**<br>${s.titleZh}`,
+        `*${s.demoTitleEn}*`,
+        (s.bestForEn || []).slice(0, 2).join(", "),
+        `\`${s.bgm}\``,
+        channel ? channel.handle + (subscribers ? ` (${subscribers})` : "") : "-",
+      ];
+      indexMd += `| ${cells.map((cell) => cell.replaceAll("|", "\\|")).join(" | ")} |\n`;
     }
     indexMd += `\n`;
   }
