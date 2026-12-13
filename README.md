@@ -1,6 +1,6 @@
 <div align="center">
 
-**🇺🇸 EN** · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
+**🇺🇸 EN** · [🇨🇳 简中](docs/i18n/README.zh-CN.md) · [🇯🇵 日本語](docs/i18n/README.ja.md) · [🇰🇷 한국어](docs/i18n/README.ko.md) · [🇫🇷 FR](docs/i18n/README.fr.md) · [🇧🇷 PT-BR](docs/i18n/README.pt-BR.md) · [🇹🇷 TR](docs/i18n/README.tr.md) · [🇮🇩 ID](docs/i18n/README.id.md) · [🇪🇸 ES](docs/i18n/README.es.md)
 
 # Explainer Video
 
@@ -196,15 +196,11 @@ ln -s "$PWD/skills/explainer-video" ~/.codex/skills/explainer-video
 
 ## Full Catalog — 132 Styles Across 8 Collections
 
-Every template natively reframes camera, typography, and safe zones for both **`16:9`** and **`9:16`**.
-
-**01** [Product & Launches](#01-product-launch) · **02** [Viral Shorts & Hooks](#02-viral-shorts) · **03** [AI & Dev Workflows](#03-ai-tech) · **04** [Investigations & Crime](#04-documentary) · **05** [Business & Global Maps](#05-finance-maps) · **06** [3D Worlds & Science](#06-science-3d) · **07** [Mindset & Book Essays](#07-courses-books) · **08** [Cinema & Visual Craft](#08-creative-brand)
-
-<br/>
+Every template natively reframes for **`16:9`** and **`9:16`** — click any collection below to expand animated previews:
 
 <a id="01-product-launch"></a>
 <details>
-<summary><b>01 · Product &amp; Launches</b> <sub>(10 styles — Click to expand animated previews)</sub></summary>
+<summary><b>01 · Product &amp; Launches</b> &nbsp;<code>10 styles</code> &nbsp;<sub>3D MacBook · Spatial Glass · Commit Skyline</sub></summary>
 
 <br/>
 
@@ -285,7 +281,7 @@ Every template natively reframes camera, typography, and safe zones for both **`
 
 <a id="02-viral-shorts"></a>
 <details>
-<summary><b>02 · Viral Shorts &amp; Hooks</b> <sub>(11 styles · @TheInfographicsShow, @CasuallyExplained, @theangryexplainer — Click to expand animated previews)</sub></summary>
+<summary><b>02 · Viral Shorts &amp; Hooks</b> &nbsp;<code>11 styles</code> &nbsp;<sub>@TheInfographicsShow · @CasuallyExplained · @theangryexplainer</sub></summary>
 
 <br/>
 
@@ -377,7 +373,7 @@ Every template natively reframes camera, typography, and safe zones for both **`
 
 <a id="03-ai-tech"></a>
 <details>
-<summary><b>03 · AI &amp; Dev Workflows</b> <sub>(18 styles · @3blue1brown, @BranchEducation, @ByteByteGo, @DataIsBeautifulOfficial — Click to expand animated previews)</sub></summary>
+<summary><b>03 · AI &amp; Dev Workflows</b> &nbsp;<code>18 styles</code> &nbsp;<sub>@3blue1brown · @BranchEducation · @ByteByteGo</sub></summary>
 
 <br/>
 
@@ -514,7 +510,7 @@ Every template natively reframes camera, typography, and safe zones for both **`
 
 <a id="04-documentary"></a>
 <details>
-<summary><b>04 · Investigations &amp; Crime</b> <sub>(14 styles · @Vox, @LEMMiNO, @fern-tv, @ColdFusion — Click to expand animated previews)</sub></summary>
+<summary><b>04 · Investigations &amp; Crime</b> &nbsp;<code>14 styles</code> &nbsp;<sub>@Vox · @LEMMiNO · @fern-tv</sub></summary>
 
 <br/>
 
@@ -633,7 +629,7 @@ Every template natively reframes camera, typography, and safe zones for both **`
 
 <a id="05-finance-maps"></a>
 <details>
-<summary><b>05 · Business &amp; Global Maps</b> <sub>(31 styles · @OverSimplified, @RealLifeLore, @johnnyharris, @Wendoverproductions — Click to expand animated previews)</sub></summary>
+<summary><b>05 · Business &amp; Global Maps</b> &nbsp;<code>31 styles</code> &nbsp;<sub>@OverSimplified · @RealLifeLore · @johnnyharris</sub></summary>
 
 <br/>
 
@@ -873,7 +869,7 @@ Every template natively reframes camera, typography, and safe zones for both **`
 
 <a id="06-science-3d"></a>
 <details>
-<summary><b>06 · 3D Worlds &amp; Science</b> <sub>(33 styles · @kurzgesagt, @nucleusmedicalmedia, @Lesics, @JaredOwen — Click to expand animated previews)</sub></summary>
+<summary><b>06 · 3D Worlds &amp; Science</b> &nbsp;<code>33 styles</code> &nbsp;<sub>@kurzgesagt · @nucleusmedicalmedia · @Lesics</sub></summary>
 
 <br/>
 
@@ -1127,7 +1123,7 @@ Every template natively reframes camera, typography, and safe zones for both **`
 
 <a id="07-courses-books"></a>
 <details>
-<summary><b>07 · Mindset &amp; Book Essays</b> <sub>(9 styles · @alanbecker, @theschooloflifetv, @CGPGrey, @BetterThanYesterday — Click to expand animated previews)</sub></summary>
+<summary><b>07 · Mindset &amp; Book Essays</b> &nbsp;<code>9 styles</code> &nbsp;<sub>@alanbecker · @theschooloflifetv · @CGPGrey</sub></summary>
 
 <br/>
 
@@ -1213,7 +1209,7 @@ Every template natively reframes camera, typography, and safe zones for both **`
 
 <a id="08-creative-brand"></a>
 <details>
-<summary><b>08 · Cinema &amp; Visual Craft</b> <sub>(6 styles · @TEDEd, @Tifo — Click to expand animated previews)</sub></summary>
+<summary><b>08 · Cinema &amp; Visual Craft</b> &nbsp;<code>6 styles</code> &nbsp;<sub>@TEDEd · @Tifo · Liquid Glass</sub></summary>
 
 <br/>
 

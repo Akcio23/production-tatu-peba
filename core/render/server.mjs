@@ -64,7 +64,7 @@ export function startStaticServer({ rootDir = REPO_ROOT, extraMount = null, port
 
       if (!fs.existsSync(targetPath) || !fs.statSync(targetPath).isFile()) {
         if (pathname === "/favicon.ico") {
-          const fallbackIcon = path.join(REPO_ROOT, "assets/logo.svg");
+          const fallbackIcon = path.join(REPO_ROOT, "docs/logo.svg");
           if (fs.existsSync(fallbackIcon)) {
             res.writeHead(200, { "Content-Type": "image/svg+xml" });
             fs.createReadStream(fallbackIcon).pipe(res);

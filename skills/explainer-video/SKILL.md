@@ -15,7 +15,7 @@ Turn any topic, article, codebase, or voiceover into a broadcast-grade **1080p H
 When the user simply wants a launch video for an existing GitHub repository (`owner/repo`, GitHub URL) or local directory (`.`):
 
 ```bash
-node "$EXPLAINER_ROOT/bin/cli.mjs" <owner/repo-or-path> --style macbook-3d-showcase --aspect both
+node "$EXPLAINER_ROOT/core/cli.mjs" <owner/repo-or-path> --style macbook-3d-showcase --aspect both
 ```
 
 ## 5-Step Custom Production Workflow
@@ -30,7 +30,7 @@ node "$EXPLAINER_ROOT/bin/cli.mjs" <owner/repo-or-path> --style macbook-3d-showc
    - Author every scene using `st.isPortrait` and `st.safe` so both aspects work natively!
 
 ### Step 2 · Write Retention-First Narration & Shot Plan
-Read [references/retention-hooks.md](references/retention-hooks.md) and [`DIRECTOR.md`](../../DIRECTOR.md):
+Read [references/retention-hooks.md](references/retention-hooks.md) and [references/director-playbook.md](references/director-playbook.md):
 - **0–3.5s Hook**: Start directly on a visual paradox, stark number, or counterintuitive contrast — never a generic "Welcome" slide.
 - **Beat Pacing**: Change visual focal state or camera framing every **3.5–5.0 seconds**.
 - **Voiceover Timing**: If generating TTS, run `core/audio/tts_align.py` *first* so exact `duration` and word-aligned `captions` cues drive your scene timestamps (`sceneWindow(t, start, end)`).
@@ -46,7 +46,7 @@ python3 "$EXPLAINER_ROOT/core/audio/tts_align.py" \
 
 ### Step 3 · Author Deterministic Scene HTML
 Create `<project>/index.html` importing from `/core/runtime/stage.js`, `/core/runtime/motion.js`, `/core/runtime/physical-world.js` (`createPhysicalWorld`, `PhysicalMaterials`, `drawMonumentType`, `drawPhysicalCaption`, `drawBoringCorporateSlide`, `drawPaperTearOverlay` — Three.js `ACESFilmicToneMapping` + `PCFSoftShadowMap` real cast shadows!), `/core/runtime/cinema.js`, `/core/runtime/cinema-fx.js`, `/core/runtime/primitives.js`, `/core/runtime/sketch-fx.js`, `/core/runtime/shaders.js`, and `/core/runtime/three-helpers.js`:
-- **Physical World Over Dashboards**: Follow `DIRECTOR.md` §0 — turn abstract ideas into lit 3D/spatial physical consequences (towers piercing clouds, draining glass tanks, desert monoliths, sunlit levers) rather than dark SaaS boxes of glowing rectangles. Alternate bright daylight/gallery worlds with dramatic dark scenes, and enforce a strict Type Budget (1 monumental phrase/number per beat, zero tiny badge clutter).
+- **Physical World Over Dashboards**: Follow `director-playbook.md` §0 — turn abstract ideas into lit 3D/spatial physical consequences (towers piercing clouds, draining glass tanks, desert monoliths, sunlit levers) rather than dark SaaS boxes of glowing rectangles. Alternate bright daylight/gallery worlds with dramatic dark scenes, and enforce a strict Type Budget (1 monumental phrase/number per beat, zero tiny badge clutter).
 - **Multi-Act Cinema Structure**: Structure every film into 4–6 distinct camera acts with `resolveScene(t, SCENES)`, bespoke medium-matched captions (`drawStyledCaptions` — never a generic template box!), and filmic cuts (`drawCutTransition`).
 - **Pure Function of `t`**: Never call `Math.random()` or `Date.now()`. Use `createRng(seed)` and `noise2D(x, y, seed)` from `motion.js`.
 - **Anti-Slideshow Camera**: Wrap beats in `st.useCamera({ zoom, x, y, shake, t }, () => { ... })` so the frame breathes continuously.

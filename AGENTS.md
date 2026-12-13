@@ -4,10 +4,10 @@ Welcome! This repository is an open-source (MIT) pure-code motion graphics & You
 
 ## Key Entry Points
 - **Main Skill Workflow**: [`skills/explainer-video/SKILL.md`](skills/explainer-video/SKILL.md)
-- **Director & Retention Playbook**: [`DIRECTOR.md`](DIRECTOR.md)
-- **Engine & CLI Architecture**: [`ARCHITECTURE.md`](ARCHITECTURE.md)
+- **Director & Retention Playbook**: [`skills/explainer-video/references/director-playbook.md`](skills/explainer-video/references/director-playbook.md)
+- **Engine & CLI Architecture**: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
 - **100+ YouTube 3D & Animation Styles and Developer Launches** (132 templates): [`styles/INDEX.md`](styles/INDEX.md)
-- **Antigravity Interactive Studio MCP Server**: [`mcp/server.mjs`](mcp/server.mjs)
+- **Antigravity Interactive Studio MCP Server**: [`core/mcp/server.mjs`](core/mcp/server.mjs)
 
 ## Golden Guardrails
 1. **Deterministic Frame Function**: Scene visuals must depend strictly on `t` (seconds). Never use `Math.random()` or wall-clock `Date.now()`.

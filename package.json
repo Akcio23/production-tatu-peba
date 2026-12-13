@@ -4,7 +4,7 @@
   "description": "Replicate 100+ iconic YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown, LEMMiNO, Branch Education) and explore developer 3D launch styles in pure Three.js/Canvas code ($0 AI generation cost).",
   "type": "module",
   "bin": {
-    "explainer-video": "./bin/cli.mjs"
+    "explainer-video": "./core/cli.mjs"
   },
   "license": "MIT",
   "author": {
@@ -39,13 +39,13 @@
     "readcheck": "node core/render/readcheck.mjs",
     "serve": "node core/render/server.mjs",
     "gallery": "node core/render/server.mjs",
-    "build:catalog": "node scripts/build-catalog.mjs",
-    "build:gallery": "node scripts/build-gallery.mjs",
-    "build:readmes": "node scripts/build-readmes.mjs",
-    "build:cards": "node scripts/build-readme-assets.mjs",
-    "mcp": "node mcp/server.mjs",
-    "trailer": "node scripts/build-launch-trailer.mjs",
-    "test": "node tests/run-all-tests.mjs"
+    "build:catalog": "node core/scripts/build-catalog.mjs",
+    "build:gallery": "node core/scripts/build-gallery.mjs",
+    "build:readmes": "node core/scripts/build-readmes.mjs",
+    "build:cards": "node core/scripts/build-readme-assets.mjs",
+    "mcp": "node core/mcp/server.mjs",
+    "trailer": "node core/scripts/build-launch-trailer.mjs",
+    "test": "node core/tests/run-all-tests.mjs"
   },
   "dependencies": {
     "playwright-core": "^1.50.0",
