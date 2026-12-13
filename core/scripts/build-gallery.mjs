@@ -207,6 +207,7 @@ ${hreflangs}
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@CrazyKaomei" />
+  <meta name="twitter:creator" content="@AveryRunsAI" />
   <meta name="twitter:title" content="${title}" />
   <meta name="twitter:description" content="${description}" />
   <meta name="twitter:image" content="${SITE_URL}og-cover.png" />
