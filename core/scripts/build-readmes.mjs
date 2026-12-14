@@ -14,7 +14,7 @@ import { LOCALES, SITE_PACKS, README_PACKS } from "./i18n-packs.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "../..");
-const PAGES_ASSET_BASE = "https://kaomei.github.io/explainer-video";
+const PAGES_ASSET_BASE = "https://doorlessai.github.io/explainer-video";
 
 function escapeHtml(value) {
   return value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
@@ -141,7 +141,7 @@ function buildLocaleReadme(locale, styles, stations) {
     .join("\n\n");
 
   const badgesBar = `<p align="center">
-  <a href="https://github.com/kaomei/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/kaomei/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
+  <a href="https://github.com/doorlessai/explainer-video/stargazers"><img src="https://img.shields.io/github/stars/doorlessai/explainer-video?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
   <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
   <a href="${repoRel}LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>`;
@@ -208,20 +208,20 @@ ${pack.step3Desc}
 
 \`\`\`bash
 # Any GitHub repo -> 1080p Three.js Titanium MacBook launch video
-npx github:kaomei/explainer-video vercel/ai
+npx github:doorlessai/explainer-video vercel/ai
 
 # Skyline or CLI aesthetic + both 16:9 & 9:16 + neural voiceover
-npx github:kaomei/explainer-video anthropics/claude-code --style skyline --aspect both --voice
+npx github:doorlessai/explainer-video anthropics/claude-code --style skyline --aspect both --voice
 
 # Or render your current local project directory
-npx github:kaomei/explainer-video .
+npx github:doorlessai/explainer-video .
 \`\`\`
 
 <details>
 <summary><b>${pack.manualDetailsSummary}</b></summary>
 
 \`\`\`bash
-git clone https://github.com/kaomei/explainer-video.git
+git clone https://github.com/doorlessai/explainer-video.git
 cd explainer-video
 npm install
 

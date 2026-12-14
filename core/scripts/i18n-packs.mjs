@@ -21,7 +21,7 @@ export const SITE_PACKS = {
     desc: "From Vox and Kurzgesagt to Fern and 3Blue1Brown, explore 132 deterministic templates, including 32 for developer 3D launches, CLI demos and Shorts. $0 AI generation cost.",
     tabAgent: "AI Agent Install",
     tabRepo: "Repo → 3D Video",
-    agentCmd: "Install https://github.com/kaomei/explainer-video and read skills/explainer-video/SKILL.md",
+    agentCmd: "Install https://github.com/doorlessai/explainer-video and read skills/explainer-video/SKILL.md",
     repoPlaceholder: "owner/repo (e.g. vercel/ai)",
     preview3d: "Preview 3D",
     loading: "Loading...",
@@ -66,7 +66,7 @@ export const SITE_PACKS = {
     desc: "从 Vox 的新闻地图到 Kurzgesagt 的矢量科普，再到 Fern 的三维纪录片和 3Blue1Brown 的数学动画。共 132 款确定性模板，含 32 款开发者 3D 产品发布、命令行演示和 Shorts 模板。",
     tabAgent: "AI 一句话安装",
     tabRepo: "GitHub 仓库转 3D 大片",
-    agentCmd: "帮我安装这个 Skill: https://github.com/kaomei/explainer-video 安装后读取 skills/explainer-video/SKILL.md",
+    agentCmd: "帮我安装这个 Skill: https://github.com/doorlessai/explainer-video 安装后读取 skills/explainer-video/SKILL.md",
     repoPlaceholder: "输入仓库 (如 vercel/ai)",
     preview3d: "3D 预览",
     loading: "加载中...",
@@ -111,7 +111,7 @@ export const SITE_PACKS = {
     desc: "Vox、Kurzgesagt、Fern、3Blue1Brown などの映像スタイルを収録。全 132 種の決定論的テンプレートのうち、32 種は開発者向けの 3D 製品発表、CLI デモ、ショート動画用です。AI による画像・動画生成費用は $0。",
     tabAgent: "AI 自動インストール",
     tabRepo: "Repo → 3D 動画",
-    agentCmd: "この Skill をインストールして skills/explainer-video/SKILL.md を読んで: https://github.com/kaomei/explainer-video",
+    agentCmd: "この Skill をインストールして skills/explainer-video/SKILL.md を読んで: https://github.com/doorlessai/explainer-video",
     repoPlaceholder: "owner/repo (例: vercel/ai)",
     preview3d: "3D プレビュー",
     loading: "読込中...",
@@ -156,7 +156,7 @@ export const SITE_PACKS = {
     desc: "Vox, Kurzgesagt, Fern, 3Blue1Brown의 영상 스타일을 만나 보세요. 총 132개의 결정론적 템플릿 중 32개는 개발자용 3D 제품 출시 영상, CLI 데모, 쇼츠를 위한 템플릿입니다. AI 이미지 및 동영상 생성 비용은 $0입니다.",
     tabAgent: "AI 자동 설치",
     tabRepo: "Repo → 3D 영상",
-    agentCmd: "이 Skill을 설치하고 skills/explainer-video/SKILL.md 를 읽어줘: https://github.com/kaomei/explainer-video",
+    agentCmd: "이 Skill을 설치하고 skills/explainer-video/SKILL.md 를 읽어줘: https://github.com/doorlessai/explainer-video",
     repoPlaceholder: "owner/repo (예: vercel/ai)",
     preview3d: "3D 미리보기",
     loading: "로딩 중...",
@@ -201,7 +201,7 @@ export const SITE_PACKS = {
     desc: "Retrouvez les styles de Vox, Kurzgesagt, Fern et 3Blue1Brown parmi 132 modèles déterministes, dont 32 pour les lancements de produits en 3D, les démos en ligne de commande et les Shorts. La génération d’images et de vidéos par IA coûte 0 $.",
     tabAgent: "Installation Agent IA",
     tabRepo: "Repo → Vidéo 3D",
-    agentCmd: "Installe ce Skill : https://github.com/kaomei/explainer-video puis lis skills/explainer-video/SKILL.md",
+    agentCmd: "Installe ce Skill : https://github.com/doorlessai/explainer-video puis lis skills/explainer-video/SKILL.md",
     repoPlaceholder: "owner/repo (ex: vercel/ai)",
     preview3d: "Aperçu 3D",
     loading: "Chargement...",
@@ -246,7 +246,7 @@ export const SITE_PACKS = {
     desc: "Explore os estilos de Vox, Kurzgesagt, Fern e 3Blue1Brown. São 132 modelos determinísticos, com 32 opções para lançamentos em 3D, demonstrações de CLI e Shorts para desenvolvedores. Custo de geração de imagens e vídeos por IA de US$ 0.",
     tabAgent: "Instalar via Agente",
     tabRepo: "Repo → Vídeo 3D",
-    agentCmd: "Instale este Skill: https://github.com/kaomei/explainer-video e leia skills/explainer-video/SKILL.md",
+    agentCmd: "Instale este Skill: https://github.com/doorlessai/explainer-video e leia skills/explainer-video/SKILL.md",
     repoPlaceholder: "owner/repo (ex: vercel/ai)",
     preview3d: "Prévia 3D",
     loading: "Carregando...",
@@ -291,7 +291,7 @@ export const SITE_PACKS = {
     desc: "Vox, Kurzgesagt, Fern ve 3Blue1Brown gibi kanalların stillerini keşfedin. 132 deterministik şablonun 32’si geliştiricilere yönelik 3D ürün lansmanları, CLI demoları ve Shorts videoları içindir. Yapay zekâyla görsel ve video üretim maliyeti $0.",
     tabAgent: "AI Ajan Kurulumu",
     tabRepo: "Repo → 3D Video",
-    agentCmd: "Bu Skill'i kur: https://github.com/kaomei/explainer-video ve skills/explainer-video/SKILL.md dosyasını oku",
+    agentCmd: "Bu Skill'i kur: https://github.com/doorlessai/explainer-video ve skills/explainer-video/SKILL.md dosyasını oku",
     repoPlaceholder: "owner/repo (örn: vercel/ai)",
     preview3d: "3D Önizleme",
     loading: "Yükleniyor...",
@@ -336,7 +336,7 @@ export const SITE_PACKS = {
     desc: "Jelajahi gaya Vox, Kurzgesagt, Fern, dan 3Blue1Brown. Tersedia 132 templat deterministik, termasuk 32 untuk peluncuran produk 3D, demo CLI, dan Shorts bagi pengembang. Biaya pembuatan gambar dan video dengan AI sebesar $0.",
     tabAgent: "Instal via Agen AI",
     tabRepo: "Repo → Video 3D",
-    agentCmd: "Instal Skill ini: https://github.com/kaomei/explainer-video lalu baca skills/explainer-video/SKILL.md",
+    agentCmd: "Instal Skill ini: https://github.com/doorlessai/explainer-video lalu baca skills/explainer-video/SKILL.md",
     repoPlaceholder: "owner/repo (mis: vercel/ai)",
     preview3d: "Pratinjau 3D",
     loading: "Memuat...",
@@ -381,7 +381,7 @@ export const SITE_PACKS = {
     desc: "Explora los estilos de Vox, Kurzgesagt, Fern y 3Blue1Brown. Hay 132 plantillas deterministas, incluidas 32 para lanzamientos en 3D, demostraciones de CLI y Shorts para desarrolladores. El coste de generar imágenes y vídeos con IA es de $0.",
     tabAgent: "Instalar con Agente IA",
     tabRepo: "Repo → Video 3D",
-    agentCmd: "Instala este Skill: https://github.com/kaomei/explainer-video y lee skills/explainer-video/SKILL.md",
+    agentCmd: "Instala este Skill: https://github.com/doorlessai/explainer-video y lee skills/explainer-video/SKILL.md",
     repoPlaceholder: "owner/repo (ej: vercel/ai)",
     preview3d: "Vista 3D",
     loading: "Cargando...",
@@ -443,7 +443,7 @@ export const README_PACKS = {
     quickIntro: "Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, and **Cursor** — no paid image or video API keys needed.",
     step1Title: "### 1. Install via your coding agent",
     step1Desc: "Send this single prompt to your agent:",
-    installPrompt: `Help me install https://github.com/kaomei/explainer-video — clone it, run npm install, connect skills/explainer-video, and read SKILL.md.`,
+    installPrompt: `Help me install https://github.com/doorlessai/explainer-video — clone it, run npm install, connect skills/explainer-video, and read SKILL.md.`,
     step2Title: "### 2. Describe the film you want",
     createPrompt: `Using explainer-video, create a 25-second 16:9 film in the wealth-scale-skyscraper style comparing $1M vs $1B in physical height, with narration, captions, Foley, and -14 LUFS 1080p MP4 output.`,
     step3Title: "### Instant GitHub Repo → 3D Launch Film (`npx`)",
@@ -489,7 +489,7 @@ export const README_PACKS = {
 - **Get Featured**: Share a clip you rendered to get showcased in this README and on [@AveryRunsAI on X](https://x.com/AveryRunsAI).
 
 🔔 **Follow [@AveryRunsAI](https://x.com/AveryRunsAI) on X for step-by-step tutorials, pure-code 3D video workflows, and faceless channel growth tips.**`,
-    sisterText: "Need **character-led 2D stick-figure storytelling** instead of 3D & motion graphics? Explore our **11,000+ ★** sister project [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Stickman Telegram](https://t.me/stickmanskill)).",
+    sisterText: "Need **character-led 2D stick-figure storytelling** instead of 3D & motion graphics? Explore our **11,000+ ★** sister project [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Stickman Telegram](https://t.me/stickmanskill)).",
     licenseHeading: "## License",
     licenseText: "Released under the [MIT License](LICENSE). Free for personal and commercial use.",
   },
@@ -513,7 +513,7 @@ export const README_PACKS = {
     quickIntro: "原生适配 **Claude Code**、**OpenAI Codex**、**Google Antigravity** 与 **Cursor**，无需配置任何付费生图或生视频 API Key。",
     step1Title: "### 1. 发一句话交给编程 Agent 安装",
     step1Desc: "复制以下内容直接发给你的 AI 助手：",
-    installPrompt: `帮我安装 https://github.com/kaomei/explainer-video ，克隆仓库并执行 npm install，挂载 skills/explainer-video 后读取 SKILL.md。`,
+    installPrompt: `帮我安装 https://github.com/doorlessai/explainer-video ，克隆仓库并执行 npm install，挂载 skills/explainer-video 后读取 SKILL.md。`,
     step2Title: "### 2. 用自然语言描述你要拍的短片",
     createPrompt: `用 explainer-video 的 wealth-scale-skyscraper（百万与十亿美元三维高塔）风格做一条 25 秒 16:9 短片，直观对比 100 万与 10 亿美元的物理高度差，包含旁白、同步字幕与拟音混音，导出 1080p MP4。`,
     step3Title: "### 一行命令把任意 GitHub 仓库变成 3D 发布片 (`npx`)",
@@ -559,7 +559,7 @@ export const README_PACKS = {
 - **作品展示与互推**：晒出你渲染的短片，优秀作品将收录进本仓库主页并在 [X \`@AveryRunsAI\`](https://x.com/AveryRunsAI) 转发推荐。
 
 🔔 **在 X 上关注 [@AveryRunsAI](https://x.com/AveryRunsAI)，获取最新实操教程、纯代码 3D 视频工作流与频道增长技巧。**`,
-    sisterText: "如果需要**角色表演驱动的 2D 火柴人叙事动画**，欢迎查看我们的 **11,000+ ★** 姊妹开源项目 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)（[火柴人 TG 群](https://t.me/stickmanskill)）。",
+    sisterText: "如果需要**角色表演驱动的 2D 火柴人叙事动画**，欢迎查看我们的 **11,000+ ★** 姊妹开源项目 [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director)（[火柴人 TG 群](https://t.me/stickmanskill)）。",
     licenseHeading: "## 许可证",
     licenseText: "基于 [MIT License](LICENSE) 开源，个人与商业项目均可免费自由使用。",
   },
@@ -585,7 +585,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## クイックスタート",
     step1Title: "### 1. AI エージェント経由で導入",
     step1Desc: "以下の1文をエージェントに送信：",
-    installPrompt: `https://github.com/kaomei/explainer-video をクローンして npm install を実行し、skills/explainer-video/SKILL.md を読み込んでください。`,
+    installPrompt: `https://github.com/doorlessai/explainer-video をクローンして npm install を実行し、skills/explainer-video/SKILL.md を読み込んでください。`,
     step2Title: "### 2. 作りたい映像を自然言語で指示",
     step3Title: "### GitHub リポジトリを1行で 3D ローンチ映像へ (`npx`)",
     catalogHeading: "## 全132スタイル一覧（8コレクション）",
@@ -599,7 +599,7 @@ const EXTRA_README_LOCALES = {
 - **作例として掲載**：制作した動画をシェアすると、本 README や [X \`@AveryRunsAI\`](https://x.com/AveryRunsAI) で紹介します。
 
 🔔 **X で [@AveryRunsAI](https://x.com/AveryRunsAI) をフォローして、最新チュートリアル、3D 動画制作ワークフロー、チャンネル成長のコツをチェック。**`,
-    sisterText: "キャラクター主体の **2D 棒人間ストーリー動画**なら、**11,000+ ★** の姉妹スキル [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)（[Stickman Telegram](https://t.me/stickmanskill)）もご覧ください。",
+    sisterText: "キャラクター主体の **2D 棒人間ストーリー動画**なら、**11,000+ ★** の姉妹スキル [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director)（[Stickman Telegram](https://t.me/stickmanskill)）もご覧ください。",
   },
   ko: {
     studioLead: "인기 YouTube 3D 및 애니메이션 채널 100+곳의 스타일을 코드만으로 재현하세요. AI 생성 비용은 $0입니다.",
@@ -620,7 +620,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## 빠른 시작",
     step1Title: "### 1. 코딩 에이전트로 설치",
     step1Desc: "아래 메시지를 에이전트에게 전송하세요:",
-    installPrompt: `https://github.com/kaomei/explainer-video 저장소를 클론하고 npm install 실행 후 skills/explainer-video/SKILL.md 를 읽어줘.`,
+    installPrompt: `https://github.com/doorlessai/explainer-video 저장소를 클론하고 npm install 실행 후 skills/explainer-video/SKILL.md 를 읽어줘.`,
     step2Title: "### 2. 원하는 영상을 자연어로 설명",
     step3Title: "### GitHub 저장소를 명령어 한 줄로 3D 런칭 영상으로 (`npx`)",
     catalogHeading: "## 전체 카탈로그 — 8개 컬렉션 132가지 스타일",
@@ -634,7 +634,7 @@ const EXTRA_README_LOCALES = {
 - **작품 소개**: 이 스킬로 만든 영상을 공유해 주시면 README와 [X \`@AveryRunsAI\`](https://x.com/AveryRunsAI) 에 소개해 드립니다.
 
 🔔 **X에서 [@AveryRunsAI](https://x.com/AveryRunsAI)를 팔로우하고 최신 튜토리얼, 3D 영상 제작 워크플로, 채널 성장 팁을 확인하세요.**`,
-    sisterText: "캐릭터 중심의 **2D 스틱맨 스토리 애니메이션**은 **11,000+ ★** 자매 프로젝트 [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director)([Stickman Telegram](https://t.me/stickmanskill))를 확인해 보세요.",
+    sisterText: "캐릭터 중심의 **2D 스틱맨 스토리 애니메이션**은 **11,000+ ★** 자매 프로젝트 [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director)([Stickman Telegram](https://t.me/stickmanskill))를 확인해 보세요.",
   },
   fr: {
     studioLead: "Recréez le style de 100+ chaînes YouTube de référence en 3D et en animation, tout en code, avec 0 $ de frais de génération par IA.",
@@ -649,7 +649,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## Démarrage Rapide",
     step1Title: "### 1. Installer via votre agent de code",
     step1Desc: "Envoyez ce message à votre agent :",
-    installPrompt: `Installe https://github.com/kaomei/explainer-video : clone le dépôt, lance npm install, connecte skills/explainer-video et lis SKILL.md.`,
+    installPrompt: `Installe https://github.com/doorlessai/explainer-video : clone le dépôt, lance npm install, connecte skills/explainer-video et lis SKILL.md.`,
     step2Title: "### 2. Décrivez votre film simplement",
     step3Title: "### Dépôt GitHub → Film de lancement 3D en 1 commande (`npx`)",
     catalogHeading: "## Catalogue Complet — 132 Styles en 8 Collections",
@@ -663,7 +663,7 @@ const EXTRA_README_LOCALES = {
 - **Être mis en avant** : publiez vos créations pour figurer dans ce README et sur [@AveryRunsAI sur X](https://x.com/AveryRunsAI).
 
 🔔 **Suivez [@AveryRunsAI](https://x.com/AveryRunsAI) sur X pour de nouveaux tutoriels, des workflows vidéo 3D et des conseils de croissance YouTube.**`,
-    sisterText: "Pour des **animations narratives 2D avec personnages**, découvrez notre projet à **11 000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
+    sisterText: "Pour des **animations narratives 2D avec personnages**, découvrez notre projet à **11 000+ ★** [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
   "pt-BR": {
     studioLead: "Recrie o estilo de 100+ canais icônicos de 3D e animação do YouTube só com código, a US$ 0 de custo de geração por IA.",
@@ -678,7 +678,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## Início Rápido",
     step1Title: "### 1. Instalar pelo agente de IA",
     step1Desc: "Envie esta mensagem ao seu agente:",
-    installPrompt: `Instale https://github.com/kaomei/explainer-video : clone o repositório, rode npm install, conecte skills/explainer-video e leia SKILL.md.`,
+    installPrompt: `Instale https://github.com/doorlessai/explainer-video : clone o repositório, rode npm install, conecte skills/explainer-video e leia SKILL.md.`,
     step2Title: "### 2. Descreva o vídeo em linguagem natural",
     step3Title: "### Repositório GitHub → Vídeo 3D em 1 comando (`npx`)",
     catalogHeading: "## Catálogo Completo — 132 Estilos em 8 Coleções",
@@ -692,7 +692,7 @@ const EXTRA_README_LOCALES = {
 - **Aparecer no destaque**: compartilhe seu vídeo para aparecer neste README e no [@AveryRunsAI no X](https://x.com/AveryRunsAI).
 
 🔔 **Siga [@AveryRunsAI](https://x.com/AveryRunsAI) no X para novos tutoriais, fluxos de vídeo 3D em código e dicas de crescimento de canal.**`,
-    sisterText: "Para **animações 2D narrativas com personagens stickman**, conheça nosso projeto com **11.000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
+    sisterText: "Para **animações 2D narrativas com personagens stickman**, conheça nosso projeto com **11.000+ ★** [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
   tr: {
     studioLead: "3D ve animasyon alanında 100+ ikonik YouTube kanalının tarzını yalnızca kodla yeniden yaratın. Yapay zekâyla üretim maliyeti $0.",
@@ -707,7 +707,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## Hızlı Başlangıç",
     step1Title: "### 1. Kodlama ajanınızla kurun",
     step1Desc: "Bu mesajı ajanınıza gönderin:",
-    installPrompt: `https://github.com/kaomei/explainer-video deposunu klonla, npm install çalıştır, skills/explainer-video bağla ve SKILL.md dosyasını oku.`,
+    installPrompt: `https://github.com/doorlessai/explainer-video deposunu klonla, npm install çalıştır, skills/explainer-video bağla ve SKILL.md dosyasını oku.`,
     step2Title: "### 2. İstediğiniz videoyu tarif edin",
     step3Title: "### GitHub Deposu → Tek Komutla 3D Lansman Filmi (`npx`)",
     catalogHeading: "## Tam Katalog — 8 Koleksiyonda 132 Stil",
@@ -721,7 +721,7 @@ const EXTRA_README_LOCALES = {
 - **Öne çık**: Ürettiğiniz videoyu paylaşın; seçilen çalışmalar bu README'de ve [X'te @AveryRunsAI](https://x.com/AveryRunsAI) hesabında yayınlansın.
 
 🔔 **Yeni eğitimler, 3D video iş akışları ve kanal büyütme ipuçları için X’te [@AveryRunsAI](https://x.com/AveryRunsAI) hesabını takip edin.**`,
-    sisterText: "Karakter odaklı **2D çöp adam hikâye animasyonları** için **11.000+ ★** alan [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Stickman Telegram](https://t.me/stickmanskill)) projemize göz atın.",
+    sisterText: "Karakter odaklı **2D çöp adam hikâye animasyonları** için **11.000+ ★** alan [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Stickman Telegram](https://t.me/stickmanskill)) projemize göz atın.",
   },
   id: {
     studioLead: "Tiru gaya 100+ channel YouTube ikonik di bidang 3D dan animasi hanya dengan kode. Biaya pembuatan gambar dan video dengan AI sebesar $0.",
@@ -736,7 +736,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## Panduan Cepat",
     step1Title: "### 1. Instal melalui agen AI Anda",
     step1Desc: "Kirim pesan ini ke agen Anda:",
-    installPrompt: `Instal https://github.com/kaomei/explainer-video — clone repo, jalankan npm install, hubungkan skills/explainer-video, lalu baca SKILL.md.`,
+    installPrompt: `Instal https://github.com/doorlessai/explainer-video — clone repo, jalankan npm install, hubungkan skills/explainer-video, lalu baca SKILL.md.`,
     step2Title: "### 2. Jelaskan video yang Anda inginkan",
     step3Title: "### Repo GitHub → Film Rilis 3D dalam 1 Perintah (`npx`)",
     catalogHeading: "## Katalog Lengkap — 132 Gaya dalam 8 Koleksi",
@@ -750,7 +750,7 @@ const EXTRA_README_LOCALES = {
 - **Tampil di Showcase**: bagikan klip Anda untuk ditampilkan di README ini dan [@AveryRunsAI di X](https://x.com/AveryRunsAI).
 
 🔔 **Ikuti [@AveryRunsAI](https://x.com/AveryRunsAI) di X untuk tutorial terbaru, alur produksi video 3D, dan tips pertumbuhan channel.**`,
-    sisterText: "Untuk **animasi cerita stickman 2D berkarakter**, lihat proyek **11.000+ ★** kami [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
+    sisterText: "Untuk **animasi cerita stickman 2D berkarakter**, lihat proyek **11.000+ ★** kami [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
   es: {
     studioLead: "Recrea el estilo de 100+ canales icónicos de 3D y animación de YouTube solo con código, con $0 de coste de generación por IA.",
@@ -765,7 +765,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## Inicio Rápido",
     step1Title: "### 1. Instalar con tu agente de código",
     step1Desc: "Envía este mensaje a tu agente:",
-    installPrompt: `Instala https://github.com/kaomei/explainer-video : clona el repositorio, ejecuta npm install, conecta skills/explainer-video y lee SKILL.md.`,
+    installPrompt: `Instala https://github.com/doorlessai/explainer-video : clona el repositorio, ejecuta npm install, conecta skills/explainer-video y lee SKILL.md.`,
     step2Title: "### 2. Describe tu video en lenguaje natural",
     step3Title: "### Repositorio GitHub → Video 3D en 1 comando (`npx`)",
     catalogHeading: "## Catálogo Completo — 132 Estilos en 8 Colecciones",
@@ -779,7 +779,7 @@ const EXTRA_README_LOCALES = {
 - **Salir destacado**: comparte tu vídeo para aparecer en este README y en [@AveryRunsAI en X](https://x.com/AveryRunsAI).
 
 🔔 **Sigue a [@AveryRunsAI](https://x.com/AveryRunsAI) en X para nuevos tutoriales, flujos de trabajo de video 3D y consejos de crecimiento de canal.**`,
-    sisterText: "Si buscas **animaciones narrativas 2D con personajes stickman**, explora nuestro proyecto con **11,000+ ★** [**`kaomei/stickman-video-director`**](https://github.com/kaomei/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
+    sisterText: "Si buscas **animaciones narrativas 2D con personajes stickman**, explora nuestro proyecto con **11,000+ ★** [**`doorlessai/stickman-video-director`**](https://github.com/doorlessai/stickman-video-director) ([Telegram Stickman](https://t.me/stickmanskill)).",
   },
 };
 

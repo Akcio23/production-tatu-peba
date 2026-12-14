@@ -321,7 +321,7 @@ async function testDocsAndReadmes(styles) {
   for (const readmeName of readmeFiles) {
     const content = fs.readFileSync(path.join(REPO_ROOT, readmeName), "utf-8");
     assert.ok(!content.includes("#gh-dark-mode-only"), `${readmeName} must use <picture> instead of HTML #gh-dark-mode-only`);
-    assert.ok(content.includes("npx github:kaomei/explainer-video"), `${readmeName} must use working npx github:kaomei/explainer-video command`);
+    assert.ok(content.includes("npx github:doorlessai/explainer-video"), `${readmeName} must use working npx github:doorlessai/explainer-video command`);
     const zh = readmeName.endsWith("README.zh-CN.md");
     const cells = new Map();
     for (const [, cell] of content.matchAll(/<td [^>]*>([\s\S]*?)<\/td>/g)) {
@@ -344,8 +344,8 @@ async function testDocsAndReadmes(styles) {
     assert.ok(srcMatches.length >= 40, `Expected rich visual assets in ${readmeName}`);
     for (const m of srcMatches) {
       const rel = m[1];
-      if (rel.startsWith("https://kaomei.github.io/explainer-video/")) {
-        const docsRel = rel.slice("https://kaomei.github.io/explainer-video/".length);
+      if (rel.startsWith("https://doorlessai.github.io/explainer-video/")) {
+        const docsRel = rel.slice("https://doorlessai.github.io/explainer-video/".length);
         const absDocsAsset = path.join(REPO_ROOT, "docs", docsRel);
         assert.ok(fs.existsSync(absDocsAsset) && fs.statSync(absDocsAsset).size > 500, `Missing Pages asset for ${readmeName}: ${docsRel}`);
         continue;
@@ -376,7 +376,7 @@ async function testRepoCliAndTrailer() {
 
   const { inspectLocalRepository, encodePayloadBase64Url } = await import("../repo-ingest.mjs");
   const payload = inspectLocalRepository(REPO_ROOT);
-  assert.equal(payload.fullName, "kaomei/explainer-video");
+  assert.equal(payload.fullName, "doorlessai/explainer-video");
   const encoded = encodePayloadBase64Url({
     ...payload,
     fullName: "vercel/ai",

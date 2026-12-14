@@ -1,4 +1,4 @@
-# Explainer Video (`kaomei/explainer-video`) — Agent Guide
+# Explainer Video (`doorlessai/explainer-video`) — Agent Guide
 
 Welcome! This repository is an open-source (MIT) pure-code motion graphics & YouTube explainer video studio for AI coding agents (**Google Antigravity**, **Claude Code**, **OpenAI Codex**, **Cursor**, and **Gemini CLI**).
 

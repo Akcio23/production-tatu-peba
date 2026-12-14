@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://kaomei.github.io/explainer-video/sitemap.xml
+Sitemap: https://doorlessai.github.io/explainer-video/sitemap.xml

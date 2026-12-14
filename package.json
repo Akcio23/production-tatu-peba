@@ -13,9 +13,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/kaomei/explainer-video.git"
+    "url": "https://github.com/doorlessai/explainer-video.git"
   },
-  "homepage": "https://kaomei.github.io/explainer-video/",
+  "homepage": "https://doorlessai.github.io/explainer-video/",
   "keywords": [
     "explainer-video",
     "motion-graphics",
