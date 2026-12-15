@@ -1164,7 +1164,7 @@ ${hreflangs}
         <div class="quick-card">
           <div class="quick-tabs">
             <button class="quick-tab active" id="qtab-agent" type="button"></button>
-            <button class="quick-tab" id="qtab-repo" type="button"></button>
+            <button class="quick-tab" id="qtab-cli" type="button"></button>
           </div>
           <div class="quick-pane" id="qpane-agent">
             <div class="code-row">
@@ -1174,14 +1174,10 @@ ${hreflangs}
               </button>
             </div>
           </div>
-          <div class="quick-pane" id="qpane-repo" style="display:none;">
-            <div class="repo-pane-row">
-              <input class="repo-input" id="repo-input" type="text" value="vercel/ai" spellcheck="false" />
-              <button class="repo-go-btn" id="repo-go" type="button"></button>
-            </div>
+          <div class="quick-pane" id="qpane-cli" style="display:none;">
             <div class="code-row">
-              <div class="cli-code" id="repo-cmd-text">npx github:doorlessai/explainer-video vercel/ai</div>
-              <button class="copy-icon-btn" id="repo-copy" type="button" title="Copy">
+              <div class="cli-code" id="cli-cmd-text">npx skills add doorlessai/explainer-video</div>
+              <button class="copy-icon-btn" id="cli-copy" type="button" title="Copy">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
               </button>
             </div>
@@ -1306,19 +1302,6 @@ ${hreflangs}
       "wealth-scale-skyscraper",
       "macbook-3d-showcase",
     ];
-
-    const REPO_PRESETS = {
-      "vercel/ai": {
-        owner: "vercel",
-        name: "ai-sdk",
-        fullName: "vercel/ai",
-        tagline: "The TypeScript toolkit for AI-powered streaming apps & agents.",
-        stars: 14800,
-        language: "TypeScript",
-        license: "Apache-2.0",
-        installCmd: "npm i ai @ai-sdk/openai",
-      },
-    };
 
     function encodePayloadParam(obj) {
       try {
@@ -1464,14 +1447,12 @@ ${hreflangs}
       document.getElementById("hero-h1").innerHTML = t.h1;
       document.getElementById("hero-desc").textContent = t.desc;
       document.getElementById("qtab-agent").textContent = t.tabAgent;
-      document.getElementById("qtab-repo").textContent = t.tabRepo;
+      document.getElementById("qtab-cli").textContent = t.tabCli;
       document.getElementById("qtab-agent").classList.toggle("active", state.quickTab === "agent");
-      document.getElementById("qtab-repo").classList.toggle("active", state.quickTab === "repo");
+      document.getElementById("qtab-cli").classList.toggle("active", state.quickTab === "cli");
       document.getElementById("qpane-agent").style.display = state.quickTab === "agent" ? "block" : "none";
-      document.getElementById("qpane-repo").style.display = state.quickTab === "repo" ? "block" : "none";
+      document.getElementById("qpane-cli").style.display = state.quickTab === "cli" ? "block" : "none";
       document.getElementById("agent-cmd-text").textContent = t.agentCmd;
-      document.getElementById("repo-input").placeholder = t.repoPlaceholder;
-      document.getElementById("repo-go").textContent = t.preview3d;
       document.getElementById("search").placeholder = t.search;
       document.getElementById("cat-heading").textContent = t.categories;
 
@@ -1605,61 +1586,6 @@ ${hreflangs}
       });
     }
 
-    async function applyRepoLivePreview(rawInput) {
-      let cleaned = (rawInput || "").trim();
-      for (const pfx of ["https://www.github.com/", "http://www.github.com/", "https://github.com/", "http://github.com/", "github.com/"]) {
-        if (cleaned.toLowerCase().startsWith(pfx)) cleaned = cleaned.slice(pfx.length);
-      }
-      while (cleaned.endsWith("/")) cleaned = cleaned.slice(0, -1);
-      if (cleaned.toLowerCase().endsWith(".git")) cleaned = cleaned.slice(0, -4);
-      if (!cleaned || !cleaned.includes("/")) return;
-      const [owner, name] = cleaned.split("/");
-      const slug = \`\${owner}/\${name}\`;
-      const goBtn = document.getElementById("repo-go");
-      goBtn.textContent = T().loading;
-
-      let payload = REPO_PRESETS[slug] ? { ...REPO_PRESETS[slug] } : null;
-      if (!payload) {
-        try {
-          const r = await fetch(\`https://api.github.com/repos/\${owner}/\${name}\`);
-          if (r.ok) {
-            const d = await r.json();
-            const lang = d.language || "TypeScript";
-            const lic = d.license && d.license.spdx_id && d.license.spdx_id !== "NOASSERTION" ? d.license.spdx_id : "MIT";
-            payload = {
-              owner,
-              name: d.name || name,
-              fullName: d.full_name || slug,
-              tagline: d.description || \`Modern \${lang} toolkit by \${owner}.\`,
-              stars: Number(d.stargazers_count) || 0,
-              language: lang,
-              license: lic,
-              installCmd: lang === "Python" ? \`pip install \${name}\` : lang === "Rust" ? \`cargo install \${name}\` : \`git clone https://github.com/\${slug}\`,
-            };
-          }
-        } catch {}
-      }
-      if (!payload) {
-        payload = {
-          owner,
-          name,
-          fullName: slug,
-          tagline: \`Open-source project by \${owner}.\`,
-          stars: 0,
-          language: "TypeScript",
-          license: "MIT",
-          installCmd: \`git clone https://github.com/\${slug}\`,
-        };
-      }
-
-      state.customPayload = payload;
-      document.getElementById("repo-cmd-text").textContent = \`npx github:doorlessai/explainer-video \${slug}\`;
-      state.heroId = "macbook-3d-showcase";
-      renderHeroPills();
-      syncHeroStage();
-      goBtn.textContent = T().preview3d;
-    }
-
     function openTrailerModal() {
       state.isTrailerModal = true;
       state.activeStyle = {
@@ -1668,7 +1594,7 @@ ${hreflangs}
         titleZh: "100+ YouTube 爆款频道纯代码复刻官方宣传片",
         demoTitleEn: "${styleCount} Pure-Code Motion Worlds",
         demoTitleZh: "${styleCount} 款纯代码动态影像引擎",
-        styleMd: "# Official 100+ YouTube Styles Launch Trailer\\n\\n40s studio-synced 102.86 BPM launch film: 3D Coverflow over 100+ waterfall -> interactive YouTube creator playlist + live 1-Prompt bar -> 100+ 3D ribbon wall finale (-14.01 LUFS).\\n\\nRender locally:\\n  npx github:doorlessai/explainer-video trailer",
+        styleMd: "# Official 100+ YouTube Styles Launch Trailer\\n\\n40s studio-synced 102.86 BPM launch film: 3D Coverflow over 100+ waterfall -> interactive YouTube creator playlist + live 1-Prompt bar -> 100+ 3D ribbon wall finale (-14.01 LUFS).\\n\\nInstall Skill via skills.sh:\\n  npx skills add doorlessai/explainer-video",
       };
       state.mp4Url = "./trailer/launch-trailer-16x9.mp4";
       const mp4Btn = document.getElementById("m-mp4");
@@ -1745,7 +1671,7 @@ ${hreflangs}
     }
 
     document.getElementById("qtab-agent").onclick = () => { state.quickTab = "agent"; render(); };
-    document.getElementById("qtab-repo").onclick = () => { state.quickTab = "repo"; render(); };
+    document.getElementById("qtab-cli").onclick = () => { state.quickTab = "cli"; render(); };
 
     function flashCopy(btn, text) {
       navigator.clipboard.writeText(text);
@@ -1754,7 +1680,7 @@ ${hreflangs}
       setTimeout(() => { btn.innerHTML = old; }, 1200);
     }
     document.getElementById("agent-copy").onclick = (e) => flashCopy(e.currentTarget, T().agentCmd);
-    document.getElementById("repo-copy").onclick = (e) => flashCopy(e.currentTarget, document.getElementById("repo-cmd-text").textContent);
+    document.getElementById("cli-copy").onclick = (e) => flashCopy(e.currentTarget, document.getElementById("cli-cmd-text").textContent);
 
     document.getElementById("hero-sound").onclick = (e) => {
       e.stopPropagation();
@@ -1795,14 +1721,6 @@ ${hreflangs}
     document.getElementById("m-mp4").onclick = () => { state.modalMode = "mp4"; updateModal(); };
     document.getElementById("m-spec").onclick = () => { state.modalMode = "spec"; updateModal(); };
 
-    document.getElementById("repo-go").onclick = () => {
-      const val = document.getElementById("repo-input").value.trim() || "vercel/ai";
-      document.getElementById("repo-input").value = val;
-      applyRepoLivePreview(val);
-    };
-    document.getElementById("repo-input").addEventListener("keydown", (e) => {
-      if (e.key === "Enter") document.getElementById("repo-go").click();
-    });
     document.getElementById("m-copy").onclick = (e) => {
       navigator.clipboard.writeText(document.getElementById("m-prompt").value);
       e.currentTarget.textContent = T().copied;

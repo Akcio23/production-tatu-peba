@@ -149,31 +149,34 @@ Send this single prompt to your agent:
 Help me install https://github.com/doorlessai/explainer-video — clone it, run npm install, connect skills/explainer-video, and read SKILL.md.
 ```
 
+Or install in one command via [skills.sh](https://skills.sh):
+
+```bash
+npx skills add doorlessai/explainer-video
+```
+
 ### 2. Describe the film you want
+
+**YouTube 3D & Animation Explainer:**
 
 ```text
 Using explainer-video, create a 25-second 16:9 film in the wealth-scale-skyscraper style comparing $1M vs $1B in physical height, with narration, captions, Foley, and -14 LUFS 1080p MP4 output.
 ```
 
-### Instant GitHub Repo → 3D Launch Film (`npx`)
+**Developer Product / Open-Source 3D Launch:**
 
-Turn any public GitHub repository (or `.`) into a 1080p Three.js Titanium MacBook or Commit Skyline launch video in one command:
-
-```bash
-# Any GitHub repo -> 1080p Three.js Titanium MacBook launch video
-npx github:doorlessai/explainer-video vercel/ai
-
-# Skyline or CLI aesthetic + both 16:9 & 9:16 + neural voiceover
-npx github:doorlessai/explainer-video anthropics/claude-code --style skyline --aspect both --voice
-
-# Or render your current local project directory
-npx github:doorlessai/explainer-video .
+```text
+Using explainer-video, read the core highlights of my project and direct a 20-second 16:9 3D product launch film in the saas-spatial-tour or macbook-3d-showcase style, export 1080p MP4.
 ```
 
 <details>
 <summary><b>Manual CLI setup (Antigravity / Claude Code / Codex / Cursor)</b></summary>
 
 ```bash
+# One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
+npx skills add doorlessai/explainer-video
+
+# Or manual full-engine clone
 git clone https://github.com/doorlessai/explainer-video.git
 cd explainer-video
 npm install

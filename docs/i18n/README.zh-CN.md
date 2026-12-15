@@ -149,31 +149,34 @@
 帮我安装 https://github.com/doorlessai/explainer-video ，克隆仓库并执行 npm install，挂载 skills/explainer-video 后读取 SKILL.md。
 ```
 
+或通过 [skills.sh](https://skills.sh) 在终端一行命令安装：
+
+```bash
+npx skills add doorlessai/explainer-video
+```
+
 ### 2. 用自然语言描述你要拍的短片
+
+**场景 A · 油管爆款 3D / 动画科普短片：**
 
 ```text
 用 explainer-video 的 wealth-scale-skyscraper（百万与十亿美元三维高塔）风格做一条 25 秒 16:9 短片，直观对比 100 万与 10 亿美元的物理高度差，包含旁白、同步字幕与拟音混音，导出 1080p MP4。
 ```
 
-### 一行命令把任意 GitHub 仓库变成 3D 发布片 (`npx`)
+**场景 B · 开发者产品 / 开源项目 3D 发布短片：**
 
-输入任意公开 GitHub 仓库（或本地目录 `.`），直接生成 1080p Three.js 钛金属笔记本或 3D 贡献天际线大片：
-
-```bash
-# Any GitHub repo -> 1080p Three.js Titanium MacBook launch video
-npx github:doorlessai/explainer-video vercel/ai
-
-# Skyline or CLI aesthetic + both 16:9 & 9:16 + neural voiceover
-npx github:doorlessai/explainer-video anthropics/claude-code --style skyline --aspect both --voice
-
-# Or render your current local project directory
-npx github:doorlessai/explainer-video .
+```text
+用 explainer-video 读取我这个项目的核心亮点，选 saas-spatial-tour 或 macbook-3d-showcase 画风定制拍一条 20 秒 16:9 的 3D 产品发布短片，导出 1080p MP4。
 ```
 
 <details>
 <summary><b>手动命令行安装（Antigravity / Claude Code / Codex / Cursor）</b></summary>
 
 ```bash
+# One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
+npx skills add doorlessai/explainer-video
+
+# Or manual full-engine clone
 git clone https://github.com/doorlessai/explainer-video.git
 cd explainer-video
 npm install

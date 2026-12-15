@@ -196,31 +196,34 @@ ${pack.step1Desc}
 ${pack.installPrompt}
 \`\`\`
 
+${pack.skillsShDesc}
+
+\`\`\`bash
+npx skills add doorlessai/explainer-video
+\`\`\`
+
 ${pack.step2Title}
+
+**${pack.promptYoutubeLabel}**
 
 \`\`\`text
 ${pack.createPrompt}
 \`\`\`
 
-${pack.step3Title}
+**${pack.promptLaunchLabel}**
 
-${pack.step3Desc}
-
-\`\`\`bash
-# Any GitHub repo -> 1080p Three.js Titanium MacBook launch video
-npx github:doorlessai/explainer-video vercel/ai
-
-# Skyline or CLI aesthetic + both 16:9 & 9:16 + neural voiceover
-npx github:doorlessai/explainer-video anthropics/claude-code --style skyline --aspect both --voice
-
-# Or render your current local project directory
-npx github:doorlessai/explainer-video .
+\`\`\`text
+${pack.launchCreatePrompt}
 \`\`\`
 
 <details>
 <summary><b>${pack.manualDetailsSummary}</b></summary>
 
 \`\`\`bash
+# One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
+npx skills add doorlessai/explainer-video
+
+# Or manual full-engine clone
 git clone https://github.com/doorlessai/explainer-video.git
 cd explainer-video
 npm install

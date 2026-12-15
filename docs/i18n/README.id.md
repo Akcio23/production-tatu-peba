@@ -149,31 +149,34 @@ Kirim pesan ini ke agen Anda:
 Instal https://github.com/doorlessai/explainer-video — clone repo, jalankan npm install, hubungkan skills/explainer-video, lalu baca SKILL.md.
 ```
 
-### 2. Jelaskan video yang Anda inginkan
-
-```text
-Using explainer-video, create a 25-second 16:9 film in the wealth-scale-skyscraper style comparing $1M vs $1B in physical height, with narration, captions, Foley, and -14 LUFS 1080p MP4 output.
-```
-
-### Repo GitHub → Film Rilis 3D dalam 1 Perintah (`npx`)
-
-Turn any public GitHub repository (or `.`) into a 1080p Three.js Titanium MacBook or Commit Skyline launch video in one command:
+Atau instal dalam satu perintah melalui [skills.sh](https://skills.sh):
 
 ```bash
-# Any GitHub repo -> 1080p Three.js Titanium MacBook launch video
-npx github:doorlessai/explainer-video vercel/ai
+npx skills add doorlessai/explainer-video
+```
 
-# Skyline or CLI aesthetic + both 16:9 & 9:16 + neural voiceover
-npx github:doorlessai/explainer-video anthropics/claude-code --style skyline --aspect both --voice
+### 2. Jelaskan video yang Anda inginkan
 
-# Or render your current local project directory
-npx github:doorlessai/explainer-video .
+**Video Explainer 3D & Animasi YouTube:**
+
+```text
+Gunakan explainer-video untuk membuat video 16:9 berdurasi 25 detik dengan gaya wealth-scale-skyscraper yang membandingkan tinggi fisik $1 juta vs $1 miliar lengkap dengan narasi, takarir, dan output MP4 1080p.
+```
+
+**Video Peluncuran Produk / Proyek 3D:**
+
+```text
+Gunakan explainer-video untuk membaca keunggulan utama proyek saya dan buat video peluncuran produk 3D 16:9 berdurasi 20 detik dengan gaya saas-spatial-tour atau macbook-3d-showcase dalam MP4 1080p.
 ```
 
 <details>
 <summary><b>Manual CLI setup (Antigravity / Claude Code / Codex / Cursor)</b></summary>
 
 ```bash
+# One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
+npx skills add doorlessai/explainer-video
+
+# Or manual full-engine clone
 git clone https://github.com/doorlessai/explainer-video.git
 cd explainer-video
 npm install

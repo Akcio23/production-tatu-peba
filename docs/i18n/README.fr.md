@@ -149,31 +149,34 @@ Envoyez ce message à votre agent :
 Installe https://github.com/doorlessai/explainer-video : clone le dépôt, lance npm install, connecte skills/explainer-video et lis SKILL.md.
 ```
 
-### 2. Décrivez votre film simplement
-
-```text
-Using explainer-video, create a 25-second 16:9 film in the wealth-scale-skyscraper style comparing $1M vs $1B in physical height, with narration, captions, Foley, and -14 LUFS 1080p MP4 output.
-```
-
-### Dépôt GitHub → Film de lancement 3D en 1 commande (`npx`)
-
-Turn any public GitHub repository (or `.`) into a 1080p Three.js Titanium MacBook or Commit Skyline launch video in one command:
+Ou installez en une commande via [skills.sh](https://skills.sh) :
 
 ```bash
-# Any GitHub repo -> 1080p Three.js Titanium MacBook launch video
-npx github:doorlessai/explainer-video vercel/ai
+npx skills add doorlessai/explainer-video
+```
 
-# Skyline or CLI aesthetic + both 16:9 & 9:16 + neural voiceover
-npx github:doorlessai/explainer-video anthropics/claude-code --style skyline --aspect both --voice
+### 2. Décrivez votre film simplement
 
-# Or render your current local project directory
-npx github:doorlessai/explainer-video .
+**Vidéo explicative YouTube 3D & animation :**
+
+```text
+Avec explainer-video, crée un film 16:9 de 25 secondes dans le style wealth-scale-skyscraper comparant 1 M$ et 1 Md$ en hauteur physique, avec voix off, sous-titres et export MP4 1080p.
+```
+
+**Film de lancement produit / projet 3D :**
+
+```text
+Avec explainer-video, analyse les points forts de mon projet et réalise un film de lancement 3D de 20 secondes en 16:9 dans le style saas-spatial-tour ou macbook-3d-showcase, exporté en MP4 1080p.
 ```
 
 <details>
 <summary><b>Manual CLI setup (Antigravity / Claude Code / Codex / Cursor)</b></summary>
 
 ```bash
+# One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
+npx skills add doorlessai/explainer-video
+
+# Or manual full-engine clone
 git clone https://github.com/doorlessai/explainer-video.git
 cd explainer-video
 npm install

@@ -149,31 +149,34 @@ Envía este mensaje a tu agente:
 Instala https://github.com/doorlessai/explainer-video : clona el repositorio, ejecuta npm install, conecta skills/explainer-video y lee SKILL.md.
 ```
 
-### 2. Describe tu video en lenguaje natural
-
-```text
-Using explainer-video, create a 25-second 16:9 film in the wealth-scale-skyscraper style comparing $1M vs $1B in physical height, with narration, captions, Foley, and -14 LUFS 1080p MP4 output.
-```
-
-### Repositorio GitHub → Video 3D en 1 comando (`npx`)
-
-Turn any public GitHub repository (or `.`) into a 1080p Three.js Titanium MacBook or Commit Skyline launch video in one command:
+O instala en un solo comando con [skills.sh](https://skills.sh):
 
 ```bash
-# Any GitHub repo -> 1080p Three.js Titanium MacBook launch video
-npx github:doorlessai/explainer-video vercel/ai
+npx skills add doorlessai/explainer-video
+```
 
-# Skyline or CLI aesthetic + both 16:9 & 9:16 + neural voiceover
-npx github:doorlessai/explainer-video anthropics/claude-code --style skyline --aspect both --voice
+### 2. Describe tu video en lenguaje natural
 
-# Or render your current local project directory
-npx github:doorlessai/explainer-video .
+**Video explicativo 3D y animación estilo YouTube:**
+
+```text
+Usando explainer-video, crea un video 16:9 de 25 segundos en el estilo wealth-scale-skyscraper comparando $1M vs $1B en altura física, con narración, subtítulos y salida MP4 1080p.
+```
+
+**Lanzamiento 3D de producto o proyecto:**
+
+```text
+Usando explainer-video, lee los puntos clave de mi proyecto y dirige un video 3D de lanzamiento de 20 segundos en 16:9 con el estilo saas-spatial-tour o macbook-3d-showcase en MP4 1080p.
 ```
 
 <details>
 <summary><b>Manual CLI setup (Antigravity / Claude Code / Codex / Cursor)</b></summary>
 
 ```bash
+# One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
+npx skills add doorlessai/explainer-video
+
+# Or manual full-engine clone
 git clone https://github.com/doorlessai/explainer-video.git
 cd explainer-video
 npm install

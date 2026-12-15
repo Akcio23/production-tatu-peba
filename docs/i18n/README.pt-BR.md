@@ -149,31 +149,34 @@ Envie esta mensagem ao seu agente:
 Instale https://github.com/doorlessai/explainer-video : clone o repositório, rode npm install, conecte skills/explainer-video e leia SKILL.md.
 ```
 
-### 2. Descreva o vídeo em linguagem natural
-
-```text
-Using explainer-video, create a 25-second 16:9 film in the wealth-scale-skyscraper style comparing $1M vs $1B in physical height, with narration, captions, Foley, and -14 LUFS 1080p MP4 output.
-```
-
-### Repositório GitHub → Vídeo 3D em 1 comando (`npx`)
-
-Turn any public GitHub repository (or `.`) into a 1080p Three.js Titanium MacBook or Commit Skyline launch video in one command:
+Ou instale em um comando via [skills.sh](https://skills.sh):
 
 ```bash
-# Any GitHub repo -> 1080p Three.js Titanium MacBook launch video
-npx github:doorlessai/explainer-video vercel/ai
+npx skills add doorlessai/explainer-video
+```
 
-# Skyline or CLI aesthetic + both 16:9 & 9:16 + neural voiceover
-npx github:doorlessai/explainer-video anthropics/claude-code --style skyline --aspect both --voice
+### 2. Descreva o vídeo em linguagem natural
 
-# Or render your current local project directory
-npx github:doorlessai/explainer-video .
+**Vídeo explicativo 3D e animação estilo YouTube:**
+
+```text
+Usando explainer-video, crie um vídeo 16:9 de 25 segundos no estilo wealth-scale-skyscraper comparando US$ 1 milhão e US$ 1 bilhão em altura física, com narração, legendas e saída MP4 1080p.
+```
+
+**Vídeo 3D de lançamento de produto / projeto:**
+
+```text
+Usando explainer-video, leia os destaques do meu projeto e dirija um vídeo 3D de lançamento de 20 segundos em 16:9 no estilo saas-spatial-tour ou macbook-3d-showcase, exportando em MP4 1080p.
 ```
 
 <details>
 <summary><b>Manual CLI setup (Antigravity / Claude Code / Codex / Cursor)</b></summary>
 
 ```bash
+# One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
+npx skills add doorlessai/explainer-video
+
+# Or manual full-engine clone
 git clone https://github.com/doorlessai/explainer-video.git
 cd explainer-video
 npm install

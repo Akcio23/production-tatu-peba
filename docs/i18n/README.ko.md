@@ -149,31 +149,34 @@ Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, an
 https://github.com/doorlessai/explainer-video 저장소를 클론하고 npm install 실행 후 skills/explainer-video/SKILL.md 를 읽어줘.
 ```
 
-### 2. 원하는 영상을 자연어로 설명
-
-```text
-Using explainer-video, create a 25-second 16:9 film in the wealth-scale-skyscraper style comparing $1M vs $1B in physical height, with narration, captions, Foley, and -14 LUFS 1080p MP4 output.
-```
-
-### GitHub 저장소를 명령어 한 줄로 3D 런칭 영상으로 (`npx`)
-
-Turn any public GitHub repository (or `.`) into a 1080p Three.js Titanium MacBook or Commit Skyline launch video in one command:
+또는 [skills.sh](https://skills.sh)로 명령어 한 줄 설치:
 
 ```bash
-# Any GitHub repo -> 1080p Three.js Titanium MacBook launch video
-npx github:doorlessai/explainer-video vercel/ai
+npx skills add doorlessai/explainer-video
+```
 
-# Skyline or CLI aesthetic + both 16:9 & 9:16 + neural voiceover
-npx github:doorlessai/explainer-video anthropics/claude-code --style skyline --aspect both --voice
+### 2. 원하는 영상을 자연어로 설명
 
-# Or render your current local project directory
-npx github:doorlessai/explainer-video .
+**YouTube 3D · 애니메이션 해설 영상:**
+
+```text
+explainer-video의 wealth-scale-skyscraper 스타일로 100만 달러와 10억 달러의 물리적 높이를 비교하는 25초 16:9 영상을 내레이션, 자막, 효과음과 함께 1080p MP4로 제작해 줘.
+```
+
+**개발자 제품 · 오픈소스 3D 런칭 영상:**
+
+```text
+explainer-video로 내 프로젝트의 핵심 특징을 읽고 saas-spatial-tour 또는 macbook-3d-showcase 스타일로 20초 16:9 3D 제품 출시 영상을 1080p MP4로 만들어 줘.
 ```
 
 <details>
 <summary><b>Manual CLI setup (Antigravity / Claude Code / Codex / Cursor)</b></summary>
 
 ```bash
+# One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
+npx skills add doorlessai/explainer-video
+
+# Or manual full-engine clone
 git clone https://github.com/doorlessai/explainer-video.git
 cd explainer-video
 npm install
