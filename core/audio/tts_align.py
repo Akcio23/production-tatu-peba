@@ -115,7 +115,7 @@ def fallback_offline_tts(text: str, out_wav: str, lang: str) -> tuple:
     if not clauses:
         clauses = [text.strip() or "Explainer video"]
 
-    if platform.system() == "darwin" and shutil.which("say"):
+    if platform.system().lower() == "darwin" and shutil.which("say"):
         with tempfile.NamedTemporaryFile(suffix=".aiff", delete=False) as tf:
             tmp_aiff = tf.name
         try:
