@@ -135,6 +135,22 @@ The signature 3D & motion aesthetics behind YouTube's biggest faceless and expla
 
 ---
 
+<!-- project-sponsor:start -->
+<a id="project-sponsor"></a>
+
+#### Sponsors · [Support this project ↗](https://telegram.me/CrazyKaomei)
+
+<table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td><p>Renoise AI is an all-in-one AI video and image creation platform for marketers, advertisers, and content creators. Tell the Agent what you need in plain language—it writes prompts, breaks your idea into shots, and generates videos in batches, keeping the same character or product consistent across shots.</p><p>Create directly on the web or in the iOS and Android apps, or connect Renoise to Claude or ChatGPT (Codex) via MCP. Generate assets, edit, and polish your video right in the conversation—no editing software required—and get a finished video ready to publish. <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612">Visit Renoise</a> to explore its models and creative tools.</p></td>
+</tr>
+</table>
+
+<!-- project-sponsor:end -->
+
+---
+
 <a id="quick-start"></a>
 
 ## Quick Start

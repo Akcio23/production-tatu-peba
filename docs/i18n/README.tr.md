@@ -135,6 +135,22 @@ Milyonlarca aboneli YouTube kanallarının imza 3D ve hareketli grafik estetiği
 
 ---
 
+<!-- project-sponsor:start -->
+<a id="project-sponsor"></a>
+
+#### Sponsorlar · [Bu projeyi destekleyin ↗](https://telegram.me/CrazyKaomei)
+
+<table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td><p>Renoise AI, pazarlama ve reklam profesyonelleri ile içerik üreticileri için hepsi bir arada bir yapay zekâ video ve görsel üretim platformudur. İhtiyacınızı ajana günlük dille anlatın: istemleri yazar, fikrinizi çekimlere böler ve videoları toplu olarak üretirken aynı karakterin veya ürünün farklı çekimlerde tutarlı görünmesini sağlar.</p><p>Web’de veya iOS ve Android uygulamalarında doğrudan üretim yapabilir ya da Renoise’ı MCP üzerinden Claude veya ChatGPT’ye (Codex) bağlayabilirsiniz. Sohbet içinde görsel ve video materyalleri oluşturun, kurgulayın ve son dokunuşları yapın; düzenleme yazılımına ihtiyaç duymadan yayına hazır bir video elde edin. <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612">Renoise’ı keşfedin</a> ve modellerini, yaratıcı araçlarını inceleyin.</p></td>
+</tr>
+</table>
+
+<!-- project-sponsor:end -->
+
+---
+
 <a id="quick-start"></a>
 
 ## Hızlı Başlangıç

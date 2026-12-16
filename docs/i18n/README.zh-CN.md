@@ -135,6 +135,22 @@
 
 ---
 
+<!-- project-sponsor:start -->
+<a id="project-sponsor"></a>
+
+#### 项目赞助 · [支持本项目 ↗](https://telegram.me/CrazyKaomei)
+
+<table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td><p>Renoise AI 是面向营销广告和自媒体创作者的一站式 AI 视频与图片创作平台。用大白话跟 Agent 说需求，它替你写提示词、拆分镜、批量出片，同一个角色或产品换了镜头也不走样。</p><p>网页和 iOS、安卓 App 都能直接创作，也能通过 MCP 接进 Claude、ChatGPT（Codex），在对话里生成素材和剪辑包装，无需剪辑软件，获得可发布的成片。<a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612">前往 Renoise 官网</a>探索模型与创作工具。</p></td>
+</tr>
+</table>
+
+<!-- project-sponsor:end -->
+
+---
+
 <a id="quick-start"></a>
 
 ## 快速上手

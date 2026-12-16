@@ -135,6 +135,22 @@ Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education などのス�
 
 ---
 
+<!-- project-sponsor:start -->
+<a id="project-sponsor"></a>
+
+#### スポンサー · [このプロジェクトを支援する ↗](https://telegram.me/CrazyKaomei)
+
+<table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td><p>Renoise AI は、マーケティング・広告担当者やコンテンツクリエイター向けの、AI 動画・画像制作を一つにまとめたプラットフォームです。普段の言葉でエージェントに依頼するだけで、プロンプト作成、カット割り、動画の一括生成まで対応。カットが変わっても、同じキャラクターや商品の一貫性を保てます。</p><p>Web や iOS・Android アプリで直接制作できるほか、MCP 経由で Claude や ChatGPT（Codex）にも接続できます。会話の中で素材生成から編集・仕上げまで行えるため、編集ソフトを使わずに、そのまま公開できる動画が完成します。 <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612">Renoise 公式サイト</a>でモデルと制作ツールをご覧ください。</p></td>
+</tr>
+</table>
+
+<!-- project-sponsor:end -->
+
+---
+
 <a id="quick-start"></a>
 
 ## クイックスタート

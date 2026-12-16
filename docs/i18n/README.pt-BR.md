@@ -135,6 +135,22 @@ A estética 3D e motion graphics dos maiores canais explicativos do YouTube — 
 
 ---
 
+<!-- project-sponsor:start -->
+<a id="project-sponsor"></a>
+
+#### Patrocinadores · [Apoie este projeto ↗](https://telegram.me/CrazyKaomei)
+
+<table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td><p>O Renoise AI é uma plataforma completa de criação de vídeos e imagens com IA para profissionais de marketing, publicidade e criadores de conteúdo. Explique ao agente o que você precisa em linguagem natural: ele escreve os prompts, divide sua ideia em cenas e gera vídeos em lote, mantendo o mesmo personagem ou produto consistente entre as tomadas.</p><p>Crie diretamente pela web ou pelos apps para iOS e Android, ou conecte o Renoise ao Claude ou ao ChatGPT (Codex) via MCP. Gere materiais, edite e finalize seus vídeos na própria conversa, sem precisar de um software de edição, e obtenha um vídeo pronto para publicar. <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612">Explore o Renoise</a> para conhecer os modelos e as ferramentas de criação.</p></td>
+</tr>
+</table>
+
+<!-- project-sponsor:end -->
+
+---
+
 <a id="quick-start"></a>
 
 ## Início Rápido

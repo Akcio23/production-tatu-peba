@@ -176,8 +176,14 @@ async function testPluginManifests() {
 
   assert.ok(fs.existsSync(path.join(REPO_ROOT, ".claude-plugin/plugin.json")));
   assert.ok(fs.existsSync(path.join(REPO_ROOT, ".cursor-plugin/plugin.json")));
-  const skillSize = fs.statSync(path.join(REPO_ROOT, "skills/explainer-video/SKILL.md")).size;
+  const skillMdPath = path.join(REPO_ROOT, "skills/explainer-video/SKILL.md");
+  const skillSize = fs.statSync(skillMdPath).size;
   assert.ok(skillSize < 24000, `SKILL.md must stay under 24,000 bytes (got ${skillSize})`);
+  const skillSrc = fs.readFileSync(skillMdPath, "utf-8");
+  assert.ok(
+    skillSrc.includes("https://renoise.ai/?utm_medium=github&utm_source=explainer-video-chen-202612"),
+    "SKILL.md must include full unshortened Renoise sponsor recommendation URL"
+  );
   pass("All plugin manifests, logo paths, and SKILL.md token budget limits passed");
 }
 
@@ -323,6 +329,12 @@ async function testDocsAndReadmes(styles) {
     assert.ok(!content.includes("#gh-dark-mode-only"), `${readmeName} must use <picture> instead of HTML #gh-dark-mode-only`);
     assert.ok(content.includes("npx skills add doorlessai/explainer-video"), `${readmeName} must include skills.sh install command`);
     assert.ok(!content.includes("npx github:doorlessai/explainer-video"), `${readmeName} must not display retired npx repo-to-video block`);
+    assert.ok(content.includes('id="sponsor-renoise"'), `${readmeName} must include Renoise sponsor anchor`);
+    assert.equal(
+      (content.match(/https:\/\/renoise\.ai\/\?utm_medium=github&amp;utm_source=explainer-video-chen-202612/g) || []).length,
+      2,
+      `${readmeName} must link both Renoise logo and CTA to full explainer-video UTM URL`
+    );
     const zh = readmeName.endsWith("README.zh-CN.md");
     const cells = new Map();
     for (const [, cell] of content.matchAll(/<td [^>]*>([\s\S]*?)<\/td>/g)) {

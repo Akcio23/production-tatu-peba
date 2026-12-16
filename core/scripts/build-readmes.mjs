@@ -105,6 +105,11 @@ function buildLocaleReadme(locale, styles, stations) {
       ? `${pack.featuredHeading}\n\n${pack.featuredQuote}\n\n` + buildStyleGrid(featured, locale, galleryUrl, repoRel) + `---\n\n`
       : "";
 
+  const sponsorUrlHtml = "https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612";
+  const sponsorBlock = pack.sponsorRenoiseHtml
+    ? `<!-- project-sponsor:start -->\n<a id="project-sponsor"></a>\n\n#### ${pack.sponsorHeading} · [${pack.sponsorSupportCta}](https://telegram.me/CrazyKaomei)\n\n<table>\n<tr>\n<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="${sponsorUrlHtml}"><img src="${PAGES_ASSET_BASE}/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>\n<td>${pack.sponsorRenoiseHtml}</td>\n</tr>\n</table>\n\n<!-- project-sponsor:end -->\n\n---\n\n`
+    : "";
+
   let stationBlocks = "";
   for (let i = 0; i < stations.length; i++) {
     const st = stations[i];
@@ -182,7 +187,7 @@ ${pack.whyTable}
 
 ---
 
-${featuredBlock}<a id="quick-start"></a>
+${featuredBlock}${sponsorBlock}<a id="quick-start"></a>
 
 ${pack.quickHeading}
 

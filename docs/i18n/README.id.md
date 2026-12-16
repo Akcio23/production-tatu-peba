@@ -135,6 +135,22 @@ Estetika visual 3D dan motion graphics khas channel explainer terbesar di YouTub
 
 ---
 
+<!-- project-sponsor:start -->
+<a id="project-sponsor"></a>
+
+#### Sponsor · [Dukung proyek ini ↗](https://telegram.me/CrazyKaomei)
+
+<table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td><p>Renoise AI adalah platform lengkap untuk pembuatan video dan gambar AI bagi pemasar, pengiklan, dan kreator konten. Cukup jelaskan kebutuhan Anda kepada agen dengan bahasa sehari-hari: agen akan menulis prompt, membagi ide menjadi adegan, dan membuat video secara massal sambil menjaga konsistensi karakter atau produk yang sama di setiap shot.</p><p>Berkreasilah langsung lewat web atau aplikasi iOS dan Android, atau hubungkan Renoise ke Claude atau ChatGPT (Codex) melalui MCP. Buat aset, edit, dan sempurnakan video langsung di percakapan, tanpa perangkat lunak pengeditan, hingga siap dipublikasikan. <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612">Jelajahi Renoise</a> untuk mengenal model dan alat kreatifnya.</p></td>
+</tr>
+</table>
+
+<!-- project-sponsor:end -->
+
+---
+
 <a id="quick-start"></a>
 
 ## Panduan Cepat

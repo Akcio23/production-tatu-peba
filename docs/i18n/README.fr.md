@@ -135,6 +135,22 @@ Les signatures visuelles 3D et motion design des plus grandes chaînes d'explica
 
 ---
 
+<!-- project-sponsor:start -->
+<a id="project-sponsor"></a>
+
+#### Sponsors · [Soutenir ce projet ↗](https://telegram.me/CrazyKaomei)
+
+<table>
+<tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td><p>Renoise AI est une plateforme tout-en-un de création de vidéos et d’images par IA, pensée pour le marketing, la publicité et les créateurs de contenu. Décrivez simplement votre besoin à l’agent : il rédige les prompts, découpe votre idée en plans et génère des vidéos par lots, tout en préservant la cohérence d’un même personnage ou produit d’un plan à l’autre.</p><p>Créez directement sur le web ou dans les applications iOS et Android, ou connectez Renoise à Claude ou ChatGPT (Codex) via MCP. Générez vos contenus, montez et finalisez vos vidéos dans la conversation, sans logiciel de montage, pour obtenir un résultat prêt à publier. <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612">Découvrez Renoise</a> pour explorer ses modèles et ses outils créatifs.</p></td>
+</tr>
+</table>
+
+<!-- project-sponsor:end -->
+
+---
+
 <a id="quick-start"></a>
 
 ## Démarrage Rapide
