@@ -143,7 +143,7 @@ Estetika visual 3D dan motion graphics khas channel explainer terbesar di YouTub
 <table>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
-<td><p>Rekaman realistis, presenter AI, atau iklan produk? Masukkan referensi atau ide ke Renoise AI: model video AI papan atas dalam satu langganan dengan karakter yang konsisten.<br>Cutting Room mengedit takarir dan suara secara otomatis dalam hitungan menit. Di Web, seluler, atau Claude Code / Codex via MCP.</p><p>🔥 <strong>Paket tahunan Advanced diskon 79% untuk waktu terbatas — di bawah $1,40/hari, model populer tanpa batas untuk anggota baru.</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612">Klaim →</a> · <a href="https://compare.renoise.ai">Bandingkan →</a></p></td>
+<td><p>Rekaman realistis, presenter AI, atau iklan produk? Masukkan referensi atau ide ke Renoise AI: model video AI papan atas dalam satu langganan dengan karakter yang konsisten.<br>Cutting Room mengedit takarir dan suara secara otomatis dalam hitungan menit. Di Web, seluler, atau Claude Code / Codex via MCP.</p><p>🔥 <strong>Paket tahunan Advanced diskon 79% untuk waktu terbatas — di bawah $1,40/hari, model populer tanpa batas untuk anggota baru.</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612">Buka Unlimited + Diskon 79% →</a> · <a href="https://compare.renoise.ai">Bandingkan vs. Runway &amp; OpenArt →</a></p></td>
 </tr>
 </table>
 
