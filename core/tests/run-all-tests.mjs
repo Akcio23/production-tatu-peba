@@ -335,6 +335,7 @@ async function testDocsAndReadmes(styles) {
       2,
       `${readmeName} must link both Renoise logo and CTA to full explainer-video UTM URL`
     );
+    assert.ok(content.includes("https://compare.renoise.ai"), `${readmeName} must include Renoise comparison URL`);
     const zh = readmeName.endsWith("README.zh-CN.md");
     const cells = new Map();
     for (const [, cell] of content.matchAll(/<td [^>]*>([\s\S]*?)<\/td>/g)) {
