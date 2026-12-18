@@ -1,0 +1,58 @@
+{
+  "title": "Por que o céu é azul? — Tatu Shorts 3D 9:16 (Alternância Tatu + B-Roll 3D)",
+  "voice": "Puck",
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "music_prompt": "Playful, cinematic 65-second 3D animated explainer background music, warm acoustic guitar plucks, light marimba, gentle pizzicato strings, subtle upright bass, soft brushed percussion, friendly curious Pixar-like lighthearted mood, 110 BPM, instrumental only, no vocals.",
+  "scenes": [
+    {
+      "id": "cena01",
+      "type": "tatu",
+      "pose": "curioso",
+      "ref_extra": "neutro",
+      "narration": "Por que o céu é azul?",
+      "tts_style": "energetic, animated, expressive Brazilian Portuguese cartoon narrator, curious punchy opening hook",
+      "visual_prompt": "Composition: the 3D armadillo stands full-body centered on the sunlit green hilltop dotted with small white daisies under a bright daytime sky with soft clouds. [0-3s] He tilts his head curiously with raised eyebrows, opens his right clawed hand in a questioning gesture toward the camera with a warm engaging smile, inviting the viewer into the mystery."
+    },
+    {
+      "id": "cena02",
+      "type": "broll",
+      "narration": "A luz branca do sol mistura todas as cores! Quando ela bate nas moléculas do ar, o vermelho passa reto porque tem ondas bem compridas.",
+      "tts_style": "lively, curious, animated Brazilian Portuguese explainer voice, clear didactic rhythm, playful emphasis on 'moléculas do ar' and 'passa reto'",
+      "visual_prompt": "Full-screen vertical 9:16 Pixar-style 3D sky visualization (no character on screen). At top center, a stylized glowing golden-yellow 3D sun radiates soft warm halos against a clear blue atmospheric gradient filled with dozens of floating translucent glass-like 3D air molecule bubbles. [0-3s] A bright volumetric white sunbeam shoots straight downward from the sun through the floating translucent bubbles. [3-8s] Smooth glowing neon-red long gently curving light waves emerge from the white beam and glide cleanly straight past the floating glass air molecules without colliding."
+    },
+    {
+      "id": "cena03",
+      "type": "broll",
+      "narration": "Mas o azul tem ondas bem mais curtinhas! Ele tromba nas moléculas e se espalha pra todo lado!",
+      "tts_style": "energetic, animated, excited Brazilian Portuguese cartoon narrator, dramatic playful emphasis on 'tromba' and 'todo lado'",
+      "visual_prompt": "Full-screen vertical 9:16 Pixar-style 3D sky visualization continuing seamlessly from the glowing sun at top center and floating translucent glass-like 3D air molecule bubbles (no character on screen). [0-3s] Short, tight, glowing electric-blue zigzag light waves dart out from the white sunbeam and collide brightly with the translucent air molecules, creating crisp sparkling light flashes on impact. [3-7s] A dazzling radial burst of vibrant electric-blue volumetric light rays and glowing dust sparkles explodes outward in all directions across the entire vertical frame, filling the sky with radiant saturated blue energy."
+    },
+    {
+      "id": "cena04",
+      "type": "tatu",
+      "pose": "explicando",
+      "ref_extra": "neutro",
+      "narration": "É por isso que você vê o céu azul!",
+      "tts_style": "warm, delighted, triumphant Brazilian Portuguese cartoon narrator, smiling 'aha!' reveal tone",
+      "visual_prompt": "Visual continuity cut back to the 3D armadillo standing full-body on the lush green daisy hilltop. In the vivid bright blue sky directly behind him, faint echoing radial blue light beams and a few softly glowing translucent 3D air molecule bubbles still shimmer gently as a visual callback to the previous animation, casting subtle cool sky rim light on his shell and glasses. He opens both arms wide with palms up and a huge delighted smile looking directly at the camera."
+    },
+    {
+      "id": "cena05",
+      "type": "broll",
+      "narration": "E no pôr do sol? A luz atravessa muito mais ar, o azul cansa no caminho e sobra o laranja e o vermelho!",
+      "tts_style": "animated, engaging Brazilian Portuguese explainer narrator, intrigued tone turning warm and satisfied on 'laranja e o vermelho'",
+      "visual_prompt": "Full-screen vertical 9:16 Pixar-style 3D atmospheric sunset visualization (no character on screen). The glowing golden sun lowers toward a soft stylized horizon as a long angled sunbeam travels through a thick, dense field of floating translucent 3D air molecule bubbles. [0-4s] Short electric-blue zigzag waves scatter away and fade early along the long atmospheric path. [4-8s] Rich warm amber, orange, and crimson long glowing waves travel all the way through, flooding the fluffy volumetric 3D clouds with breathtaking golden-hour sunset light."
+    },
+    {
+      "id": "cena06",
+      "type": "tatu",
+      "pose": "explicando",
+      "ref_extra": "neutro",
+      "pad_after_sec": 0.18,
+      "narration": "Agora você já sabe! Curte o vídeo e comenta qual curiosidade você quer ver aqui!",
+      "tts_style": "super cheerful, upbeat, playful Brazilian Portuguese YouTube host sign-off, smiling energetic voice",
+      "visual_prompt": "Composition: cut back to the 3D armadillo standing front and center on the sunlit green daisy hilltop under a vibrant bright blue Pixar-style sky with soft fluffy volumetric clouds. Glossy 3D floating thumbs-up and speech-bubble icons gently bob in the upper sky above him. He smiles warmly at the camera, giving an enthusiastic thumbs-up and waving happily."
+    }
+  ]
+}

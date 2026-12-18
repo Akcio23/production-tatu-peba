@@ -1,0 +1,64 @@
+{
+  "title": "Por que dá cãibra? — Tatu Shorts 9:16",
+  "voice": "Puck",
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "music_prompt": "Playful, cozy 65-second editorial YouTube explainer background music, warm acoustic guitar plucks, light marimba, subtle upright bass, soft brushed percussion, friendly curious lighthearted mood, 110 BPM, instrumental only, no vocals.",
+  "scenes": [
+    {
+      "id": "cena01",
+      "angle": "semi-frente",
+      "expression": "chocado",
+      "expression_set": "sideview",
+      "narration": "Ei, você já sentiu a perna travar no meio da noite e virou um nó? Isso é cãibra! E hoje eu vou te mostrar o que tá rolando aí dentro.",
+      "tts_style": "energetic, animated, expressive Brazilian Portuguese cartoon narrator, slightly dramatic and funny on 'virou um nó', enthusiastic storyteller pace",
+      "visual_prompt": "Composition: the armadillo stands prominently on the grassy olive-ochre hilltop in the lower half of the frame over rolling dark sepia nighttime countryside hills and cozy lit houses, while the upper half of the starry night sky serves as an animated explanatory stage. [0-4s] The armadillo hops into place clutching his own back leg with a dramatic comical pained shocked expression. [4-9s] In the upper half starry sky, a bold circular magnifying zoom graphic pops open showing his calf twisting into a glowing red knot pulsing and flashing red as he points up toward it enthusiastically."
+    },
+    {
+      "id": "cena02",
+      "angle": "semi-frente",
+      "expression": "explicando",
+      "expression_set": "sideview",
+      "narration": "Um músculo funciona tipo um cabo de guerra: ele contrai e relaxa. A cãibra acontece quando o nervo manda um sinal doido e o músculo não solta.",
+      "tts_style": "lively, curious, animated Brazilian Portuguese explainer voice, clear didactic rhythm, playful emphasis on 'cabo de guerra' and 'sinal doido'",
+      "visual_prompt": "Composition: the armadillo stands prominently on the grassy hilltop in the lower half facing 3/4 left over warm sepia countryside hills, gesturing up toward the upper-half explanatory sky stage. [0-5s] The upper half sky displays a charming 2D vintage animated X-ray illustration of a calf leg with muscle fibers smoothly contracting and relaxing like a tug-of-war, with neat glowing blue electric arrows flowing calmly down a nerve line. [5-10s] The sky transitions to warm vintage blue-gray as the blue arrows suddenly turn into a wild zigzagging bright yellow lightning bolt that zaps and locks the muscle fibers tightly tangled; the armadillo widens his eyes and throws both clawed hands open dramatically."
+    },
+    {
+      "id": "cena03",
+      "angle": "semi-frente",
+      "expression": "desconfiado",
+      "expression_set": "sideview",
+      "narration": "Os vilões principais? Cansaço extremo, falta de água e queda de eletrólitos tipo potássio, sódio e magnésio. Sem isso, o comando falha.",
+      "tts_style": "animated, engaging Brazilian Portuguese cartoon narrator, intrigued and emphatic when listing the villains, crisp energetic delivery",
+      "visual_prompt": "Composition: the armadillo stands prominently on the grassy hilltop in the lower half facing 3/4 left, pointing upward with his clawed index finger toward three icons dropping into the upper-half sepia sky stage. [0-4s] A hand-drawn heavy dumbbell dripping with cartoon sweat drops into the upper-left sky. [4-7s] Next to it, an empty glass of water drops in with a tiny puff of dust. [7-11s] Finally, yellow bananas and glowing mineral ions drop in and dim out like flashing red low-battery icons; the armadillo shakes his head and gestures emphatically."
+    },
+    {
+      "id": "cena04",
+      "angle": "semi-frente",
+      "expression": "cetico",
+      "expression_set": "sideview",
+      "narration": "Também rola em má circulação, frio ou quando você fica tempo demais na mesma posição.",
+      "tts_style": "friendly, expressive, slightly shivering playful tone on 'frio', animated Brazilian Portuguese explainer narrator",
+      "visual_prompt": "Composition: the armadillo huddles slightly on the hilltop in the lower half wrapping his arms around himself shivering playfully while soft cartoon snowflakes drift across a chilly vintage icy-blue sky. [0-3s] Snowflakes fall around him as he shivers and looks up. [3-6s] In the upper-half sky stage, a hand-drawn red blood vessel tube visibly narrows tighter and the little red blood cells inside slow down to a crawl."
+    },
+    {
+      "id": "cena05",
+      "angle": "semi-frente",
+      "expression": "explicando",
+      "expression_set": "sideview",
+      "narration": "Deu cãibra? Alonga devagar, massageia a área e bebe água. Se voltar toda hora, vale falar com um médico.",
+      "tts_style": "warm, reassuring yet lively Brazilian Portuguese cartoon narrator, helpful and upbeat instructional tone",
+      "visual_prompt": "Composition: against a warm sunny vintage teal-blue sky over rolling sepia hills, the armadillo stands in the lower half calmly and slowly stretching his leg with a relieved smile. [0-5s] In the upper-half sky stage, a soothing hand-massage icon glows softly next to a tall glass filling up with sparkling fresh water. [5-9s] A clean discreet round medical cross alert bubble gently pops into the upper corner as the armadillo nods warmly."
+    },
+    {
+      "id": "cena06",
+      "angle": "frente",
+      "expression": "explicando",
+      "expression_set": "variation",
+      "pad_after_sec": 0.18,
+      "narration": "Agora você já sabe! Curte e comenta onde foi a pior cãibra da sua vida.",
+      "tts_style": "super cheerful, upbeat, playful Brazilian Portuguese YouTube host sign-off, smiling energetic voice",
+      "visual_prompt": "Against a cheerful colorful warm vintage sunburst background (ochre, teal, coral, cream) with playful hand-drawn animated thumbs-up like arrows and speech-bubble comment icons bouncing in the upper half of the frame, the armadillo stands front and center facing the camera with a huge happy smile, giving an enthusiastic thumbs-up with his clawed hand."
+    }
+  ]
+}
