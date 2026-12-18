@@ -42,6 +42,7 @@ def write_srt(cues: list, srt_path: str):
         lines.append(f"{format_srt_time(c['start'])} --> {format_srt_time(c['end'])}")
         lines.append(c["text"])
         lines.append("")
+    os.makedirs(os.path.dirname(os.path.abspath(srt_path)), exist_ok=True)
     with open(srt_path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 

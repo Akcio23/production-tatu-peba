@@ -22,7 +22,7 @@ import { spawn, execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { clamp, lerp, spring, createRng, noise2D, Easing } from "../runtime/motion.js";
 import { launchHeadlessBrowser } from "../render/browser.mjs";
-import { isDirectCliRun, resolvePythonBin } from "../render/server.mjs";
+import { isDirectCliRun, resolvePythonBin, startStaticServer } from "../render/server.mjs";
 import { runReadcheck } from "../render/readcheck.mjs";
 import { loadAllStyles } from "../scripts/build-catalog.mjs";
 import { LOCALES, SITE_PACKS, README_PACKS } from "../scripts/i18n-packs.mjs";
@@ -214,7 +214,7 @@ async function testAudioPipeline() {
     assert.ok(fs.statSync(sfxWav).size > 4000);
 
     const voWav = path.join(tmp, "vo.wav");
-    const srtPath = path.join(tmp, "vo.srt");
+    const srtPath = path.join(tmp, "new-folder", "vo.srt");
     execFileSync(
       pyBin,
       [
@@ -265,6 +265,23 @@ async function testAllStylesReadcheck(styles) {
   const browser = await launchHeadlessBrowser();
   const failures = [];
   try {
+    // build-film.mjs reads bgm and narration from EXPLAINER_META
+    const srv = await startStaticServer();
+    try {
+      const page = await browser.newPage();
+      await page.goto(`${srv.baseUrl}/core/runtime/stage.js`);
+      const meta = await page.evaluate(async () => {
+        const { ExplainerStage } = await import("/core/runtime/stage.js");
+        new ExplainerStage({ bgm: "bento_warm", narration: "Optional narration script." });
+        return window.EXPLAINER_META;
+      });
+      await page.close();
+      assert.equal(meta.bgm, "bento_warm", "ExplainerStage must keep the bgm option");
+      assert.equal(meta.narration, "Optional narration script.", "ExplainerStage must keep the narration option");
+    } finally {
+      await srv.close();
+    }
+
     const batchSize = 4;
     for (let i = 0; i < styles.length; i += batchSize) {
       const batch = styles.slice(i, i + batchSize);
