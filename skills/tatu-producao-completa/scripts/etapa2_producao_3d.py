@@ -1,6 +1,6 @@
 """Etapa 2 do workflow Tatu Produção Completa (executar SOMENTE após aprovação do roteiro):
-1. Vídeo 3D 9:16 via skill `tatu-format-video-3d` (tudo salvo dentro da pasta do tema).
-2. Thumbnail 3D 9:16 via skill `tatu-thumbnail-shorts` (salva dentro da pasta do tema).
+1. Vídeo 3D 9:16 via skill `tatu-format-video-3d` (tudo salvo dentro de `projects/<slug-do-tema>/`).
+2. Thumbnail 3D 9:16 via skill `tatu-thumbnail-shorts` (salva dentro de `projects/<slug-do-tema>/`).
 3. Organização e auditoria final via skill `tatu-organizador-projeto`.
 """
 

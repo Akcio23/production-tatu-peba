@@ -1,6 +1,6 @@
 """Etapa 1 do workflow Tatu Produção Completa:
-1. Inicializa a pasta do tema via skill `tatu-organizador-projeto`.
-2. Gera o roteiro de 60s via skill `roteiro-shorts` dentro de `<slug-do-tema>/roteiro.md`.
+1. Inicializa a pasta do tema em `projects/<slug-do-tema>/` via skill `tatu-organizador-projeto`.
+2. Gera o roteiro de 60s via skill `roteiro-shorts` dentro de `projects/<slug-do-tema>/roteiro.md`.
 
 Após esta etapa, o agente principal DEVE apresentar o roteiro ao usuário e aguardar
 aprovação explícita antes de executar `etapa2_producao_3d.py`.

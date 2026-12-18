@@ -28,10 +28,17 @@ def slugify_tema(tema: str) -> str:
     return slug[:64].strip("-")
 
 
-def build_layout(base_dir: Path, slug: str) -> dict[str, str]:
-    project_dir = (base_dir / slug).resolve()
+def resolve_projects_root(base_dir: Path, projects_dir: str = "projects") -> Path:
+    p = Path(projects_dir)
+    return p.resolve() if p.is_absolute() else (base_dir / p).resolve()
+
+
+def build_layout(base_dir: Path, slug: str, projects_dir: str = "projects") -> dict[str, str]:
+    projects_root = resolve_projects_root(base_dir, projects_dir)
+    project_dir = (projects_root / slug).resolve()
     return {
         "slug": slug,
+        "projects_root": str(projects_root),
         "project_dir": str(project_dir),
         "roteiro_md": str(project_dir / "roteiro.md"),
         "roteiro_3d_json": str(project_dir / "roteiro_3d.json"),
@@ -98,7 +105,7 @@ def classify_target(src: Path, layout: dict[str, str]) -> Path:
 def cmd_init(args: argparse.Namespace) -> int:
     slug = slugify_tema(args.tema)
     base_dir = Path(args.base_dir).resolve()
-    layout = build_layout(base_dir, slug)
+    layout = build_layout(base_dir, slug, args.projects_dir)
     ensure_dirs(layout)
     print(json.dumps({"action": "init", "status": "ok", **layout}, ensure_ascii=False, indent=2))
     return 0
@@ -107,7 +114,8 @@ def cmd_init(args: argparse.Namespace) -> int:
 def cmd_organize(args: argparse.Namespace) -> int:
     slug = slugify_tema(args.tema)
     base_dir = Path(args.base_dir).resolve()
-    layout = build_layout(base_dir, slug)
+    layout = build_layout(base_dir, slug, args.projects_dir)
+    projects_root = Path(layout["projects_root"])
     project_dir = Path(layout["project_dir"])
 
     if not args.dry_run:
@@ -121,12 +129,16 @@ def cmd_organize(args: argparse.Namespace) -> int:
 
     if args.scan_root:
         slug_under = slug.replace("-", "_")
-        for item in base_dir.iterdir():
-            if not item.is_file():
-                continue
-            low = item.name.lower()
-            if slug in low or slug_under in low:
-                candidates.append(item.resolve())
+        scan_dirs = [base_dir]
+        if projects_root.exists() and projects_root != base_dir:
+            scan_dirs.append(projects_root)
+        for scan_dir in scan_dirs:
+            for item in scan_dir.iterdir():
+                if not item.is_file():
+                    continue
+                low = item.name.lower()
+                if slug in low or slug_under in low:
+                    candidates.append(item.resolve())
 
     # Deduplica mantendo a ordem e ignora arquivos que já estão dentro da pasta do tema
     seen: set[Path] = set()
@@ -171,7 +183,7 @@ def cmd_organize(args: argparse.Namespace) -> int:
 def cmd_audit(args: argparse.Namespace) -> int:
     slug = slugify_tema(args.tema)
     base_dir = Path(args.base_dir).resolve()
-    layout = build_layout(base_dir, slug)
+    layout = build_layout(base_dir, slug, args.projects_dir)
     project_dir = Path(layout["project_dir"])
 
     deliverables = {}
@@ -214,26 +226,29 @@ def main() -> int:
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
-    p_init = sub.add_parser("init", help="Cria a pasta do tema e retorna os caminhos oficiais.")
+    p_init = sub.add_parser("init", help="Cria a pasta do tema em projects/ e retorna os caminhos oficiais.")
     p_init.add_argument("--tema", required=True, help="Tema do vídeo (ex.: 'Como surge a neve?').")
-    p_init.add_argument("--base-dir", default=".", help="Diretório raiz onde a pasta do tema será criada.")
+    p_init.add_argument("--base-dir", default=".", help="Diretório raiz do workspace.")
+    p_init.add_argument("--projects-dir", default="projects", help="Subpasta onde os projetos são salvos (padrão: projects).")
     p_init.set_defaults(func=cmd_init)
 
-    p_org = sub.add_parser("organize", help="Move arquivos gerados para dentro da pasta do tema.")
+    p_org = sub.add_parser("organize", help="Move arquivos gerados para dentro da pasta do tema em projects/.")
     p_org.add_argument("--tema", required=True, help="Tema do vídeo.")
-    p_org.add_argument("--base-dir", default=".", help="Diretório raiz do projeto.")
+    p_org.add_argument("--base-dir", default=".", help="Diretório raiz do workspace.")
+    p_org.add_argument("--projects-dir", default="projects", help="Subpasta onde os projetos são salvos (padrão: projects).")
     p_org.add_argument("--files", nargs="*", default=[], help="Lista de arquivos soltos para mover.")
     p_org.add_argument(
         "--scan-root",
         action="store_true",
-        help="Procura na raiz do projeto arquivos que contenham o slug do tema e move para a pasta.",
+        help="Procura na raiz do workspace e em projects/ arquivos que contenham o slug do tema e move para a pasta.",
     )
     p_org.add_argument("--dry-run", action="store_true", help="Mostra o que seria movido sem mover.")
     p_org.set_defaults(func=cmd_organize)
 
-    p_audit = sub.add_parser("audit", help="Audita os entregáveis dentro da pasta do tema.")
+    p_audit = sub.add_parser("audit", help="Audita os entregáveis dentro da pasta do tema em projects/.")
     p_audit.add_argument("--tema", required=True, help="Tema do vídeo.")
-    p_audit.add_argument("--base-dir", default=".", help="Diretório raiz do projeto.")
+    p_audit.add_argument("--base-dir", default=".", help="Diretório raiz do workspace.")
+    p_audit.add_argument("--projects-dir", default="projects", help="Subpasta onde os projetos são salvos (padrão: projects).")
     p_audit.set_defaults(func=cmd_audit)
 
     args = parser.parse_args()

@@ -14,11 +14,11 @@ description: >-
 
 Esta skill coordena 4 skills em sequência estrita, garantindo **organização total em pasta única por tema** e **aprovação obrigatória do roteiro** antes de gastar créditos na geração de vídeo 3D e thumbnail:
 
-1. [`tatu-organizador-projeto`](../tatu-organizador-projeto/SKILL.md) — cria `<tema>/` (`como-surge-a-neve/`) e mantém tudo organizado.
-2. [`roteiro-shorts`](../roteiro-shorts/SKILL.md) — cria `<tema>/roteiro.md` (60s).
+1. [`tatu-organizador-projeto`](../tatu-organizador-projeto/SKILL.md) — cria `projects/<tema>/` (`projects/como-surge-a-neve/`) e mantém tudo organizado.
+2. [`roteiro-shorts`](../roteiro-shorts/SKILL.md) — cria `projects/<tema>/roteiro.md` (60s).
 3. **CHECKPOINT HUMANO OBRIGATÓRIO** — apresenta `roteiro.md` ao usuário e aguarda aprovação explícita.
-4. [`tatu-format-video-3d`](../tatu-format-video-3d/SKILL.md) — converte o roteiro aprovado em `<tema>/roteiro_3d.json`, gera `<tema>/<tema>_9x16.mp4` (`work_3d/`) e valida QA.
-5. [`tatu-thumbnail-shorts`](../tatu-thumbnail-shorts/SKILL.md) — cria `<tema>/thumbnail_9x16.png` alinhada ao mesmo cenário/figurino do vídeo e valida QA.
+4. [`tatu-format-video-3d`](../tatu-format-video-3d/SKILL.md) — converte o roteiro aprovado em `projects/<tema>/roteiro_3d.json`, gera `projects/<tema>/<tema>_9x16.mp4` (`work_3d/`) e valida QA.
+5. [`tatu-thumbnail-shorts`](../tatu-thumbnail-shorts/SKILL.md) — cria `projects/<tema>/thumbnail_9x16.png` alinhada ao mesmo cenário/figurino do vídeo e valida QA.
 6. [`tatu-organizador-projeto`](../tatu-organizador-projeto/SKILL.md) — varre arquivos soltos e audita todos os entregáveis na pasta do tema.
 
 > **Scripts `run_workflow` desta skill:**
@@ -48,8 +48,8 @@ Chame a ferramenta `run_workflow` passando `ScriptPath` com o caminho absoluto d
 ```
 
 O workflow vai:
-1. Rodar `tatu-organizador-projeto/scripts/organizar_projeto.py init --tema "<tema>"` criando `<slug-do-tema>/` na raiz do workspace.
-2. Acionar um agente seguindo `skills/roteiro-shorts/SKILL.md` para gravar `<slug-do-tema>/roteiro.md`.
+1. Rodar `tatu-organizador-projeto/scripts/organizar_projeto.py init --tema "<tema>"` criando `projects/<slug-do-tema>/` no workspace.
+2. Acionar um agente seguindo `skills/roteiro-shorts/SKILL.md` para gravar `projects/<slug-do-tema>/roteiro.md`.
 3. Retornar os caminhos da pasta do projeto, o texto do roteiro, e sugestões de cenário e figurino 3D para o Tatu.
 
 ---
@@ -57,12 +57,12 @@ O workflow vai:
 ### Passo 3 — CHECKPOINT OBRIGATÓRIO: Aprovação do Roteiro (PARE AQUI!)
 **REGRA INVIOLÁVEL:** Nunca dispare a Etapa 2 sem aprovação explícita do usuário!
 
-1. Leia `<slug-do-tema>/roteiro.md` e exiba o roteiro completo para o usuário no chat (junto com o cenário e figurino sugeridos para o Tatu 3D e o caminho da pasta `<slug-do-tema>/`).
+1. Leia `projects/<slug-do-tema>/roteiro.md` e exiba o roteiro completo para o usuário no chat (junto com o cenário e figurino sugeridos para o Tatu 3D e o caminho da pasta `projects/<slug-do-tema>/`).
 2. Pergunte claramente:
    - Se o roteiro está **aprovado** para seguir para o vídeo 3D + thumbnail;
    - Se deseja **alterar** alguma fala, cena, cenário ou figurino;
    - Se prefere rodar primeiro em modo teste (`dry_run: true`) ou já gerar o vídeo 3D + thumbnail completos.
-3. Caso o usuário peça ajustes: edite `<slug-do-tema>/roteiro.md` e peça aprovação novamente antes de seguir.
+3. Caso o usuário peça ajustes: edite `projects/<slug-do-tema>/roteiro.md` e peça aprovação novamente antes de seguir.
 
 ---
 
@@ -79,16 +79,16 @@ Somente **após aprovação explícita** do usuário, chame `run_workflow` passa
 *(Use `"dry_run": true` se o usuário quiser validar prompts, JSON e comandos sem gastar créditos.)*
 
 O workflow executará **3 fases sequenciais**:
-1. **Vídeo 3D (`tatu-format-video-3d`)**: gera `<slug>/roteiro_3d.json`, executa `build_tatu_short_3d.py` com `--work-dir <slug>/work_3d` e `--out <slug>/<slug>_9x16.mp4`, e valida `ffprobe` + `contact_sheet_3d_9x16.png`.
-2. **Thumbnail 3D (`tatu-thumbnail-shorts`)**: gera `<slug>/thumbnail_9x16.png` combinando múltiplos modelos 3D (`resources/`) + `img-reference/`, alinhada ao cenário/figurino do vídeo, com QA visual obrigatório.
-3. **Organização e Auditoria (`tatu-organizador-projeto`)**: executa `organize --scan-root` (garantindo que nenhum arquivo ficou solto na raiz) e `audit` para confirmar que todos os entregáveis estão dentro de `<slug>/`.
+1. **Vídeo 3D (`tatu-format-video-3d`)**: gera `projects/<slug>/roteiro_3d.json`, executa `build_tatu_short_3d.py` com `--work-dir projects/<slug>/work_3d` e `--out projects/<slug>/<slug>_9x16.mp4`, e valida `ffprobe` + `contact_sheet_3d_9x16.png`.
+2. **Thumbnail 3D (`tatu-thumbnail-shorts`)**: gera `projects/<slug>/thumbnail_9x16.png` combinando múltiplos modelos 3D (`resources/`) + `img-reference/`, alinhada ao cenário/figurino do vídeo, com QA visual obrigatório.
+3. **Organização e Auditoria (`tatu-organizador-projeto`)**: executa `organize --scan-root` (garantindo que nenhum arquivo ficou solto na raiz ou em `projects/`) e `audit` para confirmar que todos os entregáveis estão dentro de `projects/<slug>/`.
 
 ---
 
 ### Passo 5 — Entrega Final ao Usuário
-Ao concluir a Etapa 2, apresente um resumo limpo com links clicáveis para todos os arquivos dentro de `<slug-do-tema>/`:
-- Roteiro: `<slug>/roteiro.md`
-- Roteiro 3D JSON: `<slug>/roteiro_3d.json`
-- Vídeo 3D 9:16: `<slug>/<slug>_9x16.mp4`
-- Thumbnail 3D 9:16: `<slug>/thumbnail_9x16.png`
+Ao concluir a Etapa 2, apresente um resumo limpo com links clicáveis para todos os arquivos dentro de `projects/<slug-do-tema>/`:
+- Roteiro: `projects/<slug>/roteiro.md`
+- Roteiro 3D JSON: `projects/<slug>/roteiro_3d.json`
+- Vídeo 3D 9:16: `projects/<slug>/<slug>_9x16.mp4`
+- Thumbnail 3D 9:16: `projects/<slug>/thumbnail_9x16.png`
 - Resultado do QA (`ffprobe`, folha de contato, QA da thumbnail e auditoria de organização).

@@ -2,7 +2,7 @@
 name: tatu-organizador-projeto
 description: >-
   Cria, padroniza e organiza todos os arquivos gerados para um vídeo do personagem Tatu dentro de
-  uma única pasta com o nome do tema em kebab-case na raiz do projeto (ex.: como-surge-a-neve/),
+  uma única pasta com o nome do tema em kebab-case em projects/ (ex.: projects/como-surge-a-neve/),
   mantendo roteiro, JSON 3D, vídeo final, thumbnail, arquivos intermediários e extras sempre
   organizados. Use esta skill sempre que iniciar uma nova produção de vídeo do Tatu, antes ou
   depois de gerar roteiros, vídeos e thumbnails, ou quando o usuário pedir para organizar arquivos
@@ -11,7 +11,7 @@ description: >-
 
 # Tatu Organizador de Projeto — Pasta Única por Tema
 
-Esta skill garante que **nenhum arquivo gerado fique solto na raiz do workspace**. Toda produção de vídeo do Tatu ganha sua própria pasta com o nome do tema em `kebab-case` sem acentos (ex.: `"Como surge a neve?"` → `como-surge-a-neve/`).
+Esta skill garante que **nenhum arquivo gerado fique solto na raiz do workspace**. Toda produção de vídeo do Tatu ganha sua própria pasta dentro de `projects/` com o nome do tema em `kebab-case` sem acentos (ex.: `"Como surge a neve?"` → `projects/como-surge-a-neve/`).
 
 > **Script pronto desta skill:** [`scripts/organizar_projeto.py`](./scripts/organizar_projeto.py)
 
@@ -20,7 +20,7 @@ Esta skill garante que **nenhum arquivo gerado fique solto na raiz do workspace*
 ## Estrutura Padrão de Cada Pasta de Tema
 
 ```text
-<slug-do-tema>/                      # Ex.: como-surge-a-neve/
+projects/<slug-do-tema>/             # Ex.: projects/como-surge-a-neve/
 ├── roteiro.md                       # Roteiro de 60s (skill roteiro-shorts)
 ├── roteiro_3d.json                  # Roteiro técnico 3D (skill tatu-format-video-3d)
 ├── <slug-do-tema>_9x16.mp4          # Vídeo 3D final 9:16 pronto para publicar
@@ -43,13 +43,14 @@ python ".\skills\tatu-organizador-projeto\scripts\organizar_projeto.py" `
 
 Saída JSON esperada:
 - `slug`: `"como-surge-a-neve"`
-- `project_dir`: caminho absoluto de `.\como-surge-a-neve`
-- `roteiro_md`: `.\como-surge-a-neve\roteiro.md`
-- `roteiro_3d_json`: `.\como-surge-a-neve\roteiro_3d.json`
-- `video_out`: `.\como-surge-a-neve\como-surge-a-neve_9x16.mp4`
-- `work_dir`: `.\como-surge-a-neve\work_3d`
-- `thumbnail_out`: `.\como-surge-a-neve\thumbnail_9x16.png`
-- `extras_dir`: `.\como-surge-a-neve\extras`
+- `projects_root`: caminho absoluto de `.\projects`
+- `project_dir`: caminho absoluto de `.\projects\como-surge-a-neve`
+- `roteiro_md`: `.\projects\como-surge-a-neve\roteiro.md`
+- `roteiro_3d_json`: `.\projects\como-surge-a-neve\roteiro_3d.json`
+- `video_out`: `.\projects\como-surge-a-neve\como-surge-a-neve_9x16.mp4`
+- `work_dir`: `.\projects\como-surge-a-neve\work_3d`
+- `thumbnail_out`: `.\projects\como-surge-a-neve\thumbnail_9x16.png`
+- `extras_dir`: `.\projects\como-surge-a-neve\extras`
 
 > **Regra de ouro:** passe esses caminhos exatos para `roteiro-shorts`, `tatu-format-video-3d` (`--roteiro`, `--work-dir`, `--out`) e `tatu-thumbnail-shorts` (`--out`).
 
